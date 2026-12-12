@@ -60,7 +60,7 @@
   "items": [
     {
       "file": "models/UAL1_Standard.glb",
-      "name": "人形角色动作展示模型",
+      "name": "Quaternius UAL1 · 通用人形动作库",
       "kind": "3D角色动作库",
       "anims": [
         "A_TPose",
