@@ -1,0 +1,112 @@
+{
+  "id": "quaternius-universal-animation-library",
+  "name": "Quaternius Universal Animation Library（标准免费版）",
+  "creator": "Quaternius",
+  "contributors": [
+    "Gonzalo Furnier"
+  ],
+  "source": "Quaternius 官方免费 Standard 下载包",
+  "source_url": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "download_url": "https://quaternius.itch.io/universal-animation-library",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "format": [
+    "GLB"
+  ],
+  "rig": "Universal humanoid rig（UE5 Mannequin 风格骨骼命名）",
+  "compatibility": [
+    "Godot",
+    "Unity",
+    "Unreal Engine 5+"
+  ],
+  "retargeting": true,
+  "root_motion": false,
+  "count": 43,
+  "tags": [
+    "3D角色",
+    "角色动作",
+    "人形骨骼",
+    "动作库",
+    "GLB",
+    "骨骼重定向",
+    "游戏开发",
+    "CC0"
+  ],
+  "description": "43 段标准版动作，覆盖待机、蹲伏、行走、慢跑、冲刺、跳跃、翻滚、游泳、拳击、剑术、手枪瞄准/射击/换弹、施法、交互、拾取、坐姿等。官方完整版 120+，本次入库的是免费 Standard 版。",
+  "archive_sha256": "CC73FC4E495B82958207316596317A3F40B9FA38065BDE1027937452DA537724",
+  "optimization": {
+    "tool": "@gltf-transform/cli",
+    "version": "4.5.1",
+    "method": "optimize --compress quantize；保留动画；不做网格简化",
+    "original_bytes": 7618436,
+    "optimized_bytes": 2543876,
+    "sha256": "D6128B6B18B9D46CD69D733B4CAB84C40A495B106EFAC36C55D1AE19C4937565",
+    "required_extensions": [
+      "KHR_mesh_quantization"
+    ]
+  },
+  "recommendation_sources": [
+    {
+      "name": "Free Game Dev Assets",
+      "url": "https://github.com/TMHSDigital/Free-Game-Dev-Assets/blob/main/catalog/animation/quaternius-universal-animation-library.md",
+      "note": "社区整理的免费游戏动作资源目录，将 Quaternius UAL 列为可重定向的人形动作库。"
+    },
+    {
+      "name": "OpenGameArt",
+      "url": "https://opengameart.org/content/universal-animation-library",
+      "note": "社区资源条目，记录 Quaternius Universal Animation Library 与 CC0 授权。"
+    }
+  ],
+  "items": [
+    {
+      "file": "models/UAL1_Standard.glb",
+      "name": "人形角色动作展示模型",
+      "kind": "3D角色动作库",
+      "anims": [
+        "A_TPose",
+        "Crouch_Fwd_Loop",
+        "Crouch_Idle_Loop",
+        "Dance_Loop",
+        "Death01",
+        "Driving_Loop",
+        "Fixing_Kneeling",
+        "Hit_Chest",
+        "Hit_Head",
+        "Idle_Loop",
+        "Idle_Talking_Loop",
+        "Idle_Torch_Loop",
+        "Interact",
+        "Jog_Fwd_Loop",
+        "Jump_Land",
+        "Jump_Loop",
+        "Jump_Start",
+        "PickUp_Table",
+        "Pistol_Aim_Down",
+        "Pistol_Aim_Neutral",
+        "Pistol_Aim_Up",
+        "Pistol_Idle_Loop",
+        "Pistol_Reload",
+        "Pistol_Shoot",
+        "Punch_Cross",
+        "Punch_Jab",
+        "Push_Loop",
+        "Roll",
+        "Sitting_Enter",
+        "Sitting_Exit",
+        "Sitting_Idle_Loop",
+        "Sitting_Talking_Loop",
+        "Spell_Simple_Enter",
+        "Spell_Simple_Exit",
+        "Spell_Simple_Idle_Loop",
+        "Spell_Simple_Shoot",
+        "Sprint_Loop",
+        "Swim_Fwd_Loop",
+        "Swim_Idle_Loop",
+        "Sword_Attack",
+        "Sword_Idle",
+        "Walk_Formal_Loop",
+        "Walk_Loop"
+      ]
+    }
+  ]
+}

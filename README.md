@@ -35,6 +35,8 @@ textures/                散装贴图
 | packs/blender-heroes | 战士（带动画）、暗影魔 | 自有素材 | 游戏2怪物系统 |
 | packs/sunset-shrine | 兽人、史莱姆、蜘蛛（均带动画） | 自有素材 | 落日神殿 |
 | packs/quaternius-ultimate-monsters | 40 只怪物（各 14 段动画，Draco 压缩） | CC0 1.0 | Quaternius Ultimate Monsters |
+| packs/quaternius-universal-animation-library | 43 段通用人形动作（标准版，含 GLB） | CC0 1.0 | Quaternius |
+| packs/quaternius-universal-animation-library-2 | 43 段动作（连击、跑酷、农耕、僵尸等） | CC0 1.0 | Quaternius |
 
 ## 3D VFX 特效
 | 目录 | 内容 | 许可 | 来源 |
@@ -47,6 +49,10 @@ textures/                散装贴图
 
 ## 博主推荐与外部购买入口
 推荐目录区分实际入库素材与外部付费作品。未购买/未下载的资源不会标记为已入库二进制文件。
+
+- [3D 角色动作推荐索引](packs/recommendations/creator-3d-character-actions.json)
+- [Quaternius UAL1 动作包清单](packs/quaternius-universal-animation-library/manifest.json)
+- [Quaternius UAL2 动作包清单](packs/quaternius-universal-animation-library-2/manifest.json)
 
 ## 素材博物馆
 3D 展馆入口在大厅：`games/asset-museum`（jmqxgp.5yu.fun），展品数据取自本仓库。

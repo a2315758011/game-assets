@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-12",
+  "title": "博主与社区推荐的 3D 角色动作资源",
+  "policy": "区分已下载入库与仅登记官方入口；只有二进制文件实际进入 packs 并通过校验后才标记 imported。优先 CC0、可商用、FBX/GLB、Humanoid 可重定向资源。",
+  "recommendation_sources": [
+    {
+      "name": "Free Game Dev Assets",
+      "url": "https://github.com/TMHSDigital/Free-Game-Dev-Assets/blob/main/catalog/animation/quaternius-universal-animation-library.md",
+      "note": "社区整理的免费游戏动作资源目录，将 Quaternius UAL 列为可重定向的人形动作库。"
+    },
+    {
+      "name": "OpenGameArt",
+      "url": "https://opengameart.org/content/universal-animation-library",
+      "note": "社区资源条目，记录 Quaternius Universal Animation Library 与 CC0 授权。"
+    }
+  ],
+  "resources": [
+    {
+      "id": "quaternius-universal-animation-library",
+      "name": "Quaternius Universal Animation Library（标准免费版）",
+      "creator": "Quaternius",
+      "status": "imported",
+      "license": "CC0 1.0 Universal",
+      "clip_count": 43,
+      "format": [
+        "GLB"
+      ],
+      "warehouse_path": "packs/quaternius-universal-animation-library",
+      "official_page": "https://quaternius.com/packs/universalanimationlibrary.html",
+      "download_page": "https://quaternius.itch.io/universal-animation-library",
+      "notes": "Standard 免费版；压缩后 2.54 MB；43 个动画名称已与原文件逐项比对。"
+    },
+    {
+      "id": "quaternius-universal-animation-library-2",
+      "name": "Quaternius Universal Animation Library 2（标准免费版）",
+      "creator": "Quaternius",
+      "status": "imported",
+      "license": "CC0 1.0 Universal",
+      "clip_count": 43,
+      "format": [
+        "GLB"
+      ],
+      "warehouse_path": "packs/quaternius-universal-animation-library-2",
+      "official_page": "https://quaternius.com/packs/universalanimationlibrary2.html",
+      "download_page": "https://quaternius.itch.io/universal-animation-library-2",
+      "notes": "Standard 免费版；压缩后 2.68 MB；43 个动画名称已与原文件逐项比对。"
+    },
+    {
+      "id": "kaykit-character-animations",
+      "name": "KayKit Character Animations",
+      "creator": "Kay Lousberg",
+      "status": "official_link_only",
+      "license": "CC0 1.0",
+      "clip_count": 161,
+      "format": [
+        "FBX",
+        "GLTF"
+      ],
+      "rigs": [
+        "Rig_Medium",
+        "Rig_Large"
+      ],
+      "official_page": "https://kaylousberg.com/game-assets/character-animations",
+      "download_page": "https://kaylousberg.itch.io/kaykit-character-animations",
+      "notes": "官方页面列出 161 段免费人形动作，含移动、近战、远程、施法、工具、互动；尚未复制入库。"
+    },
+    {
+      "id": "rokoko-fight-13",
+      "name": "Rokoko 13 Free Fight Animations",
+      "creator": "Rokoko / Sam Lazarus",
+      "status": "official_link_only",
+      "license": "Rokoko 免费资源条款；官方页面明确允许商业项目使用，非 CC0",
+      "clip_count": 13,
+      "format": [
+        "FBX"
+      ],
+      "skeleton": "Mixamo",
+      "fps": 30,
+      "official_page": "https://www.rokoko.com/resources/rokoko-mocap-13-free-fight-animations",
+      "notes": "免费格斗动作；官方页面需要填写表单获取下载。"
+    },
+    {
+      "id": "rokoko-walk-run-16",
+      "name": "Rokoko 16 Free Walk and Run Cycles",
+      "creator": "Rokoko / Sam Lazarus",
+      "status": "official_link_only",
+      "license": "Rokoko 免费资源条款；官方页面明确允许商业项目使用，非 CC0",
+      "clip_count": 16,
+      "format": [
+        "FBX"
+      ],
+      "skeleton": "Mixamo",
+      "fps": 30,
+      "official_page": "https://www.rokoko.com/resources/rokoko-mocap-16-free-walk-and-run-cycle-animations",
+      "notes": "步行、跑步循环；尚未复制入库。"
+    },
+    {
+      "id": "rokoko-idle-10",
+      "name": "Rokoko 10 Free Everyday Idle Animations",
+      "creator": "Rokoko / Sam Lazarus",
+      "status": "official_link_only",
+      "license": "Rokoko 免费资源条款；官方页面明确允许商业项目使用，非 CC0",
+      "clip_count": 10,
+      "format": [
+        "FBX"
+      ],
+      "skeleton": "Mixamo",
+      "fps": 30,
+      "official_page": "https://www.rokoko.com/resources/rokoko-mocap-10-free-everyday-idle-animations",
+      "notes": "日常待机动作；尚未复制入库。"
+    },
+    {
+      "id": "rokoko-magic",
+      "name": "Rokoko Free Magic-Themed Animations",
+      "creator": "Rokoko",
+      "status": "official_link_only",
+      "license": "Rokoko 免费资源条款；官方页面明确允许商业项目使用，非 CC0",
+      "format": [
+        "FBX"
+      ],
+      "skeletons": [
+        "Mixamo",
+        "Unreal Engine 4/5",
+        "Human IK"
+      ],
+      "fps": 30,
+      "official_page": "https://www.rokoko.com/resources/rokoko-mocap-free-magic-themed-animations",
+      "notes": "施法动作；尚未复制入库。"
+    },
+    {
+      "id": "rokoko-zombie-12",
+      "name": "Rokoko 12 Free Zombie Animations",
+      "creator": "Rokoko / Sam Lazarus",
+      "status": "official_link_only",
+      "license": "Rokoko 免费资源条款；官方页面明确允许商业项目使用，非 CC0",
+      "clip_count": 12,
+      "format": [
+        "FBX"
+      ],
+      "skeleton": "Mixamo",
+      "fps": 30,
+      "official_page": "https://www.rokoko.com/resources/rokoko-mocap-12-free-zombie-animations",
+      "notes": "僵尸移动与攻击动作；尚未复制入库。"
+    }
+  ]
+}

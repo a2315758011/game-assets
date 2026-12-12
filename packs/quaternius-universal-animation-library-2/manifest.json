@@ -1,0 +1,112 @@
+{
+  "id": "quaternius-universal-animation-library-2",
+  "name": "Quaternius Universal Animation Library 2（标准免费版）",
+  "creator": "Quaternius",
+  "contributors": [
+    "Gonzalo Furnier"
+  ],
+  "source": "Quaternius 官方免费 Standard 下载包",
+  "source_url": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "download_url": "https://quaternius.itch.io/universal-animation-library-2",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "format": [
+    "GLB"
+  ],
+  "rig": "Universal humanoid rig（UE5 Mannequin 风格骨骼命名）",
+  "compatibility": [
+    "Godot",
+    "Unity",
+    "Unreal Engine 5+"
+  ],
+  "retargeting": true,
+  "root_motion": false,
+  "count": 43,
+  "tags": [
+    "3D角色",
+    "角色动作",
+    "人形骨骼",
+    "动作库",
+    "GLB",
+    "骨骼重定向",
+    "游戏开发",
+    "CC0"
+  ],
+  "description": "43 段标准版动作，补充攀爬、采集、农耕、浇水、开箱、消耗品、格挡、盾冲、滑铲、剑术连击、砍树、搬运、僵尸移动与攻击等。官方完整版 130+，本次入库的是免费 Standard 版。",
+  "archive_sha256": "4008EA208A604773A2B2177D965F0F5D3195498B5BF838C3F5785D68E95F2A68",
+  "optimization": {
+    "tool": "@gltf-transform/cli",
+    "version": "4.5.1",
+    "method": "optimize --compress quantize；保留动画；不做网格简化",
+    "original_bytes": 8091444,
+    "optimized_bytes": 2684680,
+    "sha256": "C35890B35F34287730B5166C2F05E6126591874F16C02B49DA1A67B71F3315FC",
+    "required_extensions": [
+      "KHR_mesh_quantization"
+    ]
+  },
+  "recommendation_sources": [
+    {
+      "name": "Free Game Dev Assets",
+      "url": "https://github.com/TMHSDigital/Free-Game-Dev-Assets/blob/main/catalog/animation/quaternius-universal-animation-library.md",
+      "note": "社区整理的免费游戏动作资源目录，将 Quaternius UAL 列为可重定向的人形动作库。"
+    },
+    {
+      "name": "OpenGameArt",
+      "url": "https://opengameart.org/content/universal-animation-library",
+      "note": "社区资源条目，记录 Quaternius Universal Animation Library 与 CC0 授权。"
+    }
+  ],
+  "items": [
+    {
+      "file": "models/UAL2_Standard.glb",
+      "name": "人形角色动作展示模型",
+      "kind": "3D角色动作库",
+      "anims": [
+        "A_TPose",
+        "Chest_Open",
+        "ClimbUp_1m",
+        "Consume",
+        "Farm_Harvest",
+        "Farm_PlantSeed",
+        "Farm_Watering",
+        "Hit_Knockback",
+        "Idle_FoldArms_Loop",
+        "Idle_Lantern_Loop",
+        "Idle_No_Loop",
+        "Idle_Rail_Call",
+        "Idle_Rail_Loop",
+        "Idle_Shield_Break",
+        "Idle_Shield_Loop",
+        "Idle_TalkingPhone_Loop",
+        "LayToIdle",
+        "Melee_Hook",
+        "Melee_Hook_Rec",
+        "NinjaJump_Idle_Loop",
+        "NinjaJump_Land",
+        "NinjaJump_Start",
+        "OverhandThrow",
+        "Shield_Dash",
+        "Shield_OneShot",
+        "Slide_Exit",
+        "Slide_Loop",
+        "Slide_Start",
+        "Sword_Block",
+        "Sword_Dash",
+        "Sword_Heavy_Combo",
+        "Sword_Regular_A",
+        "Sword_Regular_A_Rec",
+        "Sword_Regular_B",
+        "Sword_Regular_B_Rec",
+        "Sword_Regular_C",
+        "Sword_Regular_Combo",
+        "TreeChopping_Loop",
+        "Walk_Carry_Loop",
+        "Yes",
+        "Zombie_Idle_Loop",
+        "Zombie_Scratch",
+        "Zombie_Walk_Fwd_Loop"
+      ]
+    }
+  ]
+}
