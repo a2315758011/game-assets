@@ -40,6 +40,7 @@ textures/                散装贴图
 | packs/quaternius-universal-animation-library-2 | 43 段动作（连击、跑酷、农耕、僵尸等） | CC0 1.0 | Quaternius |
 | packs/kaykit-character-animations | 161 段官方标称动作；14 个 GLB 动作组 + 2 个骨架预览模型 | CC0 1.0 | Kay Lousberg / KayKit |
 | packs/3dassets-dev-blogger-picks | 12 件怪物、动物、建筑、塔防与载具 GLB；二进制已镜像入库（2.58 MB） | CC0 1.0 | 3DAssets.dev（平台由宋宋推荐） |
+| packs/3dassets-dev-buildings | 30 栋环球建筑 GLB（奇幻城镇、中世纪村落、日式城下町、中式宫殿园林、韩屋、希腊海岛、运河小镇、维京、西部、丛林神庙、雪村、渔港、月球基地），二进制已镜像入库（17 MB） | CC0 1.0 | 3DAssets.dev buildings 分类 |
 
 ## 3D VFX 特效
 | 目录 | 内容 | 许可 | 来源 |
