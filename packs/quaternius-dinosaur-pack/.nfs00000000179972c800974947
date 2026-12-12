@@ -1,0 +1,17 @@
+{
+  "id": "quaternius-dinosaur-pack",
+  "name": "Quaternius 史前巨兽包",
+  "source": "Quaternius Patreon 免费模型（Dinosaur Animated Pack 2018-12），经 GitHub beep2bleep/FreeAssetsByKenneyNLandQuaternius 镜像获取；FBX2glTF 转 GLB 后 Draco 压缩",
+  "license": "CC0 1.0（包内 License.txt 标注 CC0 1.0 Universal，Quaternius 官方许可）",
+  "license_url": "https://quaternius.com/",
+  "tags": ["恐龙", "怪物", "动画", "GLB", "Draco"],
+  "count": 6,
+  "items": [
+    {"file": "models/Trex.glb", "name": "T-Rex", "anims": ["Attack", "Death", "Idle", "Jump", "Run", "Walk"]},
+    {"file": "models/Velociraptor.glb", "name": "Velociraptor", "anims": ["Attack", "Death", "Idle", "Jump", "Run", "Walk"]},
+    {"file": "models/Triceratops.glb", "name": "Triceratops", "anims": ["Attack", "Death", "Idle", "Jump", "Run", "Walk"]},
+    {"file": "models/Stegosaurus.glb", "name": "Stegosaurus", "anims": ["Attack", "Death", "Idle", "Jump", "Run", "Walk"]},
+    {"file": "models/Apatosaurus.glb", "name": "Apatosaurus", "anims": ["Attack", "Death", "Idle", "Jump", "Run", "Walk"]},
+    {"file": "models/Parasaurolophus.glb", "name": "Parasaurolophus", "anims": ["Attack", "Death", "Idle", "Jump", "Run", "Walk"]}
+  ]
+}

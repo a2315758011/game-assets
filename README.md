@@ -41,6 +41,8 @@ textures/                散装贴图
 | packs/kaykit-character-animations | 161 段官方标称动作；14 个 GLB 动作组 + 2 个骨架预览模型 | CC0 1.0 | Kay Lousberg / KayKit |
 | packs/3dassets-dev-blogger-picks | 12 件怪物、动物、建筑、塔防与载具 GLB；二进制已镜像入库（2.58 MB） | CC0 1.0 | 3DAssets.dev（平台由宋宋推荐） |
 | packs/3dassets-dev-buildings | 30 栋环球建筑 GLB（奇幻城镇、中世纪村落、日式城下町、中式宫殿园林、韩屋、希腊海岛、运河小镇、维京、西部、丛林神庙、雪村、渔港、月球基地），二进制已镜像入库（17 MB） | CC0 1.0 | 3DAssets.dev buildings 分类 |
+| packs/quaternius-monster-pack-2 | 13 只怪物（蝙蝠、龙、骷髅、史莱姆、蛙、鼠、蛇×2、蜘蛛、黄蜂、哥布林、僵尸×2，均带攻击/死亡/移动动画，Draco 压缩） | CC0 1.0 | Quaternius Patreon 免费包（beep2bleep 镜像） |
+| packs/quaternius-dinosaur-pack | 6 只史前巨兽（霸王龙、迅猛龙、三角龙、剑龙、雷龙、副栉龙，均带动画，Draco 压缩） | CC0 1.0 | Quaternius Patreon 免费包（beep2bleep 镜像） |
 
 ## 3D VFX 特效
 | 目录 | 内容 | 许可 | 来源 |
