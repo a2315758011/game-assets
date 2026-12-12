@@ -54,6 +54,7 @@ textures/                散装贴图
 推荐目录区分实际入库素材与仅登记的外部直链。未下载/未复制的资源不会标记为本仓库二进制文件。
 
 - [3D 角色动作推荐索引](packs/recommendations/creator-3d-character-actions.json)
+- [Christina Creates Games · 高质量 3D 资产博主精选（11 项，含推荐证据与官方购买入口）](packs/recommendations/christina-creates-games-3d-picks.json)
 - [3DAssets.dev 博主推荐模型精选（12 件，已镜像入库）](packs/3dassets-dev-blogger-picks/manifest.json)
 - [Quaternius UAL1 动作包清单](packs/quaternius-universal-animation-library/manifest.json)
 - [Quaternius UAL2 动作包清单](packs/quaternius-universal-animation-library-2/manifest.json)
