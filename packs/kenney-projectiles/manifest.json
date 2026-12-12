@@ -1,0 +1,195 @@
+{
+  "id": "kenney-projectiles",
+  "name": "Kenney 子弹与投掷物包",
+  "source": "Kenney 官方素材站（kenney.nl），从 Tower Defense Kit、Blaster Kit、Platformer Kit、Mini Characters 四个包中按子弹/弹药/投掷物用途精选",
+  "source_url": "https://kenney.nl/assets/tower-defense-kit",
+  "license": "CC0 1.0 Universal（Kenney 官方页标注）",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "format": [
+    "GLB"
+  ],
+  "storage_mode": "mirrored_cc0_glb",
+  "binary_imported": true,
+  "note": "17 个 GLB 于 2026-12-13 从 kenney.nl 官方签名下载地址获取并镜像入库；均为未压缩原始 GLB，单文件 4-20KB。",
+  "tags": [
+    "子弹",
+    "弹药",
+    "投掷物",
+    "GLB",
+    "CC0",
+    "已镜像入库"
+  ],
+  "count": 17,
+  "items": [
+    {
+      "name": "塔防子弹",
+      "file": "weapon-ammo-bullet.glb",
+      "kind": "子弹",
+      "category": "弹药",
+      "sourceUrl": "https://kenney.nl/assets/tower-defense-kit",
+      "asset_id": "497",
+      "sha256": "ef128e48f9f6f7b99863cf7a1e3244e3f155bfe0062be91e34b91cb1e1037ed6",
+      "bytes": 16640
+    },
+    {
+      "name": "塔防炮弹",
+      "file": "weapon-ammo-cannonball.glb",
+      "kind": "炮弹",
+      "category": "弹药",
+      "sourceUrl": "https://kenney.nl/assets/tower-defense-kit",
+      "asset_id": "498",
+      "sha256": "4391846f4e906e985979ee12dd82085118690762c0119bedc48ff027ac2865c4",
+      "bytes": 19688
+    },
+    {
+      "name": "塔防箭矢",
+      "file": "weapon-ammo-arrow.glb",
+      "kind": "箭矢",
+      "category": "弹药",
+      "sourceUrl": "https://kenney.nl/assets/tower-defense-kit",
+      "asset_id": "499",
+      "sha256": "a09f256df1c01a68eb7012619c754f0a841fb66d438fee4274c53a643496a6dd",
+      "bytes": 9040
+    },
+    {
+      "name": "塔防巨石弹",
+      "file": "weapon-ammo-boulder.glb",
+      "kind": "投掷物",
+      "category": "弹药",
+      "sourceUrl": "https://kenney.nl/assets/tower-defense-kit",
+      "asset_id": "500",
+      "sha256": "6ce30160577b0f2af17d34ae39d39f2cc81a02cf6570427f3036f3de0d2aaed9",
+      "bytes": 10192
+    },
+    {
+      "name": "泡沫弹",
+      "file": "bullet-foam.glb",
+      "kind": "子弹",
+      "category": "弹药",
+      "sourceUrl": "https://kenney.nl/assets/blaster-kit",
+      "asset_id": "501",
+      "sha256": "af03c14f053f64c9d351643ec3d5d0a05210e1234fcd2534f7dac3deab7fa515",
+      "bytes": 4112
+    },
+    {
+      "name": "泡沫弹·加粗",
+      "file": "bullet-foam-thick.glb",
+      "kind": "子弹",
+      "category": "弹药",
+      "sourceUrl": "https://kenney.nl/assets/blaster-kit",
+      "asset_id": "502",
+      "sha256": "ac12699af02e969be9860794d20f1750505273128864a27bff9393d7d6d3786f",
+      "bytes": 4124
+    },
+    {
+      "name": "泡沫弹·尖头",
+      "file": "bullet-foam-tip.glb",
+      "kind": "子弹",
+      "category": "弹药",
+      "sourceUrl": "https://kenney.nl/assets/blaster-kit",
+      "asset_id": "503",
+      "sha256": "e3f99099d6ec946f053c23cba0f83f6d5b674f217e4f46325659f4dfa6747d3a",
+      "bytes": 5744
+    },
+    {
+      "name": "泡沫弹·尖头加粗",
+      "file": "bullet-foam-tip-thick.glb",
+      "kind": "子弹",
+      "category": "弹药",
+      "sourceUrl": "https://kenney.nl/assets/blaster-kit",
+      "asset_id": "504",
+      "sha256": "27cedf72c41ff00ca1034eca4fb71b9d6e096f538f86f1f0221f9aa4350b6b58",
+      "bytes": 5756
+    },
+    {
+      "name": "手雷 A",
+      "file": "grenade-a.glb",
+      "kind": "投掷物",
+      "category": "弹药",
+      "sourceUrl": "https://kenney.nl/assets/blaster-kit",
+      "asset_id": "505",
+      "sha256": "8b67f9500005efee816f3fe72eb00bcded0282f7a9916f4436bf923877d8a89f",
+      "bytes": 19280
+    },
+    {
+      "name": "手雷 B",
+      "file": "grenade-b.glb",
+      "kind": "投掷物",
+      "category": "弹药",
+      "sourceUrl": "https://kenney.nl/assets/blaster-kit",
+      "asset_id": "506",
+      "sha256": "d36dfabf6c8b5d40ffead1d421934b4aae126f0e55a500d78f1b7d3ddaa4c7cc",
+      "bytes": 16216
+    },
+    {
+      "name": "弹匣·大",
+      "file": "clip-large.glb",
+      "kind": "弹匣",
+      "category": "弹药",
+      "sourceUrl": "https://kenney.nl/assets/blaster-kit",
+      "asset_id": "507",
+      "sha256": "47dff38cf9636abf15cf518324f1612d9409e6b1066d99da249047219e41379e",
+      "bytes": 7808
+    },
+    {
+      "name": "弹匣·小",
+      "file": "clip-small.glb",
+      "kind": "弹匣",
+      "category": "弹药",
+      "sourceUrl": "https://kenney.nl/assets/blaster-kit",
+      "asset_id": "508",
+      "sha256": "3501c4c2a1671379643219fc1ea581c9162da0986363cf0f7b1a214c647b5c37",
+      "bytes": 7808
+    },
+    {
+      "name": "平台箭矢",
+      "file": "arrow.glb",
+      "kind": "箭矢",
+      "category": "弹药",
+      "sourceUrl": "https://kenney.nl/assets/platformer-kit",
+      "asset_id": "509",
+      "sha256": "d5f8976211b51976efb0c83b4eb6a1e427af6bcaa60932c90e8010427cdd5664",
+      "bytes": 7564
+    },
+    {
+      "name": "平台箭矢·一束",
+      "file": "arrows.glb",
+      "kind": "箭矢",
+      "category": "弹药",
+      "sourceUrl": "https://kenney.nl/assets/platformer-kit",
+      "asset_id": "510",
+      "sha256": "4de2d6446e83a2014e88416583a56829749eb843b7c313bf218490f15b0326ad",
+      "bytes": 9916
+    },
+    {
+      "name": "炸弹",
+      "file": "bomb.glb",
+      "kind": "投掷物",
+      "category": "弹药",
+      "sourceUrl": "https://kenney.nl/assets/platformer-kit",
+      "asset_id": "511",
+      "sha256": "7ad6652d9f2837d6c2fe1c40ca779afff85c6b58eee7b4a58d1acd8864c873ea",
+      "bytes": 16664
+    },
+    {
+      "name": "迷你弓箭",
+      "file": "weapon-arrow.glb",
+      "kind": "箭矢",
+      "category": "弹药",
+      "sourceUrl": "https://kenney.nl/assets/mini-characters",
+      "asset_id": "512",
+      "sha256": "58788069d823cd9509700d4fd58c2c6b74baf1968855582a80505e016d7a6be2",
+      "bytes": 7296
+    },
+    {
+      "name": "迷你弓",
+      "file": "weapon-bow.glb",
+      "kind": "弓",
+      "category": "弹药",
+      "sourceUrl": "https://kenney.nl/assets/mini-characters",
+      "asset_id": "513",
+      "sha256": "aafc921de06ad9314ce27efc03302c26d28caa72a70a84ce627dded3b3e44b94",
+      "bytes": 8704
+    }
+  ]
+}

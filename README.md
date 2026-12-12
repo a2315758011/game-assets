@@ -55,6 +55,7 @@ textures/                散装贴图
 | packs/kenney-mini-characters | 12 只迷你小人（男女各 6 款，各 32 段动作，蒙皮绑定） | CC0 1.0 | Kenney Mini Characters（Cinevva CC0 转载） |
 | packs/quaternius-ultimate-animated-characters | 10 只标准人形角色（士兵/骑士/僵尸男女款等，各 17 段动作） | CC0 1.0 | Quaternius Ultimate Animated Characters（Cinevva CC0 转载） |
 | packs/quaternius-zombie-apocalypse-kit | 60 件僵尸启示录套件（4 只僵尸各 9-16 段动画、4 名幸存者各 20 段动画、德牧/巴哥、6 辆载具、9 件武器、末日街道道具） | CC0 1.0 | Quaternius Zombie Apocalypse Kit（Cinevva 转载 + WarLike-Engine 官方源档案镜像扩充） |
+| packs/kenney-projectiles | 17 件子弹与投掷物 GLB（塔防子弹/炮弹/箭矢/巨石弹、泡沫弹×4、手雷×2、弹匣×2、平台箭矢×2、炸弹、迷你弓箭/弓，4-20KB） | CC0 1.0 | Kenney Tower Defense / Blaster / Platformer / Mini Characters 官方包 |
 | packs/animated-mechanisms-picks | 53 件机关与陷阱 GLB（地刺/落石/摆斧/滚石/飞镖墙/压力板/拉杆/齿轮/曲柄/各类门闸/吊桥/囚笼/宝箱/火把等，取自 Animated Mechanisms Kit 与 Dungeon Room Builder 两系列，1.25 MB） | CC0 1.0 | 3DAssets.dev 机关套件精选 |
 
 ## 3D VFX 特效
