@@ -13,6 +13,11 @@
       "name": "OpenGameArt",
       "url": "https://opengameart.org/content/universal-animation-library",
       "note": "社区资源条目，记录 Quaternius Universal Animation Library 与 CC0 授权。"
+    },
+    {
+      "name": "Rokoko 官方免费动作库",
+      "url": "https://www.rokoko.com/free-resources",
+      "note": "Rokoko 官方免费动作资源总目录；多套 FBX 动捕明确允许商业项目使用，部分下载需提交表单；每套单独记录授权与骨骼规格。"
     }
   ],
   "resources": [
@@ -142,6 +147,66 @@
       "fps": 30,
       "official_page": "https://www.rokoko.com/resources/rokoko-mocap-12-free-zombie-animations",
       "notes": "僵尸移动与攻击动作；尚未复制入库。"
+    },
+    {
+      "id": "rokoko-martial-arts-6",
+      "name": "Rokoko 6 Free Martial Arts Animations",
+      "creator": "Rokoko / Sam Lazarus",
+      "status": "official_link_only",
+      "license": "Rokoko 免费资源条款；官方页面明确允许商业项目使用，非 CC0",
+      "clip_count": 6,
+      "format": [
+        "FBX"
+      ],
+      "skeleton": "Mixamo",
+      "fps": 30,
+      "official_page": "https://www.rokoko.com/resources/rokoko-mocap-6-free-martial-arts-animations",
+      "notes": "全身动作捕捉，官方明确允许用于商业项目；Mixamo 骨架可重定向。下载需提交官网表单，尚未下载入库。"
+    },
+    {
+      "id": "rokoko-dance-13",
+      "name": "Rokoko 13 Free Dance Animations",
+      "creator": "Rokoko / Sam Lazarus",
+      "status": "official_link_only",
+      "license": "Rokoko 免费资源条款；官方页面明确允许商业项目使用，非 CC0",
+      "clip_count": 13,
+      "format": [
+        "FBX"
+      ],
+      "skeleton": "Mixamo",
+      "fps": 30,
+      "official_page": "https://www.rokoko.com/resources/rokoko-mocap-13-free-dance-animations",
+      "notes": "全身舞蹈动作捕捉；官方明确允许用于商业项目；Mixamo 骨架可重定向。下载需提交官网表单，尚未下载入库。"
+    },
+    {
+      "id": "rokoko-superhero-15",
+      "name": "Rokoko 15 Free Superhero Animations",
+      "creator": "Rokoko / Sam Lazarus",
+      "status": "official_link_only",
+      "license": "Rokoko 免费资源条款；官方页面明确允许商业项目使用，非 CC0",
+      "clip_count": 15,
+      "format": [
+        "FBX"
+      ],
+      "skeleton": "Mixamo",
+      "fps": 30,
+      "official_page": "https://www.rokoko.com/resources/rokoko-mocap-15-free-superhero-animations",
+      "notes": "全身超级英雄风格动作捕捉；官方明确允许用于商业项目；Mixamo 骨架可重定向。下载需提交官网表单，尚未下载入库。"
+    },
+    {
+      "id": "rokoko-gun-11",
+      "name": "Rokoko 11 Free Gun Animations",
+      "creator": "Rokoko / Sam Lazarus",
+      "status": "official_link_only",
+      "license": "Rokoko 免费资源条款；官方页面明确允许商业项目使用，非 CC0",
+      "clip_count": 11,
+      "format": [
+        "FBX"
+      ],
+      "skeleton": "Mixamo",
+      "fps": 30,
+      "official_page": "https://www.rokoko.com/resources/rokoko-mocap-11-free-gun-animations",
+      "notes": "枪械持握与操作动作捕捉；官方页面明确允许用于商业项目。下载需提交官网表单，尚未下载入库。"
     }
   ]
 }
