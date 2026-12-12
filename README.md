@@ -42,7 +42,8 @@ textures/                散装贴图
 | vfx/holokat-3d-world-effects | 16 种实时 3D 环境特效、2 张 36 帧火焰/爆炸/烟雾 Flipbook 图集 | MIT | Holokat |
 
 - [Holokat 3D World Effects 使用说明](vfx/holokat-3d-world-effects/README.md)
-- [博主推荐：Gabriel Aguiar Prod. 3D VFX 套件目录](vfx/recommendations/gabriel-aguiar-prod.json)
+- [多位 VFX 创作者推荐索引](vfx/recommendations/creator-vfx-index.json)
+- [Gabriel Aguiar Prod. 3D VFX 套件目录](vfx/recommendations/gabriel-aguiar-prod.json)
 
 ## 博主推荐与外部购买入口
 推荐目录区分实际入库素材与外部付费作品。未购买/未下载的资源不会标记为已入库二进制文件。

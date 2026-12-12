@@ -1,0 +1,62 @@
+{
+  "checkedAt": "2026-12-12",
+  "note": "此目录区分已镜像入库、免费但授权未确认、以及外部付费资源。只有明确许可允许再分发的文件才复制到本仓库。",
+  "creators": [
+    {
+      "creator": "Gabriel Aguiar Prod.",
+      "type": "YouTube VFX creator",
+      "channel": "https://www.youtube.com/@GabrielAguiarProd",
+      "evidence": "https://www.youtube.com/channel/UCtb1s859RTxx-RIgFs5ZVQA",
+      "resources": "./gabriel-aguiar-prod.json",
+      "status": "4 个 Unity VFX 套件已登记；均为外部付费资源，不镜像原始购买文件。"
+    },
+    {
+      "creator": "Eric Wang · Unity VFX Artist",
+      "type": "Itch.io creator",
+      "profile": "https://wangray0110.itch.io/",
+      "resources": [
+        {
+          "name": "Free Unity Game VFX Collection (URP)",
+          "url": "https://wangray0110.itch.io/free-unity-game-vfx-collectionurp",
+          "engine": "Unity 2022.3.45f1 / URP",
+          "contents": "10 个 Unity Particle System 魔法特效 Prefab，下载包约 4.6 MB。",
+          "price": "免费 / Name your price",
+          "license": "页面未明确标注",
+          "status": "已登记；未镜像，商用与再分发前需向作者确认授权。"
+        }
+      ]
+    },
+    {
+      "creator": "cs5475",
+      "type": "Itch.io game VFX creator",
+      "profile": "https://cs5475.itch.io/",
+      "resources": [
+        {
+          "name": "Free Retro 3D Effects",
+          "url": "https://cs5475.itch.io/free-retro-3d-effects",
+          "engine": "Unity / Godot 4",
+          "contents": "N64/PS1 风格爆炸、烟雾、火焰 3D Flipbook 特效；4×4 Texture Sheet Animation。",
+          "price": "免费",
+          "license": "CC0 1.0",
+          "status": "已登记外部下载入口；尚未镜像文件。"
+        }
+      ]
+    },
+    {
+      "creator": "Acidlemon Games",
+      "type": "Itch.io game asset creator",
+      "profile": "https://acidlemongaming.itch.io/",
+      "resources": [
+        {
+          "name": "Free Sampler (CC0)",
+          "url": "https://acidlemongaming.itch.io/free-sampler",
+          "engine": "Godot / Three.js / Unity / Unreal / Blender",
+          "contents": "5 个低模道具和 2 张投射物 VFX Sprite Sheets（墨水与等离子弹）；GLB/FBX/PNG。",
+          "price": "免费",
+          "license": "CC0 1.0",
+          "status": "已登记外部下载入口；未镜像。"
+        }
+      ]
+    }
+  ]
+}
