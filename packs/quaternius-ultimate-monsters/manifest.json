@@ -1,0 +1,661 @@
+{
+  "id": "quaternius-ultimate-monsters",
+  "name": "Quaternius 终极怪物包",
+  "source": "Quaternius Ultimate Monsters（经 GitHub drcmda/projects 镜像获取，gltf-transform Draco 压缩版）",
+  "license": "CC0 1.0（Quaternius 官方页与 poly.pizza 均标注 Public Domain CC0）",
+  "license_url": "https://quaternius.com/packs/ultimatemonsters.html",
+  "tags": [
+    "怪物",
+    "动画",
+    "GLB",
+    "Draco"
+  ],
+  "count": 40,
+  "items": [
+    {
+      "file": "models/Alien.glb",
+      "name": "Alien",
+      "anims": [
+        "Death",
+        "Duck",
+        "HitReact",
+        "Idle",
+        "Jump",
+        "Jump_Idle",
+        "Jump_Land",
+        "No",
+        "Punch",
+        "Run",
+        "Walk",
+        "Wave",
+        "Weapon",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Alpaking.glb",
+      "name": "Alpaking",
+      "anims": [
+        "Death",
+        "Fast_Flying",
+        "Flying_Idle",
+        "Headbutt",
+        "HitReact",
+        "No",
+        "Punch",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Alpaking_Evolved.glb",
+      "name": "Alpaking_Evolved",
+      "anims": [
+        "Death",
+        "Fast_Flying",
+        "Flying_Idle",
+        "Headbutt",
+        "HitReact",
+        "No",
+        "Punch",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Armabee.glb",
+      "name": "Armabee",
+      "anims": [
+        "Death",
+        "Fast_Flying",
+        "Flying_Idle",
+        "Headbutt",
+        "HitReact",
+        "No",
+        "Punch",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Armabee_Evolved.glb",
+      "name": "Armabee_Evolved",
+      "anims": [
+        "Death",
+        "Fast_Flying",
+        "Flying_Idle",
+        "Headbutt",
+        "HitReact",
+        "No",
+        "Punch",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Birb.glb",
+      "name": "Birb",
+      "anims": [
+        "Death",
+        "Duck",
+        "HitReact",
+        "Idle",
+        "Jump",
+        "Jump_Idle",
+        "Jump_Land",
+        "No",
+        "Punch",
+        "Run",
+        "Walk",
+        "Wave",
+        "Weapon",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/BlueDemon.glb",
+      "name": "BlueDemon",
+      "anims": [
+        "Idle"
+      ]
+    },
+    {
+      "file": "models/Bunny.glb",
+      "name": "Bunny",
+      "anims": [
+        "Death",
+        "Duck",
+        "HitReact",
+        "Idle",
+        "Jump",
+        "Jump_Idle",
+        "Jump_Land",
+        "No",
+        "Punch",
+        "Run",
+        "Walk",
+        "Wave",
+        "Weapon",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Cactoro.glb",
+      "name": "Cactoro",
+      "anims": [
+        "Death",
+        "Duck",
+        "HitReact",
+        "Idle",
+        "Jump",
+        "Jump_Idle",
+        "Jump_Land",
+        "No",
+        "Punch",
+        "Run",
+        "Walk",
+        "Wave",
+        "Weapon",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Cat.glb",
+      "name": "Cat",
+      "anims": [
+        "Bite_Front",
+        "Dance",
+        "Death",
+        "HitRecieve",
+        "Idle",
+        "Jump",
+        "No",
+        "Walk",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Chicken.glb",
+      "name": "Chicken",
+      "anims": [
+        "Bite_Front",
+        "Dance",
+        "Death",
+        "HitRecieve",
+        "Idle",
+        "Jump",
+        "No",
+        "Walk",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Demon.glb",
+      "name": "Demon",
+      "anims": [
+        "Death",
+        "Duck",
+        "HitReact",
+        "Idle",
+        "Jump",
+        "Jump_Idle",
+        "Jump_Land",
+        "No",
+        "Punch",
+        "Run",
+        "Walk",
+        "Wave",
+        "Weapon",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Dino.glb",
+      "name": "Dino",
+      "anims": [
+        "Death",
+        "Duck",
+        "HitReact",
+        "Idle",
+        "Jump",
+        "Jump_Idle",
+        "Jump_Land",
+        "No",
+        "Punch",
+        "Run",
+        "Walk",
+        "Wave",
+        "Weapon",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Dog.glb",
+      "name": "Dog",
+      "anims": [
+        "Bite_Front",
+        "Dance",
+        "Death",
+        "HitRecieve",
+        "Idle",
+        "Jump",
+        "No",
+        "Walk",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Dragon.glb",
+      "name": "Dragon",
+      "anims": [
+        "Death",
+        "Fast_Flying",
+        "Flying_Idle",
+        "Headbutt",
+        "HitReact",
+        "No",
+        "Punch",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Dragon_Evolved.glb",
+      "name": "Dragon_Evolved",
+      "anims": [
+        "Death",
+        "Fast_Flying",
+        "Flying_Idle",
+        "Headbutt",
+        "HitReact",
+        "No",
+        "Punch",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Fish.glb",
+      "name": "Fish",
+      "anims": [
+        "Death",
+        "Duck",
+        "HitReact",
+        "Idle",
+        "Jump",
+        "Jump_Idle",
+        "Jump_Land",
+        "No",
+        "Punch",
+        "Run",
+        "Walk",
+        "Wave",
+        "Weapon",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Frog.glb",
+      "name": "Frog",
+      "anims": [
+        "Death",
+        "Duck",
+        "HitReact",
+        "Idle",
+        "Jump",
+        "Jump_Idle",
+        "Jump_Land",
+        "No",
+        "Punch",
+        "Run",
+        "Walk",
+        "Wave",
+        "Weapon",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Ghost.glb",
+      "name": "Ghost",
+      "anims": [
+        "Death",
+        "Fast_Flying",
+        "Flying_Idle",
+        "Headbutt",
+        "HitReact",
+        "No",
+        "Punch",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Ghost_Skull.glb",
+      "name": "Ghost_Skull",
+      "anims": [
+        "Flying_Idle"
+      ]
+    },
+    {
+      "file": "models/Glub.glb",
+      "name": "Glub",
+      "anims": [
+        "Death",
+        "Fast_Flying",
+        "Flying_Idle",
+        "Headbutt",
+        "HitReact",
+        "No",
+        "Punch",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Glub_Evolved.glb",
+      "name": "Glub_Evolved",
+      "anims": [
+        "Death",
+        "Fast_Flying",
+        "Flying_Idle",
+        "Headbutt",
+        "HitReact",
+        "No",
+        "Punch",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Goleling.glb",
+      "name": "Goleling",
+      "anims": [
+        "Death",
+        "Fast_Flying",
+        "Flying_Idle",
+        "Headbutt",
+        "HitReact",
+        "No",
+        "Punch",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Goleling_Evolved.glb",
+      "name": "Goleling_Evolved",
+      "anims": [
+        "Death",
+        "Fast_Flying",
+        "Flying_Idle",
+        "Headbutt",
+        "HitReact",
+        "No",
+        "Punch",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/GreenBlob.glb",
+      "name": "GreenBlob",
+      "anims": [
+        "Bite_Front",
+        "Dance",
+        "Death",
+        "HitRecieve",
+        "Idle",
+        "Jump",
+        "No",
+        "Walk",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/GreenSpikyBlob.glb",
+      "name": "GreenSpikyBlob",
+      "anims": [
+        "Bite_Front",
+        "Dance",
+        "Death",
+        "HitRecieve",
+        "Idle",
+        "Jump",
+        "No",
+        "Walk",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Hywirl.glb",
+      "name": "Hywirl",
+      "anims": [
+        "Death",
+        "Fast_Flying",
+        "Flying_Idle",
+        "Headbutt",
+        "HitReact",
+        "No",
+        "Punch",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Monkroose.glb",
+      "name": "Monkroose",
+      "anims": [
+        "Death",
+        "Duck",
+        "HitReact",
+        "Idle",
+        "Jump",
+        "Jump_Idle",
+        "Jump_Land",
+        "No",
+        "Punch",
+        "Run",
+        "Walk",
+        "Wave",
+        "Weapon",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Mushnub.glb",
+      "name": "Mushnub",
+      "anims": [
+        "Bite_Front",
+        "Dance",
+        "Death",
+        "HitRecieve",
+        "Idle",
+        "Jump",
+        "No",
+        "Walk",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Mushnub_Evolved.glb",
+      "name": "Mushnub_Evolved",
+      "anims": [
+        "Bite_Front",
+        "Dance",
+        "Death",
+        "HitRecieve",
+        "Idle",
+        "Jump",
+        "No",
+        "Walk",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/MushroomKing.glb",
+      "name": "MushroomKing",
+      "anims": [
+        "Death",
+        "Duck",
+        "HitReact",
+        "Idle",
+        "Jump",
+        "Jump_Idle",
+        "Jump_Land",
+        "No",
+        "Punch",
+        "Run",
+        "Walk",
+        "Wave",
+        "Weapon",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Ninja.glb",
+      "name": "Ninja",
+      "anims": [
+        "Death",
+        "Duck",
+        "HitReact",
+        "Idle",
+        "Jump",
+        "Jump_Idle",
+        "Jump_Land",
+        "No",
+        "Punch",
+        "Run",
+        "Walk",
+        "Wave",
+        "Weapon",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Orc.glb",
+      "name": "Orc",
+      "anims": [
+        "Death",
+        "Duck",
+        "HitReact",
+        "Idle",
+        "Jump",
+        "Jump_Idle",
+        "Jump_Land",
+        "No",
+        "Punch",
+        "Run",
+        "Walk",
+        "Wave",
+        "Weapon",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Orc_Skull.glb",
+      "name": "Orc_Skull",
+      "anims": [
+        "Death",
+        "Duck",
+        "HitReact",
+        "Idle",
+        "Jump",
+        "Jump_Idle",
+        "Jump_Land",
+        "No",
+        "Punch",
+        "Run",
+        "Walk",
+        "Wave",
+        "Weapon",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Pigeon.glb",
+      "name": "Pigeon",
+      "anims": [
+        "Death",
+        "Fast_Flying",
+        "Flying_Idle",
+        "Headbutt",
+        "HitReact",
+        "No",
+        "Punch",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/PinkBlob.glb",
+      "name": "PinkBlob",
+      "anims": [
+        "Bite_Front",
+        "Dance",
+        "Death",
+        "HitRecieve",
+        "Idle",
+        "Jump",
+        "No",
+        "Walk",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Squidle.glb",
+      "name": "Squidle",
+      "anims": [
+        "Death",
+        "Fast_Flying",
+        "Flying_Idle",
+        "Headbutt",
+        "HitReact",
+        "No",
+        "Punch",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Tribal.glb",
+      "name": "Tribal",
+      "anims": [
+        "Death",
+        "Duck",
+        "HitReact",
+        "Idle",
+        "Jump",
+        "Jump_Idle",
+        "Jump_Land",
+        "No",
+        "Punch",
+        "Run",
+        "Walk",
+        "Wave",
+        "Weapon",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Wizard.glb",
+      "name": "Wizard",
+      "anims": [
+        "Bite_Front",
+        "Dance",
+        "Death",
+        "HitRecieve",
+        "Idle",
+        "Jump",
+        "No",
+        "Walk",
+        "Yes"
+      ]
+    },
+    {
+      "file": "models/Yeti.glb",
+      "name": "Yeti",
+      "anims": [
+        "Death",
+        "Duck",
+        "HitReact",
+        "Idle",
+        "Jump",
+        "Jump_Idle",
+        "Jump_Land",
+        "No",
+        "Punch",
+        "Run",
+        "Walk",
+        "Wave",
+        "Weapon",
+        "Yes"
+      ]
+    }
+  ]
+}

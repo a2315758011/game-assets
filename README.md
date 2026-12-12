@@ -42,6 +42,7 @@ textures/                散装贴图
 |------|------|------|------|
 | packs/blender-heroes | 战士（带动画）、暗影魔 | 自有素材 | 游戏2怪物系统 |
 | packs/sunset-shrine | 兽人、史莱姆、蜘蛛（均带动画） | 自有素材 | 落日神殿 |
+| packs/quaternius-ultimate-monsters | 40 只怪物（各 14 段动画，Draco 压缩） | CC0 1.0 | Quaternius Ultimate Monsters |
 | audio/ | 攻击挥击、命中闷响、展品出场音效 | 自产 | 程序合成 |
 
 ## 素材博物馆（游戏式展示）
