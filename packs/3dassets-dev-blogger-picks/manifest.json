@@ -42,7 +42,6 @@
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/36697/v1/thumb.webp",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "creator": "3D Assets",
       "aiGenerated": true,
       "aiModel": "Claude Opus 5",
       "fileSize": 198296,
@@ -59,7 +58,9 @@
       ],
       "file": "models/36697.glb",
       "sha256": "2e1b43e1184838b6ae009bf30eeda3b48f81c9289ed907ea530de1c89579e3e0",
-      "upstreamDownloadUrl": "https://3dassets.dev/download/dragons-and-wyverns-western-dragon-standing-alert-2e73a611"
+      "upstreamDownloadUrl": "https://3dassets.dev/download/dragons-and-wyverns-western-dragon-standing-alert-2e73a611",
+      "sourcePlatform": "3DAssets.dev",
+      "attributionRequired": false
     },
     {
       "name": "东方飞龙（盘空姿态）",
@@ -70,7 +71,6 @@
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/36725/v1/thumb.webp",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "creator": "3D Assets",
       "aiGenerated": true,
       "aiModel": "Claude Opus 5",
       "fileSize": 166884,
@@ -87,7 +87,9 @@
       ],
       "file": "models/36725.glb",
       "sha256": "ca03491e7f6821dfcebb33b63fd2a532f05ba943c6a0db54d003a2021847a292",
-      "upstreamDownloadUrl": "https://3dassets.dev/download/dragons-and-wyverns-eastern-dragon-flying-bc200fcb"
+      "upstreamDownloadUrl": "https://3dassets.dev/download/dragons-and-wyverns-eastern-dragon-flying-bc200fcb",
+      "sourcePlatform": "3DAssets.dev",
+      "attributionRequired": false
     },
     {
       "name": "幼龙（站立姿态）",
@@ -98,7 +100,6 @@
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/36706/v1/thumb.webp",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "creator": "3D Assets",
       "aiGenerated": true,
       "aiModel": "Claude Opus 5",
       "fileSize": 198368,
@@ -114,7 +115,9 @@
       ],
       "file": "models/36706.glb",
       "sha256": "84cb0e8a55637b39d7c60ee700514c33c0e88518f61c3c317dc66337b22008f4",
-      "upstreamDownloadUrl": "https://3dassets.dev/download/dragons-and-wyverns-dragon-hatchling-standing-065062e2"
+      "upstreamDownloadUrl": "https://3dassets.dev/download/dragons-and-wyverns-dragon-hatchling-standing-065062e2",
+      "sourcePlatform": "3DAssets.dev",
+      "attributionRequired": false
     },
     {
       "name": "甲壳异虫战士",
@@ -125,7 +128,6 @@
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/21113/v1/thumb.webp",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "creator": "3D Assets",
       "aiGenerated": true,
       "aiModel": "Claude Fable 5.1",
       "fileSize": 290064,
@@ -141,7 +143,9 @@
       ],
       "file": "models/21113.glb",
       "sha256": "57cdae35ced6d0e74df7f8c8db9be698d6bd88762b4a5f29267f99f000884ea7",
-      "upstreamDownloadUrl": "https://3dassets.dev/download/xeno-species-and-alien-creatures-chitinous-insectoid-w-f987f1ff"
+      "upstreamDownloadUrl": "https://3dassets.dev/download/xeno-species-and-alien-creatures-chitinous-insectoid-w-f987f1ff",
+      "sourcePlatform": "3DAssets.dev",
+      "attributionRequired": false
     },
     {
       "name": "森林狼（关节模型）",
@@ -152,7 +156,6 @@
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/32709/v1/thumb.webp",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "creator": "3D Assets",
       "aiGenerated": true,
       "aiModel": "claude-opus-5",
       "fileSize": 169004,
@@ -171,7 +174,9 @@
       ],
       "file": "models/32709.glb",
       "sha256": "e9e910152bdbd694a1272f26368936017f7a58493a98d0ca28b7cef9185745d6",
-      "upstreamDownloadUrl": "https://3dassets.dev/download/fps-survival-forest-outpost-creature-wolf-4be4d311"
+      "upstreamDownloadUrl": "https://3dassets.dev/download/fps-survival-forest-outpost-creature-wolf-4be4d311",
+      "sourcePlatform": "3DAssets.dev",
+      "attributionRequired": false
     },
     {
       "name": "骑乘马（站姿）",
@@ -182,7 +187,6 @@
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/29169/v1/thumb.webp",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "creator": "3D Assets",
       "aiGenerated": true,
       "aiModel": "Claude Fable 5.1",
       "fileSize": 372932,
@@ -198,7 +202,9 @@
       ],
       "file": "models/29169.glb",
       "sha256": "5791f4274ed90518a0179ea820c05f6d3a0af1cd332054081fb60d4d1528b80f",
-      "upstreamDownloadUrl": "https://3dassets.dev/download/farm-and-working-animals-hd-horse-standing-002c5cc1"
+      "upstreamDownloadUrl": "https://3dassets.dev/download/farm-and-working-animals-hd-horse-standing-002c5cc1",
+      "sourcePlatform": "3DAssets.dev",
+      "attributionRequired": false
     },
     {
       "name": "灰熊",
@@ -209,7 +215,6 @@
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/30206/v1/thumb.webp",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "creator": "3D Assets",
       "aiGenerated": true,
       "aiModel": "Claude Fable 5.1",
       "fileSize": 352036,
@@ -225,7 +230,9 @@
       ],
       "file": "models/30206.glb",
       "sha256": "5ec796ec90b39ed8bc1cd74b2eb76b4d2e8c8196783236e799813cbe6d54a165",
-      "upstreamDownloadUrl": "https://3dassets.dev/download/exotic-wildlife-hd-grizzly-bear-0638d906"
+      "upstreamDownloadUrl": "https://3dassets.dev/download/exotic-wildlife-hd-grizzly-bear-0638d906",
+      "sourcePlatform": "3DAssets.dev",
+      "attributionRequired": false
     },
     {
       "name": "宫殿礼仪殿",
@@ -236,7 +243,6 @@
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/36163/v1/thumb.webp",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "creator": "3D Assets",
       "aiGenerated": true,
       "aiModel": "Claude Opus 5",
       "fileSize": 474296,
@@ -256,7 +262,9 @@
       ],
       "file": "models/36163.glb",
       "sha256": "36c5d55c6b80a63660ad58cf2a78b8409d10b69d81f70ac699d217221ba5cbf9",
-      "upstreamDownloadUrl": "https://3dassets.dev/download/imperial-china-palace-and-garden-ceremonial-hall-3f95c2b7"
+      "upstreamDownloadUrl": "https://3dassets.dev/download/imperial-china-palace-and-garden-ceremonial-hall-3f95c2b7",
+      "sourcePlatform": "3DAssets.dev",
+      "attributionRequired": false
     },
     {
       "name": "城门楼（钟鼓动画）",
@@ -267,7 +275,6 @@
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/36164/v1/thumb.webp",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "creator": "3D Assets",
       "aiGenerated": true,
       "aiModel": "Claude Opus 5",
       "fileSize": 236480,
@@ -287,7 +294,9 @@
       ],
       "file": "models/36164.glb",
       "sha256": "cc3b0b7cea6baf85ae6ed69d47541440a5293067d27ec797c7d684d31bbc9956",
-      "upstreamDownloadUrl": "https://3dassets.dev/download/imperial-china-palace-and-garden-gate-tower-9d0d0bb6"
+      "upstreamDownloadUrl": "https://3dassets.dev/download/imperial-china-palace-and-garden-gate-tower-9d0d0bb6",
+      "sourcePlatform": "3DAssets.dev",
+      "attributionRequired": false
     },
     {
       "name": "床弩（攻城器械）",
@@ -298,7 +307,6 @@
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/23466/v1/thumb.webp",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "creator": "3D Assets",
       "aiGenerated": true,
       "aiModel": "Claude Fable 5.1",
       "fileSize": 48480,
@@ -314,7 +322,9 @@
       ],
       "file": "models/23466.glb",
       "sha256": "653451a7a0e7c2b019ff1eb47c9af309632928253d4799b7a8f2cbbb8d9ccb93",
-      "upstreamDownloadUrl": "https://3dassets.dev/download/medieval-castle-construction-ballista-d86e9ade"
+      "upstreamDownloadUrl": "https://3dassets.dev/download/medieval-castle-construction-ballista-d86e9ade",
+      "sourcePlatform": "3DAssets.dev",
+      "attributionRequired": false
     },
     {
       "name": "方形高塔基座",
@@ -325,7 +335,6 @@
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/23393/v1/thumb.webp",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "creator": "3D Assets",
       "aiGenerated": true,
       "aiModel": "Claude Fable 5.1",
       "fileSize": 2460,
@@ -341,7 +350,9 @@
       ],
       "file": "models/23393.glb",
       "sha256": "8e30c3108672b545239a6d2acf50a03cde292c454807f8f1ce1a6d9b64901151",
-      "upstreamDownloadUrl": "https://3dassets.dev/download/medieval-castle-construction-square-tower-base-tall-e556e41c"
+      "upstreamDownloadUrl": "https://3dassets.dev/download/medieval-castle-construction-square-tower-base-tall-e556e41c",
+      "sourcePlatform": "3DAssets.dev",
+      "attributionRequired": false
     },
     {
       "name": "轻型坦克",
@@ -352,7 +363,6 @@
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/23673/v1/thumb.webp",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "creator": "3D Assets",
       "aiGenerated": true,
       "aiModel": "Claude Fable 5.1",
       "fileSize": 72152,
@@ -368,7 +378,9 @@
       ],
       "file": "models/23673.glb",
       "sha256": "eb64ed6d259c0876d3b98e986978fa74ea28d7f351a37afb03849eaf5afcc89b",
-      "upstreamDownloadUrl": "https://3dassets.dev/download/armoured-column-and-field-camp-light-tank-588bca75"
+      "upstreamDownloadUrl": "https://3dassets.dev/download/armoured-column-and-field-camp-light-tank-588bca75",
+      "sourcePlatform": "3DAssets.dev",
+      "attributionRequired": false
     }
   ]
 }
