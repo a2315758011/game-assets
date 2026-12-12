@@ -282,6 +282,24 @@
       "official_page": "https://evonx.ai/tools/free-animations",
       "download_page": "https://evonx.ai/tools/free-animations",
       "notes": "12 段程序化关键帧动作：Idle、Walk、Run、Jump、Wave、Dance、Punch、Kick、Crouch Idle、Victory、Zombie Walk、Fall Down。GLB 内含蒙皮人形、24 骨骼与动画；原生适配 EvonX auto-rigger 骨架，其他人形需重定向。CC0，可商用；不是动捕资源。尚未下载镜像入库。"
+    },
+    {
+      "id": "kinemiq-mocap-285",
+      "name": "KinemIQ 460 动作库中的 285 段动捕动作",
+      "creator": "KinemIQ；原始动捕来源 100STYLE / Ian Mason、Open Motion Project / ACCAD / The Ohio State University",
+      "status": "web_export_required",
+      "license": "CC BY 4.0（100STYLE 170 段）+ CC BY 3.0（Open Motion Project / ACCAD 115 段）",
+      "clip_count": 285,
+      "format": [
+        "FBX",
+        "GLB",
+        "BVH"
+      ],
+      "skeleton": "统一 humanoid skeleton；支持 root motion / in-place 导出",
+      "official_page": "https://kinemiq.app/free-game-animations/",
+      "download_page": "https://kinemiq.app/free-game-animations/",
+      "source_credits": "https://kinemiq.app/sources",
+      "notes": "补充动作捕捉来源，区别于同一库中 175 段 Quaternius CC0 手制动作（与本仓库 UAL 有重叠）。285 段可用于商业游戏，但必须按对应 CC BY 4.0 / CC BY 3.0 条款署名；官方说明导出文件会携带署名信息。需在网页 Studio 逐段选择导出，首次导出无需账户，后续免费账户有每月导出额度。未批量下载，未入库。"
     }
   ]
 }
