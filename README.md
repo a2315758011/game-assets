@@ -47,10 +47,10 @@ textures/                散装贴图
 | packs/quaternius-animal-pets | 17 只动物宠物（猫/狗/哈巴狗/赤狐/狼/鸟/小鸡/老鹰/猪/绵羊/奶牛/马/羊驼/斑马/鱼/食人鱼/鲸，均带骨骼动画，FBX 转 GLB） | CC0 1.0 | Quaternius Patreon 免费包（beep2bleep 镜像） |
 | packs/kaykit-skeletons | 4 只骷髅角色（法师/小怪/盗贼/战士，各 95 段动作，含近战远程格挡闪避死亡复活） | CC0 1.0 | KayKit Character Pack: Skeletons 1.0（官方 GitHub） |
 | packs/kenney-blocky-characters | 18 只方块风小人（各 27 段动作，节点式绑定，单只约 0.1MB） | CC0 1.0 | Kenney Blocky Characters（Cinevva CC0 转载） |
-| packs/kenney-graveyard-kit | 5 只墓地角色（幽灵/守墓人/骷髅/吸血鬼/僵尸，各 32 段动作） | CC0 1.0 | Kenney Graveyard Kit（Cinevva CC0 转载） |
+| packs/kenney-graveyard-kit | 91 件墓地套件（5 只角色各 32 段动作 + 86 件墓碑/石墓/栅栏/棺材等场景件，含外部贴图） | CC0 1.0 | Kenney Graveyard Kit（Cinevva 转载 + 官方整包扩充） |
 | packs/kenney-mini-characters | 12 只迷你小人（男女各 6 款，各 32 段动作，蒙皮绑定） | CC0 1.0 | Kenney Mini Characters（Cinevva CC0 转载） |
 | packs/quaternius-ultimate-animated-characters | 10 只标准人形角色（士兵/骑士/僵尸男女款等，各 17 段动作） | CC0 1.0 | Quaternius Ultimate Animated Characters（Cinevva CC0 转载） |
-| packs/quaternius-zombie-apocalypse-kit | 6 只末日角色（4 名幸存者各 20 段动作 + 德牧/巴哥两只动物各 11 段动作） | CC0 1.0 | Quaternius Zombie Apocalypse Kit（Cinevva CC0 转载） |
+| packs/quaternius-zombie-apocalypse-kit | 60 件僵尸启示录套件（4 只僵尸各 9-16 段动画、4 名幸存者各 20 段动画、德牧/巴哥、6 辆载具、9 件武器、末日街道道具） | CC0 1.0 | Quaternius Zombie Apocalypse Kit（Cinevva 转载 + WarLike-Engine 官方源档案镜像扩充） |
 | packs/animated-mechanisms-picks | 53 件机关与陷阱 GLB（地刺/落石/摆斧/滚石/飞镖墙/压力板/拉杆/齿轮/曲柄/各类门闸/吊桥/囚笼/宝箱/火把等，取自 Animated Mechanisms Kit 与 Dungeon Room Builder 两系列，1.25 MB） | CC0 1.0 | 3DAssets.dev 机关套件精选 |
 
 ## 3D VFX 特效
