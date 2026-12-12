@@ -1,0 +1,168 @@
+{
+  "id": "kaykit-skeletons",
+  "name": "KayKit 骷髅角色包 1.0",
+  "creator": "Kay Lousberg (KayKit)",
+  "source": "KayKit Character Pack: Skeletons 1.0 官方 GitHub 免费版",
+  "source_url": "https://kaylousberg.itch.io/kaykit-skeletons",
+  "download_url": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0",
+  "license": "CC0 1.0 Universal",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "format": [
+    "GLB"
+  ],
+  "storage_mode": "mirrored_cc0_glb",
+  "binary_imported": true,
+  "note": "GLB 二进制已镜像入库；逐项记录来源、许可、文件大小与 SHA-256。原始许可文件见 LICENSE.txt。",
+  "description": "4 只低多边形骷髅角色（法师、小怪、盗贼、战士），全部蒙皮绑定，每只 95 段动作：近战/远程攻击、格挡、闪避、跑动、跳跃、受击、死亡、复活、互动等，另含 10+ 武器配件（本包仅收角色主体）。",
+  "tags": [
+    "3D角色",
+    "骷髅",
+    "怪物",
+    "骨骼动画",
+    "95段动作",
+    "奇幻题材",
+    "CC0"
+  ],
+  "items": [
+    {
+      "name": "骷髅法师",
+      "kind": "3D角色",
+      "category": "人物",
+      "sourceUrl": "https://kaylousberg.itch.io/kaykit-skeletons",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 4761048,
+      "triangles": 4588,
+      "anims": [
+        "Idle",
+        "Running_A",
+        "1H_Melee_Attack_Slice_Horizontal",
+        "2H_Melee_Attack_Spin",
+        "Block",
+        "Dodge_Backward",
+        "Death_A",
+        "Cheer"
+      ],
+      "description": "骷髅法师，95 段动画，4588 三角面。",
+      "tags": [
+        "3D角色",
+        "骷髅",
+        "怪物",
+        "骨骼动画",
+        "95段动作",
+        "奇幻题材",
+        "CC0"
+      ],
+      "file": "models/Skeleton_Mage.glb",
+      "sha256": "e05b0f5cfa395271c9f75fd07c0a0613c56f401ece4ab644e080001a79971075",
+      "clip_count": 95,
+      "sourcePlatform": "KayKit Character Pack: Skeletons 1.0 官方 GitHub 免费版",
+      "attributionRequired": false
+    },
+    {
+      "name": "骷髅小怪",
+      "kind": "3D角色",
+      "category": "人物",
+      "sourceUrl": "https://kaylousberg.itch.io/kaykit-skeletons",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 4814296,
+      "triangles": 5288,
+      "anims": [
+        "Idle",
+        "Running_A",
+        "1H_Melee_Attack_Slice_Horizontal",
+        "2H_Melee_Attack_Spin",
+        "Block",
+        "Dodge_Backward",
+        "Death_A",
+        "Cheer"
+      ],
+      "description": "骷髅小怪，95 段动画，5288 三角面。",
+      "tags": [
+        "3D角色",
+        "骷髅",
+        "怪物",
+        "骨骼动画",
+        "95段动作",
+        "奇幻题材",
+        "CC0"
+      ],
+      "file": "models/Skeleton_Minion.glb",
+      "sha256": "6ffc003f895bed0b074791e0e490846210a2e2f8fc7da300aba53cc185f95968",
+      "clip_count": 95,
+      "sourcePlatform": "KayKit Character Pack: Skeletons 1.0 官方 GitHub 免费版",
+      "attributionRequired": false
+    },
+    {
+      "name": "骷髅盗贼",
+      "kind": "3D角色",
+      "category": "人物",
+      "sourceUrl": "https://kaylousberg.itch.io/kaykit-skeletons",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 4827024,
+      "triangles": 5278,
+      "anims": [
+        "Idle",
+        "Running_A",
+        "1H_Melee_Attack_Slice_Horizontal",
+        "2H_Melee_Attack_Spin",
+        "Block",
+        "Dodge_Backward",
+        "Death_A",
+        "Cheer"
+      ],
+      "description": "骷髅盗贼，95 段动画，5278 三角面。",
+      "tags": [
+        "3D角色",
+        "骷髅",
+        "怪物",
+        "骨骼动画",
+        "95段动作",
+        "奇幻题材",
+        "CC0"
+      ],
+      "file": "models/Skeleton_Rogue.glb",
+      "sha256": "4003f2b77891bb56f7e0de7d555abcb497aebbcaee35b614211f16275f9ccae3",
+      "clip_count": 95,
+      "sourcePlatform": "KayKit Character Pack: Skeletons 1.0 官方 GitHub 免费版",
+      "attributionRequired": false
+    },
+    {
+      "name": "骷髅战士",
+      "kind": "3D角色",
+      "category": "人物",
+      "sourceUrl": "https://kaylousberg.itch.io/kaykit-skeletons",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 4863620,
+      "triangles": 5934,
+      "anims": [
+        "Idle",
+        "Running_A",
+        "1H_Melee_Attack_Slice_Horizontal",
+        "2H_Melee_Attack_Spin",
+        "Block",
+        "Dodge_Backward",
+        "Death_A",
+        "Cheer"
+      ],
+      "description": "骷髅战士，95 段动画，5934 三角面。",
+      "tags": [
+        "3D角色",
+        "骷髅",
+        "怪物",
+        "骨骼动画",
+        "95段动作",
+        "奇幻题材",
+        "CC0"
+      ],
+      "file": "models/Skeleton_Warrior.glb",
+      "sha256": "178b6fda810b814c250d8a2010c24dfd9b458b9006dd323353e620b7ff118bbe",
+      "clip_count": 95,
+      "sourcePlatform": "KayKit Character Pack: Skeletons 1.0 官方 GitHub 免费版",
+      "attributionRequired": false
+    }
+  ]
+}

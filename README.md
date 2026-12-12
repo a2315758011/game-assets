@@ -44,6 +44,12 @@ textures/                散装贴图
 | packs/quaternius-monster-pack-2 | 13 只怪物（蝙蝠、龙、骷髅、史莱姆、蛙、鼠、蛇×2、蜘蛛、黄蜂、哥布林、僵尸×2，均带攻击/死亡/移动动画，Draco 压缩） | CC0 1.0 | Quaternius Patreon 免费包（beep2bleep 镜像） |
 | packs/quaternius-dinosaur-pack | 6 只史前巨兽（霸王龙、迅猛龙、三角龙、剑龙、雷龙、副栉龙，均带动画，Draco 压缩） | CC0 1.0 | Quaternius Patreon 免费包（beep2bleep 镜像） |
 | packs/quaternius-animal-pets | 17 只动物宠物（猫/狗/哈巴狗/赤狐/狼/鸟/小鸡/老鹰/猪/绵羊/奶牛/马/羊驼/斑马/鱼/食人鱼/鲸，均带骨骼动画，FBX 转 GLB） | CC0 1.0 | Quaternius Patreon 免费包（beep2bleep 镜像） |
+| packs/kaykit-skeletons | 4 只骷髅角色（法师/小怪/盗贼/战士，各 95 段动作，含近战远程格挡闪避死亡复活） | CC0 1.0 | KayKit Character Pack: Skeletons 1.0（官方 GitHub） |
+| packs/kenney-blocky-characters | 18 只方块风小人（各 27 段动作，节点式绑定，单只约 0.1MB） | CC0 1.0 | Kenney Blocky Characters（Cinevva CC0 转载） |
+| packs/kenney-graveyard-kit | 5 只墓地角色（幽灵/守墓人/骷髅/吸血鬼/僵尸，各 32 段动作） | CC0 1.0 | Kenney Graveyard Kit（Cinevva CC0 转载） |
+| packs/kenney-mini-characters | 12 只迷你小人（男女各 6 款，各 32 段动作，蒙皮绑定） | CC0 1.0 | Kenney Mini Characters（Cinevva CC0 转载） |
+| packs/quaternius-ultimate-animated-characters | 10 只标准人形角色（士兵/骑士/僵尸男女款等，各 17 段动作） | CC0 1.0 | Quaternius Ultimate Animated Characters（Cinevva CC0 转载） |
+| packs/quaternius-zombie-apocalypse-kit | 6 只末日角色（4 名幸存者各 20 段动作 + 德牧/巴哥两只动物各 11 段动作） | CC0 1.0 | Quaternius Zombie Apocalypse Kit（Cinevva CC0 转载） |
 
 ## 3D VFX 特效
 | 目录 | 内容 | 许可 | 来源 |
