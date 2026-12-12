@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "title": "Christina Creates Games · 精选 3D 游戏资产推荐",
+  "curator": "Christina Creates Games",
+  "curatorType": "Unity 游戏开发者 / 资产评测博主",
+  "curatorEvidenceUrl": "https://www.christinacreatesgames.com/2026/11/26/black-friday-2026/",
+  "secondaryEvidenceUrl": "https://www.christinacreatesgames.com/sale-picks/",
+  "reviewedAt": "2026-12-13",
+  "policy": "以下为博主明确点名或直接推荐的具体资产，不是单纯推荐素材平台。所有付费资源仅保留官方购买页，未购买、未下载、未镜像。授权以购买时官方许可为准。资源的格式、动画和引擎兼容性按产品页记载，不将演示视频当作实测。",
+  "assets": [
+    {
+      "id": "syntystore-fantasy-kingdom",
+      "name": "POLYGON - Fantasy Kingdom",
+      "creator": "Synty Studios",
+      "url": "https://syntystore.com/products/polygon-fantasy-kingdom",
+      "category": [
+        "fantasy-environment",
+        "architecture",
+        "weapons"
+      ],
+      "highlights": [
+        "2,100+ detailed prefabs",
+        "modular castles and enterable house interiors",
+        "siege weapons and army props",
+        "111 complete weapons"
+      ],
+      "formats": [
+        "Unity package",
+        "Unreal project",
+        "Godot project",
+        "FBX"
+      ],
+      "rigAnimation": "Mecanim-ready characters; no character animations included",
+      "license": "Paid; Synty Store One Time Purchase Licence",
+      "bloggerRecommendation": "博主称其为自己最喜欢的 Synty 套件之一，直接推荐具体素材包。"
+    },
+    {
+      "id": "syntystore-fantasy-village",
+      "name": "POLYGON - Fantasy Village",
+      "creator": "Synty Studios",
+      "url": "https://syntystore.com/products/polygon-fantasy-village",
+      "category": [
+        "fantasy-environment",
+        "npc",
+        "props"
+      ],
+      "highlights": [
+        "fantasy village buildings and props",
+        "detailed humanoid clothing and attachments",
+        "environment FX and foliage"
+      ],
+      "formats": [
+        "Unity package",
+        "Unreal project",
+        "FBX"
+      ],
+      "rigAnimation": "Mecanim-ready characters; no character animations included",
+      "license": "Paid; Synty Store One Time Purchase Licence",
+      "bloggerRecommendation": "博主直接推荐，特别认可人物服装细节，并说明与 Fantasy Kingdom 可搭配。"
+    },
+    {
+      "id": "syntystore-samurai-empire",
+      "name": "POLYGON - Samurai Empire",
+      "creator": "Synty Studios",
+      "url": "https://syntystore.com/products/polygon-samurai-empire",
+      "category": [
+        "asian-environment",
+        "characters",
+        "weapons"
+      ],
+      "highlights": [
+        "775+ prefabs/blueprints",
+        "13 characters rigged for animation",
+        "350+ generic building/prop/environment/weapon/FX prefabs",
+        "dynamic foliage and demo scene"
+      ],
+      "formats": [
+        "Unity package",
+        "Unreal project",
+        "FBX"
+      ],
+      "rigAnimation": "13 rigged characters; no animations included",
+      "license": "Paid; Synty Store One Time Purchase Licence",
+      "bloggerRecommendation": "博主直接推荐并称曾用它制作自己的游戏。"
+    },
+    {
+      "id": "syntystore-ancient-egypt",
+      "name": "POLYGON - Ancient Egypt",
+      "creator": "Synty Studios",
+      "url": "https://syntystore.com/products/polygon-ancient-egypt",
+      "category": [
+        "egyptian-environment",
+        "characters",
+        "monsters"
+      ],
+      "highlights": [
+        "870+ prefabs/blueprints",
+        "modular pyramids and temples",
+        "18 rigged characters including mummies and gods",
+        "props, weapons and environment FX"
+      ],
+      "formats": [
+        "Unity package",
+        "Unreal project",
+        "FBX"
+      ],
+      "rigAnimation": "18 rigged characters; no animations included",
+      "license": "Paid; Synty Store One Time Purchase Licence",
+      "bloggerRecommendation": "博主直接推荐，认可其历史文化考据、色彩、象形文字与建筑设计。"
+    },
+    {
+      "id": "syntystore-sci-fi-worlds",
+      "name": "POLYGON - Sci-Fi Worlds",
+      "creator": "Synty Studios",
+      "url": "https://syntystore.com/products/polygon-sci-fi-worlds",
+      "category": [
+        "sci-fi-environment",
+        "architecture",
+        "vehicles"
+      ],
+      "highlights": [
+        "1,200+ detailed prefabs",
+        "three factions and building systems",
+        "four large demo worlds",
+        "modular buildings, vehicles and environments"
+      ],
+      "formats": [
+        "Unity package",
+        "Unreal project",
+        "FBX"
+      ],
+      "rigAnimation": "Character animation support must be checked per character/product content",
+      "license": "Paid; Synty Store One Time Purchase Licence",
+      "bloggerRecommendation": "博主直接推荐，适合探索、基地、实验室和外星生存主题。"
+    },
+    {
+      "id": "syntystore-pirate-realm",
+      "name": "POLYGON - Pirate Realm",
+      "creator": "Synty Studios",
+      "url": "https://syntystore.com/products/polygon-pirate-realm",
+      "category": [
+        "pirate-environment",
+        "ships",
+        "characters"
+      ],
+      "highlights": [
+        "950+ prefabs/models",
+        "9 semi-modular ships with interiors",
+        "pirate/navy characters rigged for animation",
+        "harbor town, treasure cave, fortified manor and FX"
+      ],
+      "formats": [
+        "Unity package",
+        "Unreal project",
+        "FBX"
+      ],
+      "rigAnimation": "Characters rigged for animation",
+      "license": "Paid; Synty Store One Time Purchase Licence",
+      "bloggerRecommendation": "博主直接推荐，特别提及模块化船只和港口道具。"
+    },
+    {
+      "id": "syntystore-base-locomotion",
+      "name": "ANIMATION - Base Locomotion",
+      "creator": "Synty Studios",
+      "url": "https://syntystore.com/products/animation-base-locomotion",
+      "category": [
+        "character-animation",
+        "locomotion"
+      ],
+      "highlights": [
+        "male and female locomotion sets",
+        "idle/crouch/jump/fall/landing/additive motions",
+        "Root Motion variants",
+        "FBX animation files"
+      ],
+      "formats": [
+        "FBX",
+        "Unity package"
+      ],
+      "rigAnimation": "Designed for Synty character/Mecanim workflow; Unity officially supported, Unreal not officially supported",
+      "license": "Paid; Synty Store One Time Purchase Licence",
+      "bloggerRecommendation": "博主直接推荐并称其为制作 Animator 的基础动作集。"
+    },
+    {
+      "id": "syntystore-bow-combat",
+      "name": "ANIMATION - Bow Combat",
+      "creator": "Synty Studios",
+      "url": "https://syntystore.com/products/animation-bow-combat",
+      "category": [
+        "character-animation",
+        "combat",
+        "weapons"
+      ],
+      "highlights": [
+        "190 bow-combat FBX animations",
+        "Root Motion variants",
+        "14 rigged bows, 7 quivers, 23 arrows",
+        "blend documentation for Base Locomotion"
+      ],
+      "formats": [
+        "FBX",
+        "Unity package"
+      ],
+      "rigAnimation": "Designed for Synty animation rigs; custom-rig retargeting requires validation",
+      "license": "Paid; Synty Store One Time Purchase Licence",
+      "bloggerRecommendation": "博主直接列入推荐资产。"
+    },
+    {
+      "id": "bk-pure-nature-2-asian-valley",
+      "name": "Pure Nature 2 : Asian Valley",
+      "creator": "BK",
+      "url": "https://assetstore.unity.com/packages/3d/environments/pure-nature-2-asian-valley-311813",
+      "category": [
+        "environment",
+        "vegetation",
+        "asian-valley"
+      ],
+      "highlights": [
+        "about 1.8GB package",
+        "model complexity varies from 100 to 150k triangles",
+        "texture resolution 256–4096"
+      ],
+      "formats": [
+        "Unity Asset Store package",
+        "3D models",
+        "textures"
+      ],
+      "rigAnimation": "Environment pack; LOD and mobile budget must be checked per model",
+      "license": "Paid; Unity Asset Store Standard EULA",
+      "bloggerRecommendation": "博主在其视频/文章中直接使用并推荐该 Asian Valley 环境包。"
+    },
+    {
+      "id": "triforge-fantasy-worlds",
+      "name": "Fantasy Worlds - Forests, Meadows & Dungeons",
+      "creator": "TriForge Assets",
+      "url": "https://assetstore.unity.com/packages/3d/environments/fantasy/fantasy-worlds-forests-meadows-dungeons-stylized-3d-environment-342958",
+      "category": [
+        "fantasy-environment",
+        "dungeon",
+        "vegetation"
+      ],
+      "highlights": [
+        "893 prefabs",
+        "338 textures, mostly 2K and some 4K",
+        "PBR materials",
+        "up to 4 LOD levels",
+        "16 particle FX",
+        "2.6GB package"
+      ],
+      "formats": [
+        "Unity Asset Store package",
+        "PBR textures",
+        "LOD models",
+        "particle FX"
+      ],
+      "rigAnimation": "Environment pack; not targeted at mobile or WebGL",
+      "license": "Paid; Unity Asset Store Standard EULA",
+      "bloggerRecommendation": "博主在推荐清单中直接推荐并称赞其风格化森林表现。"
+    },
+    {
+      "id": "unluck-bird-flock-complete",
+      "name": "Bird Flock Complete Bundle",
+      "creator": "Unluck Software",
+      "url": "https://assetstore.unity.com/packages/3d/characters/animals/birds/bird-flock-complete-bundle-175461",
+      "category": [
+        "animals",
+        "ambient-ai",
+        "environment"
+      ],
+      "highlights": [
+        "bird flock behaviour",
+        "resting/landing point behaviour",
+        "birds can be scared away from resting points",
+        "239.8MB package"
+      ],
+      "formats": [
+        "Unity Asset Store package",
+        "3D bird models",
+        "flock behaviour system"
+      ],
+      "rigAnimation": "Animated bird flock system; confirm included bird/animation scope on current store listing",
+      "license": "Paid; Unity Asset Store Standard EULA",
+      "bloggerRecommendation": "博主直接推荐并说明自己多年持续使用，介绍了落点与受惊飞散功能。"
+    }
+  ]
+}
