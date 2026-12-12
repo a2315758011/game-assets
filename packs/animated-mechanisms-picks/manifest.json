@@ -39,8 +39,9 @@
       "sha256": "8018ba77156dd0695a2df96d3238098e4c225c683677279b76e423c7e829c46f",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-spike-trap-d216273e",
       "cdn_url": "https://cdn.3dassets.dev/assets/24650/v1/model.glb",
-      "asset_id": 24650,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24650,
+      "asset_id": "335"
     },
     {
       "name": "落石压碎机",
@@ -51,8 +52,9 @@
       "sha256": "e97ec14c25b9a5c8d6df53b452616245ff65d6e72cffc93209d2507f713ff6df",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-crusher-block-2a07f4ff",
       "cdn_url": "https://cdn.3dassets.dev/assets/24651/v1/model.glb",
-      "asset_id": 24651,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24651,
+      "asset_id": "336"
     },
     {
       "name": "摆动斧刃",
@@ -63,8 +65,9 @@
       "sha256": "5823864493c2b326cb2845caab4509f7982cbe6818fe8f7811ec99dc4a34732b",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-swinging-blade-f0376679",
       "cdn_url": "https://cdn.3dassets.dev/assets/24654/v1/model.glb",
-      "asset_id": 24654,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24654,
+      "asset_id": "337"
     },
     {
       "name": "地面火焰喷口",
@@ -75,8 +78,9 @@
       "sha256": "f8255fb6646a9346609cc6c8593d996292f14b14813761b8bb4bf8c18adf4d04",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-flame-vent-fe8c3551",
       "cdn_url": "https://cdn.3dassets.dev/assets/24655/v1/model.glb",
-      "asset_id": 24655,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24655,
+      "asset_id": "338"
     },
     {
       "name": "轨道圆锯",
@@ -87,8 +91,9 @@
       "sha256": "9a8105729413d23cce7449f15e93e3a91a988a0e9a68013421ec8e3f9538f839",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-saw-on-rail-23c68ac2",
       "cdn_url": "https://cdn.3dassets.dev/assets/24656/v1/model.glb",
-      "asset_id": 24656,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24656,
+      "asset_id": "339"
     },
     {
       "name": "落板闸门",
@@ -99,8 +104,9 @@
       "sha256": "8b29dbb11f27fada0570897c459ee6b4d2ae6930f11a34550949b47faf1c3b32",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-falling-gate-21e46163",
       "cdn_url": "https://cdn.3dassets.dev/assets/24657/v1/model.glb",
-      "asset_id": 24657,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24657,
+      "asset_id": "340"
     },
     {
       "name": "旋转刺柱",
@@ -111,8 +117,9 @@
       "sha256": "0efb2370339e37a5f6ce3519350c807452d77e808acdace13d2bf5ba259fc158",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-rotating-spike-column-40d8db1b",
       "cdn_url": "https://cdn.3dassets.dev/assets/24660/v1/model.glb",
-      "asset_id": 24660,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24660,
+      "asset_id": "341"
     },
     {
       "name": "倾斜平台",
@@ -123,8 +130,9 @@
       "sha256": "4592cdd55b05ffc5b7bfcf6942c10df394504d6ea9b3313cf1cbe1d243fd8f16",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-tilting-platform-3a5d5118",
       "cdn_url": "https://cdn.3dassets.dev/assets/24661/v1/model.glb",
-      "asset_id": 24661,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24661,
+      "asset_id": "342"
     },
     {
       "name": "地面压力板",
@@ -135,8 +143,9 @@
       "sha256": "9b622b4dbf1955c89a6645c86e34bfe87bae8973e62f8fa1a250cf49e304dcb2",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-pressure-plate-a93ec3c9",
       "cdn_url": "https://cdn.3dassets.dev/assets/24635/v1/model.glb",
-      "asset_id": 24635,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24635,
+      "asset_id": "343"
     },
     {
       "name": "曲柄摇把",
@@ -147,8 +156,9 @@
       "sha256": "4dcc8ecd9fc16ae625ac23ea3a219e59c4d3156733f447a0dea8d71ba55df889",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-crank-handle-0d6d1bb7",
       "cdn_url": "https://cdn.3dassets.dev/assets/24641/v1/model.glb",
-      "asset_id": 24641,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24641,
+      "asset_id": "344"
     },
     {
       "name": "手轮闸阀",
@@ -159,8 +169,9 @@
       "sha256": "dc0f0d9d225e1b8d6bb9981509e843c2887294e7c82ea5963568af3982fb1705",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-valve-wheel-ac431ec5",
       "cdn_url": "https://cdn.3dassets.dev/assets/24634/v1/model.glb",
-      "asset_id": 24634,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24634,
+      "asset_id": "345"
     },
     {
       "name": "曲柄活塞机构",
@@ -171,8 +182,9 @@
       "sha256": "bbe7527112fb22494e1b221225b9306e61f17929f6caa3df1c948db7a0b0a1e0",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-piston-assembly-09a1b210",
       "cdn_url": "https://cdn.3dassets.dev/assets/24612/v1/model.glb",
-      "asset_id": 24612,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24612,
+      "asset_id": "346"
     },
     {
       "name": "基座按钮",
@@ -183,8 +195,9 @@
       "sha256": "fa155cf9e4943689dd70b564f94cf7e99d4724ef72d05bef8f728b0d694753e3",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-button-pedestal-8355688c",
       "cdn_url": "https://cdn.3dassets.dev/assets/24636/v1/model.glb",
-      "asset_id": 24636,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24636,
+      "asset_id": "347"
     },
     {
       "name": "翻盖密码键盘",
@@ -195,8 +208,9 @@
       "sha256": "3b3b035a964aa92c1fdbf3ad326191ad0f11bb47da222087103db48790378b4d",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-keypad-flip-cover-ce4ba164",
       "cdn_url": "https://cdn.3dassets.dev/assets/24637/v1/model.glb",
-      "asset_id": 24637,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24637,
+      "asset_id": "348"
     },
     {
       "name": "旋转选择盘",
@@ -207,8 +221,9 @@
       "sha256": "61b71b5a91060305ff1be199b1de9e6c7fecb673a528696372d08015db697cb7",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-rotary-dial-9734b3d7",
       "cdn_url": "https://cdn.3dassets.dev/assets/24638/v1/model.glb",
-      "asset_id": 24638,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24638,
+      "asset_id": "349"
     },
     {
       "name": "断路器柜",
@@ -219,8 +234,9 @@
       "sha256": "59c4a1a97830615b14bc895401ee6e75850b31d8f827e26c25cda2356bfe3a6f",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-breaker-handle-aa9ea596",
       "cdn_url": "https://cdn.3dassets.dev/assets/24639/v1/model.glb",
-      "asset_id": 24639,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24639,
+      "asset_id": "350"
     },
     {
       "name": "拉绳开关",
@@ -231,8 +247,9 @@
       "sha256": "f326ac9d653fd3e61cca4a255f365023c0f28854e31434a0e3a30373d9c5154a",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-chain-pull-9e92ac7b",
       "cdn_url": "https://cdn.3dassets.dev/assets/24640/v1/model.glb",
-      "asset_id": 24640,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24640,
+      "asset_id": "351"
     },
     {
       "name": "支架摆锤",
@@ -243,8 +260,9 @@
       "sha256": "557818e22b3cceb4334e5fdb63125e2fb96d95edaf44d81e343a3cf555974860",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-pendulum-weight-cfabd4de",
       "cdn_url": "https://cdn.3dassets.dev/assets/24652/v1/model.glb",
-      "asset_id": 24652,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24652,
+      "asset_id": "352"
     },
     {
       "name": "A架链摆",
@@ -255,8 +273,9 @@
       "sha256": "fc6142e6d76e5d0b5644278fb2497e66484750aa972ddf0d466b4e667dd346bc",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-chain-swing-4ed02165",
       "cdn_url": "https://cdn.3dassets.dev/assets/24644/v1/model.glb",
-      "asset_id": 24644,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24644,
+      "asset_id": "353"
     },
     {
       "name": "单开铰链门",
@@ -267,8 +286,9 @@
       "sha256": "e932bbe912f35f588728aa0663d827a25e6438e483a934afa5bf5bdd2db55d9a",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-hinged-door-ba43a8eb",
       "cdn_url": "https://cdn.3dassets.dev/assets/24586/v1/model.glb",
-      "asset_id": 24586,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24586,
+      "asset_id": "354"
     },
     {
       "name": "双开铰链门",
@@ -279,8 +299,9 @@
       "sha256": "edea4d57cffd4598738bec6fa0fa546ae322f1e35d5ad4b0310c337a94c20e94",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-double-door-29e55fc7",
       "cdn_url": "https://cdn.3dassets.dev/assets/24587/v1/model.glb",
-      "asset_id": 24587,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24587,
+      "asset_id": "355"
     },
     {
       "name": "卷帘门",
@@ -291,8 +312,9 @@
       "sha256": "29d085ee6bc2e64a0e71de323c1fe637cc1f99e2f8944469cd581c2609d52183",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-roller-shutter-b7ab2d50",
       "cdn_url": "https://cdn.3dassets.dev/assets/24588/v1/model.glb",
-      "asset_id": 24588,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24588,
+      "asset_id": "356"
     },
     {
       "name": "六叶虹膜防爆门",
@@ -303,8 +325,9 @@
       "sha256": "2fec10498e7b583aeaa225445fc69ebfa9e80469d4cd71aa2181203b271148cb",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-blast-door-iris-52e784c6",
       "cdn_url": "https://cdn.3dassets.dev/assets/24589/v1/model.glb",
-      "asset_id": 24589,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24589,
+      "asset_id": "357"
     },
     {
       "name": "自动平移门",
@@ -315,8 +338,9 @@
       "sha256": "ca1b17754896a766a3a3786aafb1ebc9e8c7a6c0cd37cd914bafe50932292e86",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-sliding-door-pair-81ed2563",
       "cdn_url": "https://cdn.3dassets.dev/assets/24590/v1/model.glb",
-      "asset_id": 24590,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24590,
+      "asset_id": "358"
     },
     {
       "name": "上翻车库门",
@@ -327,8 +351,9 @@
       "sha256": "e396c2a53ca2b3e39289b2283a39d61bdcaeb941af465e504b314f5f914438db",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-garage-tilt-door-be6c85b7",
       "cdn_url": "https://cdn.3dassets.dev/assets/24591/v1/model.glb",
-      "asset_id": 24591,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24591,
+      "asset_id": "359"
     },
     {
       "name": "压力舱门",
@@ -339,8 +364,9 @@
       "sha256": "fba9d275cb371c05baaebc90c99f9e7555a411e722971bd5c2e6518700b8aaea",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-airlock-door-1f84030b",
       "cdn_url": "https://cdn.3dassets.dev/assets/24592/v1/model.glb",
-      "asset_id": 24592,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24592,
+      "asset_id": "360"
     },
     {
       "name": "弹簧摇摆门",
@@ -351,8 +377,9 @@
       "sha256": "b252e908c334db7db3229695850f32755c698789bd627c5ea98467ab8e9a8870",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-saloon-swing-doors-f2a5b005",
       "cdn_url": "https://cdn.3dassets.dev/assets/24593/v1/model.glb",
-      "asset_id": 24593,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24593,
+      "asset_id": "361"
     },
     {
       "name": "地刺陷阱(伸出)",
@@ -363,8 +390,9 @@
       "sha256": "8656c4f95e3c41698d0e251e53f5f3f5161513e8abf4d6d13aa7913f7c2922d0",
       "source_page": "https://3dassets.dev/assets/dungeon-room-builder-spike-trap-36f680cd",
       "cdn_url": "https://cdn.3dassets.dev/assets/25816/v1/model.glb",
-      "asset_id": 25816,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 25816,
+      "asset_id": "362"
     },
     {
       "name": "地刺陷阱(收回)",
@@ -375,8 +403,9 @@
       "sha256": "b1d420586bfde0b058ae7fd4c02967d7c8d979bc9b53f929ca17cd4ac0fe7d94",
       "source_page": "https://3dassets.dev/assets/dungeon-room-builder-spike-trap-retracted-228ccb55",
       "cdn_url": "https://cdn.3dassets.dev/assets/25817/v1/model.glb",
-      "asset_id": 25817,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 25817,
+      "asset_id": "363"
     },
     {
       "name": "压力板",
@@ -387,8 +416,9 @@
       "sha256": "c99a34dc4fd51e7c23df076040d08fcb0a67768d06c6ba7d14d0588e54896c53",
       "source_page": "https://3dassets.dev/assets/dungeon-room-builder-pressure-plate-978ab3b2",
       "cdn_url": "https://cdn.3dassets.dev/assets/25814/v1/model.glb",
-      "asset_id": 25814,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 25814,
+      "asset_id": "364"
     },
     {
       "name": "拉杆",
@@ -399,8 +429,9 @@
       "sha256": "1b31784fa930364a57dc674bdd62333153971d19afcc84990c1fce21cd5ffbc7",
       "source_page": "https://3dassets.dev/assets/dungeon-room-builder-lever-daebb2e0",
       "cdn_url": "https://cdn.3dassets.dev/assets/25824/v1/model.glb",
-      "asset_id": 25824,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 25824,
+      "asset_id": "365"
     },
     {
       "name": "悬挂斧刃",
@@ -411,8 +442,9 @@
       "sha256": "dbcf6ce9c38b9b62cb49dbe51a71e6d57d4e0a17a9ae2740e960328e698810e4",
       "source_page": "https://3dassets.dev/assets/dungeon-room-builder-swing-blade-d5b26012",
       "cdn_url": "https://cdn.3dassets.dev/assets/25822/v1/model.glb",
-      "asset_id": 25822,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 25822,
+      "asset_id": "366"
     },
     {
       "name": "滚石",
@@ -423,8 +455,9 @@
       "sha256": "77fa282dc0b5d03ee73ec1d2bd709120f6d072695cb6feb5deed914fd63be78a",
       "source_page": "https://3dassets.dev/assets/dungeon-room-builder-rolling-boulder-f42ea747",
       "cdn_url": "https://cdn.3dassets.dev/assets/25823/v1/model.glb",
-      "asset_id": 25823,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 25823,
+      "asset_id": "367"
     },
     {
       "name": "飞镖墙",
@@ -435,8 +468,9 @@
       "sha256": "dc67694409e33551651945fb501bbe0114f0fd85bc0b74acb66bf71fb2c8ca3b",
       "source_page": "https://3dassets.dev/assets/dungeon-room-builder-dart-wall-fc468d03",
       "cdn_url": "https://cdn.3dassets.dev/assets/25821/v1/model.glb",
-      "asset_id": 25821,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 25821,
+      "asset_id": "368"
     },
     {
       "name": "升降闸门(落下)",
@@ -447,8 +481,9 @@
       "sha256": "4a9521fd6fde27ef654c3de3eea3006af4472da92bbb964878dde8fa8eac8ae4",
       "source_page": "https://3dassets.dev/assets/dungeon-room-builder-portcullis-8a40bf41",
       "cdn_url": "https://cdn.3dassets.dev/assets/25809/v1/model.glb",
-      "asset_id": 25809,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 25809,
+      "asset_id": "369"
     },
     {
       "name": "升降闸门(升起)",
@@ -459,8 +494,9 @@
       "sha256": "10e2ab4b1a1f51a6d3ef5e23d42175f7f85a8d57540b7883f21e2c7b78603ac7",
       "source_page": "https://3dassets.dev/assets/dungeon-room-builder-portcullis-raised-8af6d1ff",
       "cdn_url": "https://cdn.3dassets.dev/assets/25813/v1/model.glb",
-      "asset_id": 25813,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 25813,
+      "asset_id": "370"
     },
     {
       "name": "地板暗门",
@@ -471,8 +507,9 @@
       "sha256": "0ba4a614cd415339981bcc2b33d381c1f8af51112ceea0da3ad52e2d0e58821e",
       "source_page": "https://3dassets.dev/assets/dungeon-room-builder-floor-hatch-a0447cc5",
       "cdn_url": "https://cdn.3dassets.dev/assets/25827/v1/model.glb",
-      "asset_id": 25827,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 25827,
+      "asset_id": "371"
     },
     {
       "name": "地板暗门(开)",
@@ -483,8 +520,9 @@
       "sha256": "44ec8057e234f313bbd08afd7c31f19fbe674c42b009b3152177441bb44f9e6e",
       "source_page": "https://3dassets.dev/assets/dungeon-room-builder-floor-hatch-open-59728232",
       "cdn_url": "https://cdn.3dassets.dev/assets/25828/v1/model.glb",
-      "asset_id": 25828,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 25828,
+      "asset_id": "372"
     },
     {
       "name": "陷阱坑框架",
@@ -495,8 +533,9 @@
       "sha256": "f295f00f3e3bd0cfa20616d4493969f028e1a2fa99561e737439046832f58b84",
       "source_page": "https://3dassets.dev/assets/dungeon-room-builder-trap-pit-frame-9f493456",
       "cdn_url": "https://cdn.3dassets.dev/assets/25831/v1/model.glb",
-      "asset_id": 25831,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 25831,
+      "asset_id": "373"
     },
     {
       "name": "铁门",
@@ -507,8 +546,9 @@
       "sha256": "0221157caf8fb9c3e093fad593660fe687a36281d0aaec775ade46866596c86a",
       "source_page": "https://3dassets.dev/assets/dungeon-room-builder-door-iron-3c2d55e9",
       "cdn_url": "https://cdn.3dassets.dev/assets/25807/v1/model.glb",
-      "asset_id": 25807,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 25807,
+      "asset_id": "374"
     },
     {
       "name": "木门",
@@ -519,8 +559,9 @@
       "sha256": "12263f2c5b0564f78119f735ce34211c1d7315fce9937f8bb45ba7fad1e3d7ed",
       "source_page": "https://3dassets.dev/assets/dungeon-room-builder-door-timber-405ea717",
       "cdn_url": "https://cdn.3dassets.dev/assets/25805/v1/model.glb",
-      "asset_id": 25805,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 25805,
+      "asset_id": "375"
     },
     {
       "name": "木门(开)",
@@ -531,8 +572,9 @@
       "sha256": "f5636c101677196e447c2717448a6063561bcae76e5aac2ef8190222018e5f9c",
       "source_page": "https://3dassets.dev/assets/dungeon-room-builder-door-timber-open-fd198ef4",
       "cdn_url": "https://cdn.3dassets.dev/assets/25808/v1/model.glb",
-      "asset_id": 25808,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 25808,
+      "asset_id": "376"
     },
     {
       "name": "铁栅栏门",
@@ -543,8 +585,9 @@
       "sha256": "66b1010f554feccdd8039f2a592e6eafe15eb093e0d88e6577340ea6301d1c04",
       "source_page": "https://3dassets.dev/assets/dungeon-room-builder-grate-gate-1f29918b",
       "cdn_url": "https://cdn.3dassets.dev/assets/25833/v1/model.glb",
-      "asset_id": 25833,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 25833,
+      "asset_id": "377"
     },
     {
       "name": "锁链囚笼",
@@ -555,8 +598,9 @@
       "sha256": "a6d2fbd2731a248431eba5f18e015806b00ccf1f60e2aee0f5d70225fdb421c6",
       "source_page": "https://3dassets.dev/assets/dungeon-room-builder-chained-cage-fb7c75a6",
       "cdn_url": "https://cdn.3dassets.dev/assets/25873/v1/model.glb",
-      "asset_id": 25873,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 25873,
+      "asset_id": "378"
     },
     {
       "name": "宝箱",
@@ -567,8 +611,9 @@
       "sha256": "252aca3dba59af339290d92333d1ecd30d8ec515c5dcda1a095c405ace39a442",
       "source_page": "https://3dassets.dev/assets/dungeon-room-builder-treasure-chest-e13e2f9e",
       "cdn_url": "https://cdn.3dassets.dev/assets/25835/v1/model.glb",
-      "asset_id": 25835,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 25835,
+      "asset_id": "379"
     },
     {
       "name": "火把架",
@@ -579,8 +624,9 @@
       "sha256": "fce10bd17a0025aeb2857ad9726a4457a663d3c29e0bc27fb8db72c29e489004",
       "source_page": "https://3dassets.dev/assets/dungeon-room-builder-torch-stand-36fb1ea1",
       "cdn_url": "https://cdn.3dassets.dev/assets/25867/v1/model.glb",
-      "asset_id": 25867,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 25867,
+      "asset_id": "380"
     },
     {
       "name": "壁挂火把",
@@ -591,8 +637,9 @@
       "sha256": "c0a274c643138daaee3fc027afae612a22e1a6e61774f8300dcd97afcd6e22aa",
       "source_page": "https://3dassets.dev/assets/dungeon-room-builder-wall-sconce-97c44d99",
       "cdn_url": "https://cdn.3dassets.dev/assets/25868/v1/model.glb",
-      "asset_id": 25868,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 25868,
+      "asset_id": "381"
     },
     {
       "name": "火盆",
@@ -603,8 +650,9 @@
       "sha256": "667c3a016e8510e79047b8e1903fc25c5d40e3f998e6cf2e647cd166e4146d36",
       "source_page": "https://3dassets.dev/assets/dungeon-room-builder-brazier-9eb4a8c5",
       "cdn_url": "https://cdn.3dassets.dev/assets/25871/v1/model.glb",
-      "asset_id": 25871,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 25871,
+      "asset_id": "382"
     },
     {
       "name": "齿轮副",
@@ -615,8 +663,9 @@
       "sha256": "5e632bd96f9b384ba6fd2e976fa07c97de3214df6a5557f41b606e9101011ae8",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-gear-pair-a79397d3",
       "cdn_url": "https://cdn.3dassets.dev/assets/24615/v1/model.glb",
-      "asset_id": 24615,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24615,
+      "asset_id": "383"
     },
     {
       "name": "齿轮传动组",
@@ -627,8 +676,9 @@
       "sha256": "d1fbc7541f58ba009e5e5754d4af053d28f046bd8a7449a4f3e0ec9650225c5f",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-gear-train-four-0aba7781",
       "cdn_url": "https://cdn.3dassets.dev/assets/24616/v1/model.glb",
-      "asset_id": 24616,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24616,
+      "asset_id": "384"
     },
     {
       "name": "壁挂拉杆",
@@ -639,8 +689,9 @@
       "sha256": "776108b1a629414d4030a938205a2d4c31a09fe9a89f7213b526950ad537c48d",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-wall-lever-39b21e3d",
       "cdn_url": "https://cdn.3dassets.dev/assets/24632/v1/model.glb",
-      "asset_id": 24632,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24632,
+      "asset_id": "385"
     },
     {
       "name": "吊桥",
@@ -651,8 +702,9 @@
       "sha256": "88094e2c531c6002229ce416c1972261b1289d6c5c2a5fac32501c3315ee6a7a",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-drawbridge-3bfa8c1d",
       "cdn_url": "https://cdn.3dassets.dev/assets/24596/v1/model.glb",
-      "asset_id": 24596,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24596,
+      "asset_id": "386"
     },
     {
       "name": "升降闸门",
@@ -663,8 +715,9 @@
       "sha256": "a3889931cc6fd5952c00b2cd8115d6a0c758878e919d4e5b3aa1c46c809bc2bb",
       "source_page": "https://3dassets.dev/assets/animated-mechanisms-kit-portcullis-bb64fb31",
       "cdn_url": "https://cdn.3dassets.dev/assets/24597/v1/model.glb",
-      "asset_id": 24597,
-      "ai_generated": true
+      "ai_generated": true,
+      "source_asset_id": 24597,
+      "asset_id": "387"
     }
   ]
 }

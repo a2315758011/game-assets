@@ -57,7 +57,8 @@
       "sha256": "e05b0f5cfa395271c9f75fd07c0a0613c56f401ece4ab644e080001a79971075",
       "clip_count": 95,
       "sourcePlatform": "KayKit Character Pack: Skeletons 1.0 官方 GitHub 免费版",
-      "attributionRequired": false
+      "attributionRequired": false,
+      "asset_id": "140"
     },
     {
       "name": "骷髅小怪",
@@ -92,7 +93,8 @@
       "sha256": "6ffc003f895bed0b074791e0e490846210a2e2f8fc7da300aba53cc185f95968",
       "clip_count": 95,
       "sourcePlatform": "KayKit Character Pack: Skeletons 1.0 官方 GitHub 免费版",
-      "attributionRequired": false
+      "attributionRequired": false,
+      "asset_id": "141"
     },
     {
       "name": "骷髅盗贼",
@@ -127,7 +129,8 @@
       "sha256": "4003f2b77891bb56f7e0de7d555abcb497aebbcaee35b614211f16275f9ccae3",
       "clip_count": 95,
       "sourcePlatform": "KayKit Character Pack: Skeletons 1.0 官方 GitHub 免费版",
-      "attributionRequired": false
+      "attributionRequired": false,
+      "asset_id": "142"
     },
     {
       "name": "骷髅战士",
@@ -162,7 +165,8 @@
       "sha256": "178b6fda810b814c250d8a2010c24dfd9b458b9006dd323353e620b7ff118bbe",
       "clip_count": 95,
       "sourcePlatform": "KayKit Character Pack: Skeletons 1.0 官方 GitHub 免费版",
-      "attributionRequired": false
+      "attributionRequired": false,
+      "asset_id": "143"
     }
   ]
 }

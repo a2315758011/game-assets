@@ -119,7 +119,8 @@
         "T-Pose"
       ],
       "bytes": 1025388,
-      "sha256": "485DCDE864E015F76901B0832D9DCEADECFA3FC1F9FA31DF2423A6AF9EC66AD8"
+      "sha256": "485DCDE864E015F76901B0832D9DCEADECFA3FC1F9FA31DF2423A6AF9EC66AD8",
+      "asset_id": "060"
     },
     {
       "file": "models/Rig_Large/Rig_Large_General.glb",
@@ -144,7 +145,8 @@
         "T-Pose"
       ],
       "bytes": 700336,
-      "sha256": "EC263B40704D996692033FC716FC0FCAA11A5089393845FE27877E5F773B2F3E"
+      "sha256": "EC263B40704D996692033FC716FC0FCAA11A5089393845FE27877E5F773B2F3E",
+      "asset_id": "061"
     },
     {
       "file": "models/Rig_Large/Rig_Large_MovementAdvanced.glb",
@@ -167,7 +169,8 @@
         "T-Pose"
       ],
       "bytes": 601624,
-      "sha256": "FE5161D66734D3123EED22D9196FD0E627025F5BB52E25D96C3158046993CAAF"
+      "sha256": "FE5161D66734D3123EED22D9196FD0E627025F5BB52E25D96C3158046993CAAF",
+      "asset_id": "062"
     },
     {
       "file": "models/Rig_Large/Rig_Large_MovementBasic.glb",
@@ -186,7 +189,8 @@
         "Walking_A"
       ],
       "bytes": 584676,
-      "sha256": "2798A62B6F2A1F0F73B8481468FC0AEB7DD3118CEEB1BE7DB2FC947B7A1221AD"
+      "sha256": "2798A62B6F2A1F0F73B8481468FC0AEB7DD3118CEEB1BE7DB2FC947B7A1221AD",
+      "asset_id": "063"
     },
     {
       "file": "models/Rig_Large/Rig_Large_Simulation.glb",
@@ -203,7 +207,8 @@
         "T-Pose"
       ],
       "bytes": 589952,
-      "sha256": "FD25A4521CC8CD31F5345848A652590523F7EACEC643D6DC6924DBEB444E617C"
+      "sha256": "FD25A4521CC8CD31F5345848A652590523F7EACEC643D6DC6924DBEB444E617C",
+      "asset_id": "064"
     },
     {
       "file": "models/Rig_Large/Rig_Large_Special.glb",
@@ -220,7 +225,8 @@
         "T-Pose"
       ],
       "bytes": 575264,
-      "sha256": "7D7254B1E98145F73173B006D0B0A8B1A4C03A2EA22580568BD7AEE359D763C2"
+      "sha256": "7D7254B1E98145F73173B006D0B0A8B1A4C03A2EA22580568BD7AEE359D763C2",
+      "asset_id": "065"
     },
     {
       "file": "models/Rig_Medium/Rig_Medium_CombatMelee.glb",
@@ -277,7 +283,8 @@
         "T-Pose"
       ],
       "bytes": 999416,
-      "sha256": "C55E6EC1C79E83AE21D46FE1CD921C1B64BE8B9A524A24517E51C6BA99231459"
+      "sha256": "C55E6EC1C79E83AE21D46FE1CD921C1B64BE8B9A524A24517E51C6BA99231459",
+      "asset_id": "066"
     },
     {
       "file": "models/Rig_Medium/Rig_Medium_CombatRanged.glb",
@@ -330,7 +337,8 @@
         "T-Pose"
       ],
       "bytes": 1014852,
-      "sha256": "7FEF1FC0E7B0FEAFD34B8E12D23F514C8C1F9D068047A691B854B56F1774DFF5"
+      "sha256": "7FEF1FC0E7B0FEAFD34B8E12D23F514C8C1F9D068047A691B854B56F1774DFF5",
+      "asset_id": "067"
     },
     {
       "file": "models/Rig_Medium/Rig_Medium_General.glb",
@@ -373,7 +381,8 @@
         "Use_Item"
       ],
       "bytes": 828240,
-      "sha256": "5F725C0F745F36078C7238968CD5C04843CBC6260689EB6E7F5E2BBD7FFDD7AD"
+      "sha256": "5F725C0F745F36078C7238968CD5C04843CBC6260689EB6E7F5E2BBD7FFDD7AD",
+      "asset_id": "068"
     },
     {
       "file": "models/Rig_Medium/Rig_Medium_MovementAdvanced.glb",
@@ -412,7 +421,8 @@
         "Walking_Backwards"
       ],
       "bytes": 719628,
-      "sha256": "8B2317CF81E3F24149E4B791C27E1932BEBD46CD378ED962E7D27D642FAD8C56"
+      "sha256": "8B2317CF81E3F24149E4B791C27E1932BEBD46CD378ED962E7D27D642FAD8C56",
+      "asset_id": "069"
     },
     {
       "file": "models/Rig_Medium/Rig_Medium_MovementBasic.glb",
@@ -447,7 +457,8 @@
         "Walking_C"
       ],
       "bytes": 689624,
-      "sha256": "11422AFD50ABF7E8C92EA107E2E0BC94ABD38023D6D15F55AD580347EFBFA29E"
+      "sha256": "11422AFD50ABF7E8C92EA107E2E0BC94ABD38023D6D15F55AD580347EFBFA29E",
+      "asset_id": "070"
     },
     {
       "file": "models/Rig_Medium/Rig_Medium_Simulation.glb",
@@ -488,7 +499,8 @@
         "Waving"
       ],
       "bytes": 855904,
-      "sha256": "AB6FFEED40C8281DD0CE0506534EADF7385151F1C266643A10FA2A0F0A7BA3B1"
+      "sha256": "AB6FFEED40C8281DD0CE0506534EADF7385151F1C266643A10FA2A0F0A7BA3B1",
+      "asset_id": "071"
     },
     {
       "file": "models/Rig_Medium/Rig_Medium_Special.glb",
@@ -531,7 +543,8 @@
         "T-Pose"
       ],
       "bytes": 924308,
-      "sha256": "74047DD2178FBED388656051664158E921B7BFC613ABB119860AEB7B646BD640"
+      "sha256": "74047DD2178FBED388656051664158E921B7BFC613ABB119860AEB7B646BD640",
+      "asset_id": "072"
     },
     {
       "file": "models/Rig_Medium/Rig_Medium_Tools.glb",
@@ -602,7 +615,8 @@
         "Working_C"
       ],
       "bytes": 1461204,
-      "sha256": "E3B62DC122C5073373376A846E354137ADD2088DDCCE8731C389FC5C20734AAD"
+      "sha256": "E3B62DC122C5073373376A846E354137ADD2088DDCCE8731C389FC5C20734AAD",
+      "asset_id": "073"
     }
   ]
 }

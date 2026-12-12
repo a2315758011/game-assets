@@ -40,7 +40,8 @@
         "CC0"
       ],
       "file": "models/32938.glb",
-      "sha256": "2f3939454e7bf9d40c14f42cde2ba019e0bf5f8a0788e35cb5c57ec11359713d"
+      "sha256": "2f3939454e7bf9d40c14f42cde2ba019e0bf5f8a0788e35cb5c57ec11359713d",
+      "asset_id": "074"
     },
     {
       "name": "奇幻城市酒馆",
@@ -62,7 +63,8 @@
         "CC0"
       ],
       "file": "models/32738.glb",
-      "sha256": "9950ed9642eff8005c63680798c7229e62e0f204ae7a615c72f1c0144d589cbe"
+      "sha256": "9950ed9642eff8005c63680798c7229e62e0f204ae7a615c72f1c0144d589cbe",
+      "asset_id": "075"
     },
     {
       "name": "高脚桩屋",
@@ -84,7 +86,8 @@
         "CC0"
       ],
       "file": "models/32936.glb",
-      "sha256": "e294ade03b71252ac93818a3d83ce3b951f50b1d0ba6f4bef22a2429a2d3b2ce"
+      "sha256": "e294ade03b71252ac93818a3d83ce3b951f50b1d0ba6f4bef22a2429a2d3b2ce",
+      "asset_id": "076"
     },
     {
       "name": "城市拍卖行",
@@ -106,7 +109,8 @@
         "CC0"
       ],
       "file": "models/32742.glb",
-      "sha256": "68f63c21ea112e746ba8e7c7fc1a693bfb3a486dd78436002ee44f0e2868acd2"
+      "sha256": "68f63c21ea112e746ba8e7c7fc1a693bfb3a486dd78436002ee44f0e2868acd2",
+      "asset_id": "077"
     },
     {
       "name": "炼金术士商店",
@@ -128,7 +132,8 @@
         "CC0"
       ],
       "file": "models/32732.glb",
-      "sha256": "1afa590ccf800ed49c7833d9e53f1788781657ffc43532e5cd4efe77acc24f55"
+      "sha256": "1afa590ccf800ed49c7833d9e53f1788781657ffc43532e5cd4efe77acc24f55",
+      "asset_id": "078"
     },
     {
       "name": "制图师商店",
@@ -150,7 +155,8 @@
         "CC0"
       ],
       "file": "models/32735.glb",
-      "sha256": "a05fcce52297fb981e400d8617e4c66b94f0e84f483efa67cdf371250fc25436"
+      "sha256": "a05fcce52297fb981e400d8617e4c66b94f0e84f483efa67cdf371250fc25436",
+      "asset_id": "079"
     },
     {
       "name": "药剂师商店",
@@ -172,7 +178,8 @@
         "CC0"
       ],
       "file": "models/32736.glb",
-      "sha256": "77754b73b255a6a6848040c44ebc3a89ede3811c0c476efda7ea64d112ec4656"
+      "sha256": "77754b73b255a6a6848040c44ebc3a89ede3811c0c476efda7ea64d112ec4656",
+      "asset_id": "080"
     },
     {
       "name": "奥术法师塔",
@@ -194,7 +201,8 @@
         "CC0"
       ],
       "file": "models/32746.glb",
-      "sha256": "9189034ad45df73df7c578b89fbb41ef758f563b39b9161f53617669477e590e"
+      "sha256": "9189034ad45df73df7c578b89fbb41ef758f563b39b9161f53617669477e590e",
+      "asset_id": "081"
     },
     {
       "name": "小型木屋",
@@ -216,7 +224,8 @@
         "CC0"
       ],
       "file": "models/28757.glb",
-      "sha256": "1bf4e6292bc0524f0e686abc78897898a56e289ddf369d92f9b653d9f909354e"
+      "sha256": "1bf4e6292bc0524f0e686abc78897898a56e289ddf369d92f9b653d9f909354e",
+      "asset_id": "082"
     },
     {
       "name": "中型木屋",
@@ -238,7 +247,8 @@
         "CC0"
       ],
       "file": "models/28759.glb",
-      "sha256": "6a92dc00f3c9c09bf29895923c48c7773154c1eb4d69848d88e38af11f8cc971"
+      "sha256": "6a92dc00f3c9c09bf29895923c48c7773154c1eb4d69848d88e38af11f8cc971",
+      "asset_id": "083"
     },
     {
       "name": "大型木屋",
@@ -260,7 +270,8 @@
         "CC0"
       ],
       "file": "models/28760.glb",
-      "sha256": "972a8766de4572c8ea5b44b94dcb6ec50824b3d0b67592152d10aa15466235c2"
+      "sha256": "972a8766de4572c8ea5b44b94dcb6ec50824b3d0b67592152d10aa15466235c2",
+      "asset_id": "084"
     },
     {
       "name": "乡村酒馆",
@@ -282,7 +293,8 @@
         "CC0"
       ],
       "file": "models/28758.glb",
-      "sha256": "d13d7d0de66326430cf5dc6f2de01bc52d15702dc14321c292b14819fb2b0e66"
+      "sha256": "d13d7d0de66326430cf5dc6f2de01bc52d15702dc14321c292b14819fb2b0e66",
+      "asset_id": "085"
     },
     {
       "name": "石头教堂",
@@ -304,7 +316,8 @@
         "CC0"
       ],
       "file": "models/28756.glb",
-      "sha256": "e615cb170e46e25f7bb0cec0f281b3fa901aca63472ceb9787ea6cc660d8d20e"
+      "sha256": "e615cb170e46e25f7bb0cec0f281b3fa901aca63472ceb9787ea6cc660d8d20e",
+      "asset_id": "086"
     },
     {
       "name": "风车磨坊",
@@ -326,7 +339,8 @@
         "CC0"
       ],
       "file": "models/28765.glb",
-      "sha256": "0ce788f901ca3894d72971729d2eeeff34fc5b35d7939398662cfecba7a86d46"
+      "sha256": "0ce788f901ca3894d72971729d2eeeff34fc5b35d7939398662cfecba7a86d46",
+      "asset_id": "087"
     },
     {
       "name": "枡形门楼",
@@ -348,7 +362,8 @@
         "CC0"
       ],
       "file": "models/26565.glb",
-      "sha256": "1148cfd2a4ec855851bad692ef1e3eff839a9176f8f9da637752f7541636c0f4"
+      "sha256": "1148cfd2a4ec855851bad692ef1e3eff839a9176f8f9da637752f7541636c0f4",
+      "asset_id": "088"
     },
     {
       "name": "隅橹",
@@ -370,7 +385,8 @@
         "CC0"
       ],
       "file": "models/26571.glb",
-      "sha256": "89aadfd486c6b83998c689ade3fdad89b756f4f43b6934be79d4655da1f986d2"
+      "sha256": "89aadfd486c6b83998c689ade3fdad89b756f4f43b6934be79d4655da1f986d2",
+      "asset_id": "089"
     },
     {
       "name": "茶室",
@@ -392,7 +408,8 @@
         "CC0"
       ],
       "file": "models/26208.glb",
-      "sha256": "2ae455825cfa0bd27259d7b96691193fdc2ccb833ef649864e8c250f09f372bc"
+      "sha256": "2ae455825cfa0bd27259d7b96691193fdc2ccb833ef649864e8c250f09f372bc",
+      "asset_id": "090"
     },
     {
       "name": "町屋商铺",
@@ -414,7 +431,8 @@
         "CC0"
       ],
       "file": "models/26201.glb",
-      "sha256": "f6e6a781d3d826dfef32e777dbb69b6789f60ac03e8a6a5fcb346151a6ef0451"
+      "sha256": "f6e6a781d3d826dfef32e777dbb69b6789f60ac03e8a6a5fcb346151a6ef0451",
+      "asset_id": "091"
     },
     {
       "name": "水榭",
@@ -436,7 +454,8 @@
         "CC0"
       ],
       "file": "models/36170.glb",
-      "sha256": "f240d73d1c89c4f0f9dcbabad70953e7bddecf86a8889ccf9215b018a4452887"
+      "sha256": "f240d73d1c89c4f0f9dcbabad70953e7bddecf86a8889ccf9215b018a4452887",
+      "asset_id": "092"
     },
     {
       "name": "韩屋正宅",
@@ -458,7 +477,8 @@
         "CC0"
       ],
       "file": "models/38035.glb",
-      "sha256": "84117fc43ce7b59cc68469424dba69651a81343a21662d25506f0d21d244e8ea"
+      "sha256": "84117fc43ce7b59cc68469424dba69651a81343a21662d25506f0d21d244e8ea",
+      "asset_id": "093"
     },
     {
       "name": "村口门楼",
@@ -480,7 +500,8 @@
         "CC0"
       ],
       "file": "models/38032.glb",
-      "sha256": "5b5395d0eafd9a0cf6c86622e54d19549892b55d567c216589dc734abe92e376"
+      "sha256": "5b5395d0eafd9a0cf6c86622e54d19549892b55d567c216589dc734abe92e376",
+      "asset_id": "094"
     },
     {
       "name": "宽版立方屋",
@@ -502,7 +523,8 @@
         "CC0"
       ],
       "file": "models/37064.glb",
-      "sha256": "37fec4c9a4c8004d6f02e6e2d5e81470658381c4a93dbcf27a387f033480ed33"
+      "sha256": "37fec4c9a4c8004d6f02e6e2d5e81470658381c4a93dbcf27a387f033480ed33",
+      "asset_id": "095"
     },
     {
       "name": "运河街角楼",
@@ -524,7 +546,8 @@
         "CC0"
       ],
       "file": "models/36667.glb",
-      "sha256": "9711d693ed70983b3f86f7ca4b524a4629d7bc3f7adedd2659662b48b4ed9f8f"
+      "sha256": "9711d693ed70983b3f86f7ca4b524a4629d7bc3f7adedd2659662b48b4ed9f8f",
+      "asset_id": "096"
     },
     {
       "name": "草皮坑屋",
@@ -546,7 +569,8 @@
         "CC0"
       ],
       "file": "models/30175.glb",
-      "sha256": "388e300f32681c2fd99e1460aaa4c8b49020ac26f93425fbdce1a0353a5a581b"
+      "sha256": "388e300f32681c2fd99e1460aaa4c8b49020ac26f93425fbdce1a0353a5a581b",
+      "asset_id": "097"
     },
     {
       "name": "边疆教堂",
@@ -568,7 +592,8 @@
         "CC0"
       ],
       "file": "models/30100.glb",
-      "sha256": "c1089705dc80eb0358d49ed943af2fed160c070865b00429045e14d9e16d59b1"
+      "sha256": "c1089705dc80eb0358d49ed943af2fed160c070865b00429045e14d9e16d59b1",
+      "asset_id": "098"
     },
     {
       "name": "山顶神庙",
@@ -590,7 +615,8 @@
         "CC0"
       ],
       "file": "models/36101.glb",
-      "sha256": "536fbb2f2ef86dc1d63b35fca447eb6896043824738b9b48538d7f31d1dbd01d"
+      "sha256": "536fbb2f2ef86dc1d63b35fca447eb6896043824738b9b48538d7f31d1dbd01d",
+      "asset_id": "099"
     },
     {
       "name": "石门塔",
@@ -612,7 +638,8 @@
         "CC0"
       ],
       "file": "models/36118.glb",
-      "sha256": "dfc9f1471b4dffc74357c945a9ef09c791d8d102e797882cf33dbd54198366b2"
+      "sha256": "dfc9f1471b4dffc74357c945a9ef09c791d8d102e797882cf33dbd54198366b2",
+      "asset_id": "100"
     },
     {
       "name": "雪松桑拿屋",
@@ -634,7 +661,8 @@
         "CC0"
       ],
       "file": "models/19781.glb",
-      "sha256": "5694d09fda4d2a2a8f2c13aad50d0f0675677cd2d1862c49fb30ec0b418c0a9a"
+      "sha256": "5694d09fda4d2a2a8f2c13aad50d0f0675677cd2d1862c49fb30ec0b418c0a9a",
+      "asset_id": "101"
     },
     {
       "name": "雪松船屋",
@@ -656,7 +684,8 @@
         "CC0"
       ],
       "file": "models/19552.glb",
-      "sha256": "3bbe4d63af3085f3d2ac11c02febf1871056a1ee4359c29afd2d6ae98c8b8c50"
+      "sha256": "3bbe4d63af3085f3d2ac11c02febf1871056a1ee4359c29afd2d6ae98c8b8c50",
+      "asset_id": "102"
     },
     {
       "name": "充气穹顶舱",
@@ -678,7 +707,8 @@
         "CC0"
       ],
       "file": "models/18099.glb",
-      "sha256": "873e8e9be443b78fe1e8bc2daf4b277ca8e86e3480ba4d1934395cd8d0ecd41c"
+      "sha256": "873e8e9be443b78fe1e8bc2daf4b277ca8e86e3480ba4d1934395cd8d0ecd41c",
+      "asset_id": "103"
     }
   ]
 }

@@ -60,7 +60,8 @@
       "sha256": "3de0267b31c67e9dcb78e6e701f346d0417da3f923d969f9f1344a094bb0dc20",
       "clip_count": 17,
       "sourcePlatform": "Quaternius Ultimate Animated Characters（经 Cinevva CC0 转载）",
-      "attributionRequired": false
+      "attributionRequired": false,
+      "asset_id": "265"
     },
     {
       "name": "蓝甲男兵",
@@ -96,7 +97,8 @@
       "sha256": "446051abb81795a7b2d843b7f340403bd1ff50559534e6b8d9fa293cf8a62ae0",
       "clip_count": 17,
       "sourcePlatform": "Quaternius Ultimate Animated Characters（经 Cinevva CC0 转载）",
-      "attributionRequired": false
+      "attributionRequired": false,
+      "asset_id": "266"
     },
     {
       "name": "休闲女性",
@@ -132,7 +134,8 @@
       "sha256": "3b4f39d27dc8a5f3b42d023f88a928679e7b1b0ea49ddb4857a07399bc4d8332",
       "clip_count": 17,
       "sourcePlatform": "Quaternius Ultimate Animated Characters（经 Cinevva CC0 转载）",
-      "attributionRequired": false
+      "attributionRequired": false,
+      "asset_id": "267"
     },
     {
       "name": "金甲女骑士",
@@ -168,7 +171,8 @@
       "sha256": "5ecb600be22e79d9f2912718bb0c47b947dbe965178656d3581800efda9f2c9e",
       "clip_count": 17,
       "sourcePlatform": "Quaternius Ultimate Animated Characters（经 Cinevva CC0 转载）",
-      "attributionRequired": false
+      "attributionRequired": false,
+      "asset_id": "268"
     },
     {
       "name": "金甲男骑士",
@@ -204,7 +208,8 @@
       "sha256": "0f59ab27ca656d96b0e48bee1e3ed23d55f639e35f03ec0abfc6140a3800c506",
       "clip_count": 17,
       "sourcePlatform": "Quaternius Ultimate Animated Characters（经 Cinevva CC0 转载）",
-      "attributionRequired": false
+      "attributionRequired": false,
+      "asset_id": "269"
     },
     {
       "name": "男骑士",
@@ -240,7 +245,8 @@
       "sha256": "0049b3affbe97b130d6745ca4150d014ece2f24175f79ca92cc55eb4a69e40f4",
       "clip_count": 17,
       "sourcePlatform": "Quaternius Ultimate Animated Characters（经 Cinevva CC0 转载）",
-      "attributionRequired": false
+      "attributionRequired": false,
+      "asset_id": "270"
     },
     {
       "name": "女兵",
@@ -276,7 +282,8 @@
       "sha256": "02cbf326650fa6e73469d8d12d5d280d1e48bb28d27f0ebac48b326061b05361",
       "clip_count": 17,
       "sourcePlatform": "Quaternius Ultimate Animated Characters（经 Cinevva CC0 转载）",
-      "attributionRequired": false
+      "attributionRequired": false,
+      "asset_id": "271"
     },
     {
       "name": "男兵",
@@ -312,7 +319,8 @@
       "sha256": "89283fadc00d6e198c74dfcf1c38b329131f95aeed16edde898d28bb59f6ef80",
       "clip_count": 17,
       "sourcePlatform": "Quaternius Ultimate Animated Characters（经 Cinevva CC0 转载）",
-      "attributionRequired": false
+      "attributionRequired": false,
+      "asset_id": "272"
     },
     {
       "name": "女僵尸",
@@ -348,7 +356,8 @@
       "sha256": "18dcf555f77a1edc8d6df6dc635b69f2cc3cabb6b9217571fe758691317bc1a8",
       "clip_count": 17,
       "sourcePlatform": "Quaternius Ultimate Animated Characters（经 Cinevva CC0 转载）",
-      "attributionRequired": false
+      "attributionRequired": false,
+      "asset_id": "273"
     },
     {
       "name": "男僵尸",
@@ -384,7 +393,8 @@
       "sha256": "69a944065e75a9a4093ad9aab8df23238fe16647707621d6b0cd93aa61484c8e",
       "clip_count": 17,
       "sourcePlatform": "Quaternius Ultimate Animated Characters（经 Cinevva CC0 转载）",
-      "attributionRequired": false
+      "attributionRequired": false,
+      "asset_id": "274"
     }
   ]
 }

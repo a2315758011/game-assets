@@ -4,7 +4,29 @@
   "source": "自产（游戏2怪物系统素材）",
   "license": "自有素材",
   "items": [
-    { "file": "models/warrior.glb", "name": "战士", "kind": "角色", "anims": ["Idle", "Attack", "Hit"], "sound": "audio/attack-whoosh.wav", "soundOn": "Attack", "scale": 1.0 },
-    { "file": "models/gloomfang.glb", "name": "暗影魔", "kind": "怪物", "anims": [], "sound": "audio/hit-thud.wav", "soundOn": null, "scale": 1.0 }
+    {
+      "file": "models/warrior.glb",
+      "name": "战士",
+      "kind": "角色",
+      "anims": [
+        "Idle",
+        "Attack",
+        "Hit"
+      ],
+      "sound": "audio/attack-whoosh.wav",
+      "soundOn": "Attack",
+      "scale": 1.0,
+      "asset_id": "001"
+    },
+    {
+      "file": "models/gloomfang.glb",
+      "name": "暗影魔",
+      "kind": "怪物",
+      "anims": [],
+      "sound": "audio/hit-thud.wav",
+      "soundOn": null,
+      "scale": 1.0,
+      "asset_id": "002"
+    }
   ]
 }

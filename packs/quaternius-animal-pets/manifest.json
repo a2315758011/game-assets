@@ -30,8 +30,12 @@
       "license": "CC0 1.0 Universal",
       "file": "cat.glb",
       "fileSize": 144828,
-      "anims": ["Idle", "Walking"],
-      "description": "家猫，带待机与行走动画。"
+      "anims": [
+        "Idle",
+        "Walking"
+      ],
+      "description": "家猫，带待机与行走动画。",
+      "asset_id": "123"
     },
     {
       "name": "狗",
@@ -42,8 +46,12 @@
       "license": "CC0 1.0 Universal",
       "file": "dog.glb",
       "fileSize": 121400,
-      "anims": ["Idle", "Walking"],
-      "description": "家犬，带待机与行走动画。"
+      "anims": [
+        "Idle",
+        "Walking"
+      ],
+      "description": "家犬，带待机与行走动画。",
+      "asset_id": "124"
     },
     {
       "name": "哈巴狗",
@@ -54,8 +62,12 @@
       "license": "CC0 1.0 Universal",
       "file": "pug.glb",
       "fileSize": 147380,
-      "anims": ["Idle", "Jump"],
-      "description": "哈巴狗，带待机与跳跃动画。"
+      "anims": [
+        "Idle",
+        "Jump"
+      ],
+      "description": "哈巴狗，带待机与跳跃动画。",
+      "asset_id": "125"
     },
     {
       "name": "赤狐",
@@ -66,8 +78,11 @@
       "license": "CC0 1.0 Universal",
       "file": "red_fox.glb",
       "fileSize": 76508,
-      "anims": ["ArmatureAction"],
-      "description": "赤狐，带骨骼动画。"
+      "anims": [
+        "ArmatureAction"
+      ],
+      "description": "赤狐，带骨骼动画。",
+      "asset_id": "126"
     },
     {
       "name": "狼",
@@ -78,8 +93,12 @@
       "license": "CC0 1.0 Universal",
       "file": "wolf.glb",
       "fileSize": 118844,
-      "anims": ["Idle", "Walking"],
-      "description": "狼，带待机与行走动画。"
+      "anims": [
+        "Idle",
+        "Walking"
+      ],
+      "description": "狼，带待机与行走动画。",
+      "asset_id": "127"
     },
     {
       "name": "小鸟",
@@ -90,8 +109,12 @@
       "license": "CC0 1.0 Universal",
       "file": "bird.glb",
       "fileSize": 34200,
-      "anims": ["ArmatureAction", "PlaneAction"],
-      "description": "小鸟，带飞行动画。"
+      "anims": [
+        "ArmatureAction",
+        "PlaneAction"
+      ],
+      "description": "小鸟，带飞行动画。",
+      "asset_id": "128"
     },
     {
       "name": "小鸡",
@@ -102,8 +125,11 @@
       "license": "CC0 1.0 Universal",
       "file": "chick.glb",
       "fileSize": 54052,
-      "anims": ["ArmatureAction"],
-      "description": "小鸡，带骨骼动画。"
+      "anims": [
+        "ArmatureAction"
+      ],
+      "description": "小鸡，带骨骼动画。",
+      "asset_id": "129"
     },
     {
       "name": "老鹰",
@@ -114,8 +140,12 @@
       "license": "CC0 1.0 Universal",
       "file": "eagle.glb",
       "fileSize": 2570168,
-      "anims": ["Flying", "Idle"],
-      "description": "老鹰，带飞行与待机动画。"
+      "anims": [
+        "Flying",
+        "Idle"
+      ],
+      "description": "老鹰，带飞行与待机动画。",
+      "asset_id": "130"
     },
     {
       "name": "猪",
@@ -126,8 +156,12 @@
       "license": "CC0 1.0 Universal",
       "file": "pig.glb",
       "fileSize": 159724,
-      "anims": ["Idle", "Jump"],
-      "description": "猪，带待机与跳跃动画。"
+      "anims": [
+        "Idle",
+        "Jump"
+      ],
+      "description": "猪，带待机与跳跃动画。",
+      "asset_id": "131"
     },
     {
       "name": "绵羊",
@@ -138,8 +172,12 @@
       "license": "CC0 1.0 Universal",
       "file": "sheep.glb",
       "fileSize": 156948,
-      "anims": ["Idle", "Jump"],
-      "description": "绵羊，带待机与跳跃动画。"
+      "anims": [
+        "Idle",
+        "Jump"
+      ],
+      "description": "绵羊，带待机与跳跃动画。",
+      "asset_id": "132"
     },
     {
       "name": "奶牛",
@@ -150,8 +188,16 @@
       "license": "CC0 1.0 Universal",
       "file": "cow.glb",
       "fileSize": 331280,
-      "anims": ["Death", "Idle", "Jump", "Run", "Walk", "WalkSlow"],
-      "description": "奶牛，带死亡/待机/跳跃/奔跑/行走/慢走 6 段动画。"
+      "anims": [
+        "Death",
+        "Idle",
+        "Jump",
+        "Run",
+        "Walk",
+        "WalkSlow"
+      ],
+      "description": "奶牛，带死亡/待机/跳跃/奔跑/行走/慢走 6 段动画。",
+      "asset_id": "133"
     },
     {
       "name": "马",
@@ -162,8 +208,16 @@
       "license": "CC0 1.0 Universal",
       "file": "horse.glb",
       "fileSize": 294560,
-      "anims": ["Death", "Idle", "Jump", "Run", "Walk", "WalkSlow"],
-      "description": "马，带死亡/待机/跳跃/奔跑/行走/慢走 6 段动画。"
+      "anims": [
+        "Death",
+        "Idle",
+        "Jump",
+        "Run",
+        "Walk",
+        "WalkSlow"
+      ],
+      "description": "马，带死亡/待机/跳跃/奔跑/行走/慢走 6 段动画。",
+      "asset_id": "134"
     },
     {
       "name": "羊驼",
@@ -174,8 +228,12 @@
       "license": "CC0 1.0 Universal",
       "file": "llama.glb",
       "fileSize": 164708,
-      "anims": ["Idle", "Jump"],
-      "description": "羊驼，带待机与跳跃动画。"
+      "anims": [
+        "Idle",
+        "Jump"
+      ],
+      "description": "羊驼，带待机与跳跃动画。",
+      "asset_id": "135"
     },
     {
       "name": "斑马",
@@ -186,8 +244,16 @@
       "license": "CC0 1.0 Universal",
       "file": "zebra.glb",
       "fileSize": 384324,
-      "anims": ["Death", "Idle", "Jump", "Run", "Walk", "WalkSlow"],
-      "description": "斑马，带死亡/待机/跳跃/奔跑/行走/慢走 6 段动画。"
+      "anims": [
+        "Death",
+        "Idle",
+        "Jump",
+        "Run",
+        "Walk",
+        "WalkSlow"
+      ],
+      "description": "斑马，带死亡/待机/跳跃/奔跑/行走/慢走 6 段动画。",
+      "asset_id": "136"
     },
     {
       "name": "小鱼",
@@ -198,8 +264,11 @@
       "license": "CC0 1.0 Universal",
       "file": "fish.glb",
       "fileSize": 58712,
-      "anims": ["ArmatureAction"],
-      "description": "小鱼，带游动动画。"
+      "anims": [
+        "ArmatureAction"
+      ],
+      "description": "小鱼，带游动动画。",
+      "asset_id": "137"
     },
     {
       "name": "食人鱼",
@@ -210,8 +279,12 @@
       "license": "CC0 1.0 Universal",
       "file": "piranha.glb",
       "fileSize": 159080,
-      "anims": ["Bite", "Swimming"],
-      "description": "食人鱼，带撕咬与游动动画。"
+      "anims": [
+        "Bite",
+        "Swimming"
+      ],
+      "description": "食人鱼，带撕咬与游动动画。",
+      "asset_id": "138"
     },
     {
       "name": "鲸鱼",
@@ -222,8 +295,12 @@
       "license": "CC0 1.0 Universal",
       "file": "whale.glb",
       "fileSize": 108604,
-      "anims": ["ArmatureAction", "PlaneAction"],
-      "description": "鲸鱼，带游动动画。"
+      "anims": [
+        "ArmatureAction",
+        "PlaneAction"
+      ],
+      "description": "鲸鱼，带游动动画。",
+      "asset_id": "139"
     }
   ]
 }

@@ -30,7 +30,8 @@
         "Wave",
         "Weapon",
         "Yes"
-      ]
+      ],
+      "asset_id": "006"
     },
     {
       "file": "models/Alpaking.glb",
@@ -44,7 +45,8 @@
         "No",
         "Punch",
         "Yes"
-      ]
+      ],
+      "asset_id": "007"
     },
     {
       "file": "models/Alpaking_Evolved.glb",
@@ -58,7 +60,8 @@
         "No",
         "Punch",
         "Yes"
-      ]
+      ],
+      "asset_id": "008"
     },
     {
       "file": "models/Armabee.glb",
@@ -72,7 +75,8 @@
         "No",
         "Punch",
         "Yes"
-      ]
+      ],
+      "asset_id": "009"
     },
     {
       "file": "models/Armabee_Evolved.glb",
@@ -86,7 +90,8 @@
         "No",
         "Punch",
         "Yes"
-      ]
+      ],
+      "asset_id": "010"
     },
     {
       "file": "models/Birb.glb",
@@ -106,14 +111,16 @@
         "Wave",
         "Weapon",
         "Yes"
-      ]
+      ],
+      "asset_id": "011"
     },
     {
       "file": "models/BlueDemon.glb",
       "name": "BlueDemon",
       "anims": [
         "Idle"
-      ]
+      ],
+      "asset_id": "012"
     },
     {
       "file": "models/Bunny.glb",
@@ -133,7 +140,8 @@
         "Wave",
         "Weapon",
         "Yes"
-      ]
+      ],
+      "asset_id": "013"
     },
     {
       "file": "models/Cactoro.glb",
@@ -153,7 +161,8 @@
         "Wave",
         "Weapon",
         "Yes"
-      ]
+      ],
+      "asset_id": "014"
     },
     {
       "file": "models/Cat.glb",
@@ -168,7 +177,8 @@
         "No",
         "Walk",
         "Yes"
-      ]
+      ],
+      "asset_id": "015"
     },
     {
       "file": "models/Chicken.glb",
@@ -183,7 +193,8 @@
         "No",
         "Walk",
         "Yes"
-      ]
+      ],
+      "asset_id": "016"
     },
     {
       "file": "models/Demon.glb",
@@ -203,7 +214,8 @@
         "Wave",
         "Weapon",
         "Yes"
-      ]
+      ],
+      "asset_id": "017"
     },
     {
       "file": "models/Dino.glb",
@@ -223,7 +235,8 @@
         "Wave",
         "Weapon",
         "Yes"
-      ]
+      ],
+      "asset_id": "018"
     },
     {
       "file": "models/Dog.glb",
@@ -238,7 +251,8 @@
         "No",
         "Walk",
         "Yes"
-      ]
+      ],
+      "asset_id": "019"
     },
     {
       "file": "models/Dragon.glb",
@@ -252,7 +266,8 @@
         "No",
         "Punch",
         "Yes"
-      ]
+      ],
+      "asset_id": "020"
     },
     {
       "file": "models/Dragon_Evolved.glb",
@@ -266,7 +281,8 @@
         "No",
         "Punch",
         "Yes"
-      ]
+      ],
+      "asset_id": "021"
     },
     {
       "file": "models/Fish.glb",
@@ -286,7 +302,8 @@
         "Wave",
         "Weapon",
         "Yes"
-      ]
+      ],
+      "asset_id": "022"
     },
     {
       "file": "models/Frog.glb",
@@ -306,7 +323,8 @@
         "Wave",
         "Weapon",
         "Yes"
-      ]
+      ],
+      "asset_id": "023"
     },
     {
       "file": "models/Ghost.glb",
@@ -320,14 +338,16 @@
         "No",
         "Punch",
         "Yes"
-      ]
+      ],
+      "asset_id": "024"
     },
     {
       "file": "models/Ghost_Skull.glb",
       "name": "Ghost_Skull",
       "anims": [
         "Flying_Idle"
-      ]
+      ],
+      "asset_id": "025"
     },
     {
       "file": "models/Glub.glb",
@@ -341,7 +361,8 @@
         "No",
         "Punch",
         "Yes"
-      ]
+      ],
+      "asset_id": "026"
     },
     {
       "file": "models/Glub_Evolved.glb",
@@ -355,7 +376,8 @@
         "No",
         "Punch",
         "Yes"
-      ]
+      ],
+      "asset_id": "027"
     },
     {
       "file": "models/Goleling.glb",
@@ -369,7 +391,8 @@
         "No",
         "Punch",
         "Yes"
-      ]
+      ],
+      "asset_id": "028"
     },
     {
       "file": "models/Goleling_Evolved.glb",
@@ -383,7 +406,8 @@
         "No",
         "Punch",
         "Yes"
-      ]
+      ],
+      "asset_id": "029"
     },
     {
       "file": "models/GreenBlob.glb",
@@ -398,7 +422,8 @@
         "No",
         "Walk",
         "Yes"
-      ]
+      ],
+      "asset_id": "030"
     },
     {
       "file": "models/GreenSpikyBlob.glb",
@@ -413,7 +438,8 @@
         "No",
         "Walk",
         "Yes"
-      ]
+      ],
+      "asset_id": "031"
     },
     {
       "file": "models/Hywirl.glb",
@@ -427,7 +453,8 @@
         "No",
         "Punch",
         "Yes"
-      ]
+      ],
+      "asset_id": "032"
     },
     {
       "file": "models/Monkroose.glb",
@@ -447,7 +474,8 @@
         "Wave",
         "Weapon",
         "Yes"
-      ]
+      ],
+      "asset_id": "033"
     },
     {
       "file": "models/Mushnub.glb",
@@ -462,7 +490,8 @@
         "No",
         "Walk",
         "Yes"
-      ]
+      ],
+      "asset_id": "034"
     },
     {
       "file": "models/Mushnub_Evolved.glb",
@@ -477,7 +506,8 @@
         "No",
         "Walk",
         "Yes"
-      ]
+      ],
+      "asset_id": "035"
     },
     {
       "file": "models/MushroomKing.glb",
@@ -497,7 +527,8 @@
         "Wave",
         "Weapon",
         "Yes"
-      ]
+      ],
+      "asset_id": "036"
     },
     {
       "file": "models/Ninja.glb",
@@ -517,7 +548,8 @@
         "Wave",
         "Weapon",
         "Yes"
-      ]
+      ],
+      "asset_id": "037"
     },
     {
       "file": "models/Orc.glb",
@@ -537,7 +569,8 @@
         "Wave",
         "Weapon",
         "Yes"
-      ]
+      ],
+      "asset_id": "038"
     },
     {
       "file": "models/Orc_Skull.glb",
@@ -557,7 +590,8 @@
         "Wave",
         "Weapon",
         "Yes"
-      ]
+      ],
+      "asset_id": "039"
     },
     {
       "file": "models/Pigeon.glb",
@@ -571,7 +605,8 @@
         "No",
         "Punch",
         "Yes"
-      ]
+      ],
+      "asset_id": "040"
     },
     {
       "file": "models/PinkBlob.glb",
@@ -586,7 +621,8 @@
         "No",
         "Walk",
         "Yes"
-      ]
+      ],
+      "asset_id": "041"
     },
     {
       "file": "models/Squidle.glb",
@@ -600,7 +636,8 @@
         "No",
         "Punch",
         "Yes"
-      ]
+      ],
+      "asset_id": "042"
     },
     {
       "file": "models/Tribal.glb",
@@ -620,7 +657,8 @@
         "Wave",
         "Weapon",
         "Yes"
-      ]
+      ],
+      "asset_id": "043"
     },
     {
       "file": "models/Wizard.glb",
@@ -635,7 +673,8 @@
         "No",
         "Walk",
         "Yes"
-      ]
+      ],
+      "asset_id": "044"
     },
     {
       "file": "models/Yeti.glb",
@@ -655,7 +694,8 @@
         "Wave",
         "Weapon",
         "Yes"
-      ]
+      ],
+      "asset_id": "045"
     }
   ]
 }

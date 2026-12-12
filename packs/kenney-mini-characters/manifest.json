@@ -57,7 +57,8 @@
       "sha256": "8cfcff43460da8b421f2a7fdfb43ec177321cad2746db9497cbf128d5806e2a8",
       "clip_count": 32,
       "sourcePlatform": "Kenney Mini Characters（经 Cinevva CC0 转载）",
-      "attributionRequired": false
+      "attributionRequired": false,
+      "asset_id": "253"
     },
     {
       "name": "迷你小人 FEMALE B",
@@ -92,7 +93,8 @@
       "sha256": "2288438e7baf9acc91a870c82dc00d66710bb486592cfc3474ef8ed93a03863a",
       "clip_count": 32,
       "sourcePlatform": "Kenney Mini Characters（经 Cinevva CC0 转载）",
-      "attributionRequired": false
+      "attributionRequired": false,
+      "asset_id": "254"
     },
     {
       "name": "迷你小人 FEMALE C",
@@ -127,7 +129,8 @@
       "sha256": "3cd9e1b5d6409fce0ba1af617d9e008c3069493185a4c100f49fb99a2626a055",
       "clip_count": 32,
       "sourcePlatform": "Kenney Mini Characters（经 Cinevva CC0 转载）",
-      "attributionRequired": false
+      "attributionRequired": false,
+      "asset_id": "255"
     },
     {
       "name": "迷你小人 FEMALE D",
@@ -162,7 +165,8 @@
       "sha256": "67f61708743bd34f91a4c2ba8160b61bf2e7d4ec2ca6647dfe99873422561410",
       "clip_count": 32,
       "sourcePlatform": "Kenney Mini Characters（经 Cinevva CC0 转载）",
-      "attributionRequired": false
+      "attributionRequired": false,
+      "asset_id": "256"
     },
     {
       "name": "迷你小人 FEMALE E",
@@ -197,7 +201,8 @@
       "sha256": "3ee3939f80d718945fcb9199f909a92c39669e38aeec7f544536b5dce6e79f98",
       "clip_count": 32,
       "sourcePlatform": "Kenney Mini Characters（经 Cinevva CC0 转载）",
-      "attributionRequired": false
+      "attributionRequired": false,
+      "asset_id": "257"
     },
     {
       "name": "迷你小人 FEMALE F",
@@ -232,7 +237,8 @@
       "sha256": "2ff4311897bfaf99be80d2fa13918db30f506607da0291640b2609d82b70e0ca",
       "clip_count": 32,
       "sourcePlatform": "Kenney Mini Characters（经 Cinevva CC0 转载）",
-      "attributionRequired": false
+      "attributionRequired": false,
+      "asset_id": "258"
     },
     {
       "name": "迷你小人 MALE A",
@@ -267,7 +273,8 @@
       "sha256": "77572792bfe2773b715b8cd8e18644b52b3e1f155fe10450254b50f9c364382a",
       "clip_count": 32,
       "sourcePlatform": "Kenney Mini Characters（经 Cinevva CC0 转载）",
-      "attributionRequired": false
+      "attributionRequired": false,
+      "asset_id": "259"
     },
     {
       "name": "迷你小人 MALE B",
@@ -302,7 +309,8 @@
       "sha256": "791fc0c203924c175c0a3d5b60d030daf36797b039506689cf7cd01ef5253b3c",
       "clip_count": 32,
       "sourcePlatform": "Kenney Mini Characters（经 Cinevva CC0 转载）",
-      "attributionRequired": false
+      "attributionRequired": false,
+      "asset_id": "260"
     },
     {
       "name": "迷你小人 MALE C",
@@ -337,7 +345,8 @@
       "sha256": "672a6506f7475bbd655da1d7ff712c1729a430f134c62385a4e5d3c1378acb40",
       "clip_count": 32,
       "sourcePlatform": "Kenney Mini Characters（经 Cinevva CC0 转载）",
-      "attributionRequired": false
+      "attributionRequired": false,
+      "asset_id": "261"
     },
     {
       "name": "迷你小人 MALE D",
@@ -372,7 +381,8 @@
       "sha256": "dd12b2e75ffb1cdb45aaec3916c3d6e732929ccb4a8b89b946f69baaabfa64da",
       "clip_count": 32,
       "sourcePlatform": "Kenney Mini Characters（经 Cinevva CC0 转载）",
-      "attributionRequired": false
+      "attributionRequired": false,
+      "asset_id": "262"
     },
     {
       "name": "迷你小人 MALE E",
@@ -407,7 +417,8 @@
       "sha256": "cd76681090ce29861b055b0f8b2bdcf84bfccc4ca816f428df42a9bb76d6e1b6",
       "clip_count": 32,
       "sourcePlatform": "Kenney Mini Characters（经 Cinevva CC0 转载）",
-      "attributionRequired": false
+      "attributionRequired": false,
+      "asset_id": "263"
     },
     {
       "name": "迷你小人 MALE F",
@@ -442,7 +453,8 @@
       "sha256": "ed151fc47c5cd6be9693c524e92f045170c965819f4f81b28ed66dcc3c1085bf",
       "clip_count": 32,
       "sourcePlatform": "Kenney Mini Characters（经 Cinevva CC0 转载）",
-      "attributionRequired": false
+      "attributionRequired": false,
+      "asset_id": "264"
     }
   ]
 }

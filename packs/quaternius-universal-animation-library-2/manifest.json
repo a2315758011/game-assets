@@ -106,7 +106,8 @@
         "Zombie_Idle_Loop",
         "Zombie_Scratch",
         "Zombie_Walk_Fwd_Loop"
-      ]
+      ],
+      "asset_id": "047"
     }
   ]
 }
