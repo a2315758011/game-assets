@@ -1,0 +1,61 @@
+{
+  "creator": "Gabriel Aguiar Prod.",
+  "channelUrl": "https://www.youtube.com/@GabrielAguiarProd",
+  "evidenceUrl": "https://www.youtube.com/channel/UCtb1s859RTxx-RIgFs5ZVQA",
+  "recommendationType": "博主本人公开展示/销售的游戏 VFX 作品；不是免费资源清单",
+  "checkedAt": "2026-12-12",
+  "packages": [
+    {
+      "id": "unique-vfx-ultra-pack",
+      "name": "Unique VFX Ultra Pack",
+      "url": "https://assetstore.unity.com/packages/vfx/unique-vfx-ultra-pack-318234",
+      "creatorUrl": "https://www.gabrielaguiarprod.com/product-page/unique-vfx-ultra-pack",
+      "engine": "Unity Built-in / URP / HDRP；2D/3D Demo",
+      "contents": "37 种风格化爆炸、20 种剑斩、18 种科幻效果、11 种护盾/屏障，以及弹道、光束、法球、掉落效果、Shader 和 Flipbook 贴图。",
+      "size": "1.8 GB",
+      "license": "Unity Asset Store Standard EULA",
+      "status": "外部付费资源；只登记入口，未复制入库",
+      "note": "按商店 EULA 嵌入最终产品；不把购买包重新分发为素材包。"
+    },
+    {
+      "id": "vfx-graph-mega-pack-vol-1",
+      "name": "VFX Graph - Mega Pack - Vol. 1",
+      "url": "https://assetstore.unity.com/packages/vfx/vfx-graph-mega-pack-vol-1-207846",
+      "creatorUrl": "https://gabrielaguiarproductions.artstation.com/store/6Y5DA/vfx-graph-mega-pack-vol-1",
+      "engine": "Unity VFX Graph + Shader Graph；URP/HDRP；高端移动设备有限支持",
+      "contents": "75+ 特效：火焰、烟雾、龙卷风、陨石雨、电弧、冰系攻击、血液与液体效果。",
+      "license": "Unity Asset Store Standard EULA",
+      "status": "外部付费资源；只登记入口，未复制入库"
+    },
+    {
+      "id": "vfx-graph-mega-pack-vol-2",
+      "name": "VFX Graph - Mega Pack - Vol. 2",
+      "creatorUrl": "https://gabrielaguiarproductions.artstation.com/store/aJXR1/vfx-graph-mega-pack-vol-2",
+      "engine": "Unity VFX Graph + Shader Graph；URP/HDRP",
+      "contents": "90+ 特效：魔法球、武器效果、传送门、掉落光柱、闪电、枪口火焰、命中与冲击。",
+      "license": "官方销售页 Standard Use License",
+      "status": "外部付费资源；只登记入口，未复制入库"
+    },
+    {
+      "id": "unique-projectiles-vol-1",
+      "name": "Unique Projectiles Vol.1",
+      "url": "https://gabrielaguiarprod.itch.io/unique-projectiles-vol1",
+      "engine": "Unity；含 PC、移动端和 2D Demo",
+      "contents": "30 个投射物、30 个命中/冲击、26 个枪口效果、可定制 Shader 与粒子控制器。",
+      "license": "以作者销售页当前授权条款为准",
+      "status": "外部资源；只登记入口，未复制入库"
+    }
+  ],
+  "videos": [
+    {
+      "name": "VFX for Games - Where to Start?",
+      "url": "https://www.youtube.com/watch?v=tHAILg3pz0Y",
+      "purpose": "游戏实时特效学习路线"
+    },
+    {
+      "name": "Unity VFX Graph - Impact Effect Tutorial",
+      "url": "https://www.youtube.com/watch?v=T_zktTRBCCA",
+      "purpose": "命中、冲击波、粒子与 Shader"
+    }
+  ]
+}
