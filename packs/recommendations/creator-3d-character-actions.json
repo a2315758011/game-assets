@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "title": "博主与社区推荐的 3D 角色动作资源",
   "policy": "区分已下载入库与仅登记官方入口；只有二进制文件实际进入 packs 并通过校验后才标记 imported。优先 CC0、可商用、FBX/GLB、Humanoid 可重定向资源。",
   "recommendation_sources": [
@@ -23,6 +23,16 @@
       "name": "KinemIQ Free Game Animations",
       "url": "https://github.com/Kinemiq/free-game-animations",
       "note": "35 个独立 GLB 动作文件，统一 Quaternius Universal 66 骨骼、30 FPS；CC0，可商用。动作由 KinemIQ 清理并重定向，源动作来自 Quaternius UAL。"
+    },
+    {
+      "name": "Polyy.AI 3D Zombies Pack",
+      "url": "https://polyyai.itch.io/3d-zombies-pack",
+      "note": "16 个可用于游戏的僵尸角色，每个含 Idle、Shamble、Drag、Reach、Attack 五段动作；GLB/PBR；52 骨骼 Mixamo 命名；CC0 1.0。75 MB 下载包，尚未镜像入库。"
+    },
+    {
+      "name": "EvonX Free 3D Animations",
+      "url": "https://evonx.ai/tools/free-animations",
+      "note": "12 段基础人形动作，单动作或整包 GLB 下载；24 骨骼自有骨架；CC0；含待机、走跑跳、挥拳踢腿、潜行、胜利、僵尸行走和倒地。需重定向到项目骨架。"
     }
   ],
   "resources": [
@@ -239,6 +249,39 @@
       "official_page": "https://github.com/Kinemiq/free-game-animations",
       "download_page": "https://github.com/Kinemiq/free-game-animations/releases/tag/v1.0",
       "notes": "官方 GitHub Release 提供 35 个独立 GLB 动作（每个文件含蒙皮模型、骨骼与 1 段动画）及 mannequin，GLB 压缩包 2,224,141 bytes。CC0，可商用；属于 Quaternius UAL 的清理/重定向导出版本，适合统一 66 骨骼工作流，但动作源与 UAL 有重叠。已完成本地下载和 GLB 结构检查，尚未镜像入中央仓库。"
+    },
+    {
+      "id": "polyyai-3d-zombies-animations",
+      "name": "Polyy.AI 3D Zombies Pack",
+      "creator": "Polyy.AI",
+      "status": "official_link_only",
+      "license": "CC0 1.0 Universal",
+      "clip_count": 5,
+      "character_variants": 16,
+      "format": [
+        "GLB"
+      ],
+      "skeleton": "52-bone humanoid with Mixamo bone names",
+      "fps": null,
+      "official_page": "https://polyyai.itch.io/3d-zombies-pack",
+      "download_page": "https://polyyai.itch.io/3d-zombies-pack",
+      "notes": "16 个僵尸角色，每个含 Idle、Shamble、Drag、Reach、Attack 五段动作；动作均为 in-place，四个循环动作 + 一个单次攻击。每个角色约 7.3k–19.8k tris，PBR 1024 贴图。授权页面声明 CC0，可商用、无需署名。75 MB ZIP 尚未下载镜像；同名动作在不同角色中属于重复动作实例，独立动作类型按 5 计，不按 80 计。"
+    },
+    {
+      "id": "evonx-free-3d-animations-12",
+      "name": "EvonX Free 3D Animations",
+      "creator": "EvonX Team",
+      "status": "official_link_only",
+      "license": "CC0 1.0 Universal",
+      "clip_count": 12,
+      "format": [
+        "GLB"
+      ],
+      "skeleton": "24-bone EvonX humanoid",
+      "fps": 30,
+      "official_page": "https://evonx.ai/tools/free-animations",
+      "download_page": "https://evonx.ai/tools/free-animations",
+      "notes": "12 段程序化关键帧动作：Idle、Walk、Run、Jump、Wave、Dance、Punch、Kick、Crouch Idle、Victory、Zombie Walk、Fall Down。GLB 内含蒙皮人形、24 骨骼与动画；原生适配 EvonX auto-rigger 骨架，其他人形需重定向。CC0，可商用；不是动捕资源。尚未下载镜像入库。"
     }
   ]
 }
