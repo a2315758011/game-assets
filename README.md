@@ -28,7 +28,7 @@ textures/                散装贴图
 3. 每个素材包必须带 manifest.json。
 4. VFX 必须区分实时 3D 运行特效与 2D Flipbook 贴图。
 5. 外部付费素材只登记官方入口；没有购买/授权的内容不得复制入库。
-6. 外部 CC0 模型可按来源提供的 CDN 直连；必须在 manifest 中标明 external link，不得伪装成本仓库二进制文件。
+6. 外部 CC0 模型可按来源提供的 CDN 直连；若镜像入库，必须记录原始来源、许可、文件大小和 SHA-256，不得混淆两种状态。
 
 ## 模型素材包一览
 | 目录 | 内容 | 许可 | 来源 |
@@ -38,7 +38,7 @@ textures/                散装贴图
 | packs/quaternius-ultimate-monsters | 40 只怪物（各 14 段动画，Draco 压缩） | CC0 1.0 | Quaternius Ultimate Monsters |
 | packs/quaternius-universal-animation-library | 43 段通用人形动作（标准版，含 GLB） | CC0 1.0 | Quaternius |
 | packs/quaternius-universal-animation-library-2 | 43 段动作（连击、跑酷、农耕、僵尸等） | CC0 1.0 | Quaternius |
-| packs/3dassets-dev-blogger-picks | 12 件怪物、动物、建筑、塔防与载具 GLB；外部 CC0 直连，逐项标注 AI 生成 | CC0 1.0 | 3DAssets.dev（平台由宋宋推荐） |
+| packs/3dassets-dev-blogger-picks | 12 件怪物、动物、建筑、塔防与载具 GLB；二进制已镜像入库（2.58 MB） | CC0 1.0 | 3DAssets.dev（平台由宋宋推荐） |
 
 ## 3D VFX 特效
 | 目录 | 内容 | 许可 | 来源 |
@@ -53,7 +53,7 @@ textures/                散装贴图
 推荐目录区分实际入库素材与仅登记的外部直链。未下载/未复制的资源不会标记为本仓库二进制文件。
 
 - [3D 角色动作推荐索引](packs/recommendations/creator-3d-character-actions.json)
-- [3DAssets.dev 博主推荐模型精选（12 件，外部 CC0 直连）](packs/3dassets-dev-blogger-picks/manifest.json)
+- [3DAssets.dev 博主推荐模型精选（12 件，已镜像入库）](packs/3dassets-dev-blogger-picks/manifest.json)
 - [Quaternius UAL1 动作包清单](packs/quaternius-universal-animation-library/manifest.json)
 - [Quaternius UAL2 动作包清单](packs/quaternius-universal-animation-library-2/manifest.json)
 
