@@ -57,6 +57,22 @@
           "status": "已登记外部下载入口；未镜像。"
         }
       ]
+    },
+    {
+      "creator": "adam1442",
+      "type": "GitHub open-source tool",
+      "profile": "https://github.com/adam1442/kekenik-vfx",
+      "resources": [
+        {
+          "name": "Kekenik VFX（网页版 VFX 编辑器）",
+          "url": "https://github.com/adam1442/kekenik-vfx",
+          "engine": "Web / Three.js",
+          "contents": "节点式网页 VFX 编辑器，可导出特效贴图；MIT 许可（2026-12-13 核验 LICENSE）。",
+          "price": "免费",
+          "license": "MIT",
+          "status": "已登记工具入口；属软件非素材，未镜像。"
+        }
+      ]
     }
   ]
 }

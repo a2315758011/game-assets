@@ -62,8 +62,14 @@ textures/                散装贴图
 | 目录 | 内容 | 许可 | 来源 |
 |------|------|------|------|
 | vfx/holokat-3d-world-effects | 16 种实时 3D 环境特效、2 张 36 帧火焰/爆炸/烟雾 Flipbook 图集 | MIT | Holokat |
+| vfx/blender-25-effects | 40 张 Blender 预渲染翻页图集（爆炸/火焰/光环/冲击波/平面光效 × 火/蓝焰/魔法/烟雾变体，6×5 网格 30 帧） | CC0 1.0 | flamming（OpenGameArt） |
+| vfx/kenney-particle-pack | 96 张粒子贴图（烟雾/火焰/火花/泥土/光斑/枪口焰等，用于 3D 粒子广告牌） | CC0 1.0 | Kenney（kenney.nl，Calinou 镜像） |
+| vfx/public-domain-alphas | 181 张特效 Alpha 贴图（光斑/烟雾/魔法纹样遮罩，2048px 原图入库时降至 768px 灰度） | CC0 1.0 | OwlishMedia（OpenGameArt） |
 
 - [Holokat 3D World Effects 使用说明](vfx/holokat-3d-world-effects/README.md)
+- [Blender 25 式特效图集清单](vfx/blender-25-effects/manifest.json)
+- [Kenney 粒子贴图包清单](vfx/kenney-particle-pack/manifest.json)
+- [Public Domain Alphas 清单](vfx/public-domain-alphas/manifest.json)
 - [多位 VFX 创作者推荐索引](vfx/recommendations/creator-vfx-index.json)
 - [Gabriel Aguiar Prod. 3D VFX 套件目录](vfx/recommendations/gabriel-aguiar-prod.json)
 
