@@ -18,6 +18,11 @@
       "name": "Rokoko 官方免费动作库",
       "url": "https://www.rokoko.com/free-resources",
       "note": "Rokoko 官方免费动作资源总目录；多套 FBX 动捕明确允许商业项目使用，部分下载需提交表单；每套单独记录授权与骨骼规格。"
+    },
+    {
+      "name": "KinemIQ Free Game Animations",
+      "url": "https://github.com/Kinemiq/free-game-animations",
+      "note": "35 个独立 GLB 动作文件，统一 Quaternius Universal 66 骨骼、30 FPS；CC0，可商用。动作由 KinemIQ 清理并重定向，源动作来自 Quaternius UAL。"
     }
   ],
   "resources": [
@@ -217,6 +222,23 @@
       "fps": 30,
       "official_page": "https://www.rokoko.com/resources/rokoko-mocap-11-free-gun-animations",
       "notes": "枪械持握与操作动作捕捉；官方页面明确允许用于商业项目。下载需提交官网表单，尚未下载入库。"
+    },
+    {
+      "id": "kinemiq-free-game-animations-35",
+      "name": "KinemIQ Free Game Animations（35 段 CC0）",
+      "creator": "KinemIQ；原始动作来源 Quaternius",
+      "status": "official_link_only",
+      "license": "CC0 1.0 Universal",
+      "clip_count": 35,
+      "format": [
+        "GLB",
+        "FBX"
+      ],
+      "skeleton": "Quaternius Universal humanoid skeleton（66 bones）",
+      "fps": 30,
+      "official_page": "https://github.com/Kinemiq/free-game-animations",
+      "download_page": "https://github.com/Kinemiq/free-game-animations/releases/tag/v1.0",
+      "notes": "官方 GitHub Release 提供 35 个独立 GLB 动作（每个文件含蒙皮模型、骨骼与 1 段动画）及 mannequin，GLB 压缩包 2,224,141 bytes。CC0，可商用；属于 Quaternius UAL 的清理/重定向导出版本，适合统一 66 骨骼工作流，但动作源与 UAL 有重叠。已完成本地下载和 GLB 结构检查，尚未镜像入中央仓库。"
     }
   ]
 }
