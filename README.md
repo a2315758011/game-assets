@@ -38,6 +38,7 @@ textures/                散装贴图
 | packs/quaternius-ultimate-monsters | 40 只怪物（各 14 段动画，Draco 压缩） | CC0 1.0 | Quaternius Ultimate Monsters |
 | packs/quaternius-universal-animation-library | 43 段通用人形动作（标准版，含 GLB） | CC0 1.0 | Quaternius |
 | packs/quaternius-universal-animation-library-2 | 43 段动作（连击、跑酷、农耕、僵尸等） | CC0 1.0 | Quaternius |
+| packs/kaykit-character-animations | 161 段官方标称动作；14 个 GLB 动作组 + 2 个骨架预览模型 | CC0 1.0 | Kay Lousberg / KayKit |
 | packs/3dassets-dev-blogger-picks | 12 件怪物、动物、建筑、塔防与载具 GLB；二进制已镜像入库（2.58 MB） | CC0 1.0 | 3DAssets.dev（平台由宋宋推荐） |
 
 ## 3D VFX 特效
@@ -56,6 +57,7 @@ textures/                散装贴图
 - [3DAssets.dev 博主推荐模型精选（12 件，已镜像入库）](packs/3dassets-dev-blogger-picks/manifest.json)
 - [Quaternius UAL1 动作包清单](packs/quaternius-universal-animation-library/manifest.json)
 - [Quaternius UAL2 动作包清单](packs/quaternius-universal-animation-library-2/manifest.json)
+- [KayKit 161 段角色动作包清单](packs/kaykit-character-animations/manifest.json)
 
 ## 素材博物馆
 3D 展馆入口在大厅：`games/asset-museum`（jmqxgp.5yu.fun），展品数据取自本仓库；支持本仓库 GLB 与经过许可核验的外部 CC0 GLB 直链。

@@ -55,7 +55,7 @@
       "id": "kaykit-character-animations",
       "name": "KayKit Character Animations",
       "creator": "Kay Lousberg",
-      "status": "official_link_only",
+      "status": "imported",
       "license": "CC0 1.0",
       "clip_count": 161,
       "format": [
@@ -68,7 +68,17 @@
       ],
       "official_page": "https://kaylousberg.com/game-assets/character-animations",
       "download_page": "https://kaylousberg.itch.io/kaykit-character-animations",
-      "notes": "官方页面列出 161 段免费人形动作，含移动、近战、远程、施法、工具、互动；尚未复制入库。"
+      "notes": "已从官方 Free 1.1 下载包实际解压并镜像 14 个 GLB 动作组及 Rig_Medium/Rig_Large 两个 mannequin 预览模型（合计 12,532,244 bytes）；逐个解析 GLB 动画名称并记录 SHA-256。官方标称 161：159 个可播放动作片段 + 两种骨架各一个参考姿势。仓库镜像 GLB；FBX 原件仍由官方入口提供。",
+      "warehouse_path": "packs/kaykit-character-animations",
+      "warehouse_formats": [
+        "GLB"
+      ],
+      "official_clip_count": 161,
+      "verified_playable_clip_instances": 159,
+      "rig_reference_pose_clips": 2,
+      "embedded_clip_entries": 173,
+      "unique_animation_names": 144,
+      "source_archive_sha256": "65882F31F905AD2E953819648A59287CDEAB8F623908D5EF701971D3758BE20F"
     },
     {
       "id": "rokoko-fight-13",
