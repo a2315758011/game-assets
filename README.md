@@ -57,6 +57,13 @@ textures/                散装贴图
 | packs/quaternius-zombie-apocalypse-kit | 60 件僵尸启示录套件（4 只僵尸各 9-16 段动画、4 名幸存者各 20 段动画、德牧/巴哥、6 辆载具、9 件武器、末日街道道具） | CC0 1.0 | Quaternius Zombie Apocalypse Kit（Cinevva 转载 + WarLike-Engine 官方源档案镜像扩充） |
 | packs/kenney-projectiles | 17 件子弹与投掷物 GLB（塔防子弹/炮弹/箭矢/巨石弹、泡沫弹×4、手雷×2、弹匣×2、平台箭矢×2、炸弹、迷你弓箭/弓，4-20KB） | CC0 1.0 | Kenney Tower Defense / Blaster / Platformer / Mini Characters 官方包 |
 | packs/animated-mechanisms-picks | 53 件机关与陷阱 GLB（地刺/落石/摆斧/滚石/飞镖墙/压力板/拉杆/齿轮/曲柄/各类门闸/吊桥/囚笼/宝箱/火把等，取自 Animated Mechanisms Kit 与 Dungeon Room Builder 两系列，1.25 MB） | CC0 1.0 | 3DAssets.dev 机关套件精选 |
+| packs/kenney-car-kit | 28 件低模载具 GLB（警车/救护车/出租车/消防车/垃圾车/卡车/平板卡车/厢式货车/轿车/运动轿车/越野车/赛车/拖拉机/铲车 + 8 款车轮） | CC0 1.0 | Kenney Car Kit 1.4（ETdoFresh/kenney.nl 镜像） |
+| packs/kenney-road-kit | 302 块自包含 glTF 路面模块（直道/弯道/路口/匝道/坡道/斑马线等，可拼装公路高速系统） | CC0 1.0 | Kenney 3D Road Pack（ETdoFresh/kenney.nl 镜像） |
+| packs/kenney-food-kit | 200 件食品与厨房道具 GLB（罐头/汽水罐/酱料瓶/纸袋/外卖盒/面包/果蔬/餐具炊具，可作搜刮物资） | CC0 1.0 | Kenney Food Kit 1.2（ETdoFresh/kenney.nl 镜像） |
+| packs/kenney-nature-kit | 329 件自然环境 GLB（松树/橡树/棕榈树/岩石/草丛/灌木/树桩/木箱/栅栏/池塘，含秋季深色变体） | CC0 1.0 | Kenney Nature Kit 2.1（ETdoFresh/kenney.nl 镜像） |
+| audio/kenney-impact-sounds | 130 条撞击类音效 OGG（碰撞/碎裂/金属/木质/脚步） | CC0 1.0 | Kenney Impact Sounds（ETdoFresh/kenney.nl 镜像） |
+| audio/kenney-interface-sounds | 100 条 UI 音效 OGG（确认/取消/悬停/开关/错误） | CC0 1.0 | Kenney Interface Sounds（ETdoFresh/kenney.nl 镜像） |
+| audio/kenney-music-jingles | 85 段胜利/失败/提示 jingle OGG（8-bit/打击乐/拨弦/萨克斯/钢弦） | CC0 1.0 | Kenney Music Jingles（ETdoFresh/kenney.nl 镜像） |
 
 ## 3D VFX 特效
 | 目录 | 内容 | 许可 | 来源 |
