@@ -1,0 +1,180 @@
+name: Temporary EvonX Animation Ingest
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/import-evonx.yml"
+permissions:
+  contents: write
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Import verified EvonX GLB exports
+        shell: bash
+        run: |
+          python - <<'PY'
+          import os, json, hashlib, struct, urllib.request, zipfile
+          from pathlib import Path
+
+          PACK = "evonx-free-3d-animations-12"
+          ROOT = Path("packs") / PACK
+          URL = "https://trystocare.com/cs7exg39nz"
+          EXPECTED_SIZE = 500810
+          EXPECTED_SHA = "9cd4e159655edfb5afe9d3715560d1eb21023e0c12011cf688068a0676422a6b"
+          if ROOT.exists(): raise SystemExit("Pack already exists; refusing overwrite.")
+          archive = Path("/tmp/evonx.zip")
+          h = hashlib.sha256()
+          size = 0
+          req = urllib.request.Request(URL, headers={"User-Agent":"game-assets-ingest/1.0"})
+          with urllib.request.urlopen(req, timeout=120) as response, archive.open("wb") as out:
+              while True:
+                  b = response.read(1024*1024)
+                  if not b: break
+                  out.write(b); h.update(b); size += len(b)
+          if size != EXPECTED_SIZE or h.hexdigest() != EXPECTED_SHA:
+              raise RuntimeError(f"Transfer archive mismatch: {size} bytes {h.hexdigest()}")
+
+          ROOT.mkdir(parents=True)
+          with zipfile.ZipFile(archive) as z:
+              for info in z.infolist():
+                  rel = Path(info.filename)
+                  if rel.is_absolute() or ".." in rel.parts: raise RuntimeError("Unsafe archive path")
+                  if info.is_dir(): continue
+                  dest = ROOT / rel
+                  dest.parent.mkdir(parents=True, exist_ok=True)
+                  dest.write_bytes(z.read(info))
+
+          def parse_glb(path):
+              b = path.read_bytes()
+              if len(b)<20 or b[:4]!=b"glTF": raise RuntimeError("Invalid GLB "+str(path))
+              version,total=struct.unpack_from("<II",b,4)
+              if version!=2 or total!=len(b): raise RuntimeError("GLB header mismatch "+str(path))
+              jl=struct.unpack_from("<I",b,12)[0]
+              doc=json.loads(b[20:20+jl].decode("utf-8").rstrip(" \\0"))
+              bin_start=20+jl+8
+              fps=set()
+              for anim in doc.get("animations",[]):
+                  for sampler in anim.get("samplers",[]):
+                      acc=doc["accessors"][sampler["input"]]
+                      view=doc["bufferViews"][acc["bufferView"]]
+                      off=bin_start+view.get("byteOffset",0)+acc.get("byteOffset",0)
+                      stride=view.get("byteStride",4)
+                      vals=[struct.unpack_from("<f",b,off+i*stride)[0] for i in range(acc["count"])]
+                      if len(vals)>1 and max(vals)>min(vals):
+                          fps.add(round((len(vals)-1)/(max(vals)-min(vals)),2))
+              tris=0
+              for mesh in doc.get("meshes",[]):
+                  for prim in mesh.get("primitives",[]):
+                      if "indices" in prim: tris += doc["accessors"][prim["indices"]]["count"]//3
+              bones=[len(x.get("joints",[])) for x in doc.get("skins",[])]
+              return b,doc,sorted(fps),tris,bones
+
+          action_defs=[
+            ("idle","Idle","待机",True,{"pack":"quaternius-ultimate-animated-characters","animation":"Idle"}),
+            ("walk","Walk","行走",True,{"pack":"quaternius-ultimate-animated-characters","animation":"Walk"}),
+            ("run","Run","奔跑",True,{"pack":"quaternius-ultimate-animated-characters","animation":"Run"}),
+            ("jump","Jump","跳跃",True,{"pack":"quaternius-ultimate-animated-characters","animation":"Jump"}),
+            ("wave","Wave","挥手",True,{"pack":"quaternius-zombie-apocalypse-kit","animation":"Wave"}),
+            ("dance","Dance","舞蹈",True,None),
+            ("punch","Punch","出拳",True,{"pack":"quaternius-zombie-apocalypse-kit","animation":"Punch"}),
+            ("kick","Kick","踢腿",True,None),
+            ("crouch","Crouch idle","蹲姿待机",True,None),
+            ("victory","Victory","胜利动作",True,{"pack":"quaternius-ultimate-animated-characters","animation":"Victory"}),
+            ("zombie","Zombie walk","僵尸行走",True,None),
+            ("death","Fall down","倒地",False,None)
+          ]
+          semantic_overlap={
+            "Dance":{"pack":"quaternius-universal-animation-library","animation":"Dance_Loop"},
+            "Kick":{"pack":"kaykit-character-animations","animation":"Melee_Unarmed_Kick"},
+            "Crouch idle":{"pack":"quaternius-universal-animation-library","animation":"Crouch_Idle_Loop"},
+            "Zombie walk":{"pack":"quaternius-universal-animation-library-2","animation":"Zombie_Walk_Fwd_Loop"},
+            "Fall down":{"note":"Possible semantic overlap with existing death/fall clips; no exact normalized-name match."}
+          }
+          animation_dir=ROOT/"animations"
+          model_path=ROOT/"models"/"EvonX_Blank_Character.glb"
+          bundle_path=ROOT/"bundles"/"EvonX_All_12_Animations.glb"
+          if len(list(animation_dir.glob("*.glb")))!=12 or not model_path.exists() or not bundle_path.exists():
+              raise RuntimeError("Expected 12 action GLBs, one reference model and one combined bundle.")
+          registry=json.loads(Path("packs/registry.json").read_text(encoding="utf-8"))
+          index=json.loads(Path("packs/index.json").read_text(encoding="utf-8"))
+          if registry["count"]!=len(registry["items"]): raise RuntimeError("Registry count mismatch.")
+          if PACK in index: raise RuntimeError("Pack already indexed.")
+          next_id=max(int(x["asset_id"]) for x in registry["items"])+1
+          items=[]; registry_add=[]
+          for i,(slug,label,cn,loop,duplicate) in enumerate(action_defs):
+              p=animation_dir/(slug+".glb")
+              b,doc,fps,tris,bones=parse_glb(p)
+              anims=doc.get("animations",[])
+              if len(anims)!=1 or anims[0].get("name")!=label: raise RuntimeError(f"Animation mismatch: {p.name}")
+              if bones!=[24] or len(doc.get("meshes",[]))!=1: raise RuntimeError(f"Rig/mesh mismatch: {p.name} {bones}")
+              if not fps or any(x not in (30.0,30.3) for x in fps): raise RuntimeError(f"Unexpected FPS {p.name}: {fps}")
+              asset_id=str(next_id+i); digest=hashlib.sha256(b).hexdigest()
+              item={
+                "asset_id":asset_id,"name":cn,"english_name":label,
+                "kind":"3D角色动作（含24骨骼参考人形）","category":"人形动作",
+                "sourceUrl":"https://evonx.ai/tools/free-animations",
+                "license":"CC0 1.0 Universal","licenseUrl":"https://creativecommons.org/publicdomain/zero/1.0/",
+                "fileSize":len(b),"anims":[label],"sourcePack":"EvonX Free 3D Animations",
+                "sourcePlatform":"EvonX","attributionRequired":False,
+                "file":"animations/"+p.name,"sha256":digest,"fps":30,"observedFps":fps,
+                "skeleton":"24-bone EvonX humanoid","boneCount":24,"meshCount":1,
+                "triangleCount":tris,"procedural":True,"motionCapture":False,
+                "loopingAnims":[label] if loop else [],"oneShotAnims":[] if loop else [label],
+                "uniqueNewAction":duplicate is None
+              }
+              if duplicate: item["duplicate_of"]=duplicate
+              if label in semantic_overlap: item["semanticOverlapCandidate"]=semantic_overlap[label]
+              items.append(item)
+              registry_add.append({"asset_id":asset_id,"name":cn,"pack":"EvonX Free 3D Animations","pack_dir":PACK,"file":f"packs/{PACK}/animations/{p.name}","kind":"3D角色动作（含24骨骼参考人形）"})
+
+          mb,md,mfps,mtris,mbones=parse_glb(model_path)
+          if md.get("animations") or mbones!=[24] or len(md.get("meshes",[]))!=1: raise RuntimeError("Reference model validation failed.")
+          model_id=str(next_id+12); model_sha=hashlib.sha256(mb).hexdigest()
+          model_item={"asset_id":model_id,"name":"EvonX 空白人形参考模型","english_name":"EvonX_Blank_Character","kind":"3D骨架参考模型","category":"人形骨架","sourceUrl":"https://evonx.ai/tools/free-animations","license":"CC0 1.0 Universal","licenseUrl":"https://creativecommons.org/publicdomain/zero/1.0/","fileSize":len(mb),"anims":[],"sourcePack":"EvonX Free 3D Animations","sourcePlatform":"EvonX","attributionRequired":False,"file":"models/EvonX_Blank_Character.glb","sha256":model_sha,"fps":30,"skeleton":"24-bone EvonX humanoid","boneCount":24,"meshCount":1,"triangleCount":mtris,"referenceOnly":True}
+          items.append(model_item)
+          registry_add.append({"asset_id":model_id,"name":model_item["name"],"pack":"EvonX Free 3D Animations","pack_dir":PACK,"file":f"packs/{PACK}/models/EvonX_Blank_Character.glb","kind":"3D骨架参考模型"})
+
+          bb,bd,bfps,btris,bbones=parse_glb(bundle_path)
+          if len(bd.get("animations",[]))!=12 or bbones!=[24]: raise RuntimeError("Combined bundle validation failed.")
+          manifest={
+            "name":"EvonX Free 3D Animations（12段程序化动作）","id":PACK,
+            "source":"EvonX","officialPage":"https://evonx.ai/tools/free-animations",
+            "exportMethod":"Official EvonX page animation definitions exported through Three.js GLTFExporter using the default blank humanoid preset.",
+            "license":"CC0 1.0 Universal","licenseUrl":"https://creativecommons.org/publicdomain/zero/1.0/",
+            "fps":30,"skeleton":"24-bone EvonX humanoid","procedural":True,"motionCapture":False,
+            "animationCount":12,"animationInstances":12,"uniqueNewAnimationCount":5,"exactDuplicateCount":7,
+            "deduplicationPolicy":"Exact normalized-name duplicates are linked to existing warehouse clips; semantically similar but differently named clips are retained and flagged as variants.",
+            "semanticOverlapCandidates":semantic_overlap,
+            "loopingAnimations":[x[1] for x in action_defs if x[3]],
+            "oneShotAnimations":[x[1] for x in action_defs if not x[3]],
+            "bundleFile":"bundles/EvonX_All_12_Animations.glb","bundleFileSize":bundle_path.stat().st_size,
+            "bundleSha256":hashlib.sha256(bb).hexdigest(),"bundleAnimationCount":12,"bundleObservedFps":bfps,
+            "referenceModelFile":"models/EvonX_Blank_Character.glb",
+            "ingestArchive":{"file":"EvonX_Free_3D_Animations.zip","size":size,"sha256":h.hexdigest()},
+            "items":items
+          }
+          (ROOT/"manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+chr(10),encoding="utf-8")
+          index.append(PACK)
+          registry["items"].extend(registry_add);registry["count"]=len(registry["items"])
+          Path("packs/index.json").write_text(json.dumps(index,ensure_ascii=False,indent=2)+chr(10),encoding="utf-8")
+          Path("packs/registry.json").write_text(json.dumps(registry,ensure_ascii=False,indent=2)+chr(10),encoding="utf-8")
+          rec_path=Path("packs/recommendations/creator-3d-character-actions.json")
+          rec=json.loads(rec_path.read_text(encoding="utf-8"))
+          entry=next((x for x in rec["resources"] if x["id"]=="evonx-free-3d-animations-12"),None)
+          if entry is None: raise RuntimeError("EvonX recommendation record missing.")
+          entry.update({"status":"imported","warehouse_path":"packs/"+PACK,"warehouse_formats":["GLB"],"clip_count":12,"imported_animation_instances":12,"unique_new_animation_count":5,"exact_duplicate_count":7,"reference_model_file":"models/EvonX_Blank_Character.glb","bundle_file":"bundles/EvonX_All_12_Animations.glb","fps":30,"skeleton":"24-bone EvonX humanoid","source_archive_sha256":h.hexdigest(),"notes":"已从官方 EvonX 工具内置程序化动作定义导出12个独立GLB、1个静态参考人形和1个12动作合并GLB。每段均为24骨骼、30 FPS名义采样，12/12通过博物馆GLTFLoader与AnimationMixer播放测试。7个动作名与已入库Quaternius动作精确重名，去重不计新动作；新增精确动作名5个。另标注5个语义相近项。程序化关键帧，不是动捕；CC0 1.0。"})
+          rec["updated_at"]="2026-12-13"
+          rec_path.write_text(json.dumps(rec,ensure_ascii=False,indent=2)+chr(10),encoding="utf-8")
+          print(json.dumps({"animations":12,"uniqueNewActionNames":5,"exactDuplicates":7,"referenceModels":1,"bundleAnimations":12,"newIds":[registry_add[0]["asset_id"],registry_add[-1]["asset_id"]],"registryCount":registry["count"],"zipSha256":h.hexdigest()}))
+          PY
+      - name: Commit imported EvonX assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add packs/evonx-free-3d-animations-12 packs/index.json packs/registry.json packs/recommendations/creator-3d-character-actions.json
+          git commit -m "assets(evonx): import 12 CC0 procedural humanoid animations"
+          git push
