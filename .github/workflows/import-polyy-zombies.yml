@@ -191,7 +191,7 @@ jobs:
             "playback":"All five animations are in-place; move characters through game logic.",
             "items":items
           }
-          (ROOT / "manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+          (ROOT / "manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+chr(10),encoding="utf-8")
           readme = """# Polyy.AI 3D Zombies Pack
 
           - 16 rigged zombie characters, each in an independent GLB.
@@ -210,8 +210,8 @@ jobs:
           index.append(PACK)
           registry["items"].extend(registry_add)
           registry["count"] = len(registry["items"])
-          Path("packs/index.json").write_text(json.dumps(index,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
-          Path("packs/registry.json").write_text(json.dumps(registry,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+          Path("packs/index.json").write_text(json.dumps(index,ensure_ascii=False,indent=2)+chr(10),encoding="utf-8")
+          Path("packs/registry.json").write_text(json.dumps(registry,ensure_ascii=False,indent=2)+chr(10),encoding="utf-8")
 
           rec_path = Path("packs/recommendations/creator-3d-character-actions.json")
           rec = json.loads(rec_path.read_text(encoding="utf-8"))
@@ -224,7 +224,7 @@ jobs:
             "notes":"已镜像16个真实GLB角色与16个动画GIF预览。逐个解析通过：每个角色5段动画、52骨骼、30 FPS、1个蒙皮网格；动作名称一致。80为角色-动作实例，独立动作类型为5，不按80计数。五段动作均为原地播放；四段循环、一段单次攻击。CC0 1.0，可商用，无需署名。"
           })
           rec["updated_at"] = "2026-12-13"
-          rec_path.write_text(json.dumps(rec,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+          rec_path.write_text(json.dumps(rec,ensure_ascii=False,indent=2)+chr(10),encoding="utf-8")
 
           print(json.dumps({"models":len(models),"previews":len(previews),"animationInstances":80,
                             "uniqueAnimationTypes":5,"fps":30,"bones":52,
