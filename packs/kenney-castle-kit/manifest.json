@@ -1,0 +1,1546 @@
+{
+ "id": "kenney-castle-kit",
+ "name": "Kenney 城堡攻城包",
+ "creator": "Kenney",
+ "source": "Kenney 城堡攻城包（Kenney 官方 CC0）",
+ "source_url": "https://kenney.nl/assets/castle",
+ "download_url": "https://kenney.nl/assets",
+ "license": "CC0 1.0 Universal",
+ "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "format": [
+  "GLB"
+ ],
+ "storage_mode": "official_cc0_glb",
+ "binary_imported": true,
+ "note": "城墙塔楼大门与攻城机关。GLB 二进制镜像入库，逐项记录来源、许可、文件大小与 SHA-256。",
+ "description": "城墙塔楼大门与攻城机关",
+ "tags": [
+  "建筑",
+  "机关",
+  "Kenney",
+  "CC0"
+ ],
+ "items": [
+  {
+   "name": "桥吊",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5140,
+   "triangles": 40,
+   "anims": [],
+   "description": "桥吊，40 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/bridge-draw.glb",
+   "sha256": "9fbf9a309fed2063be177ef9518dd707787f8fa2b48d2eda8a52e59bb8829265"
+  },
+  {
+   "name": "桥直柱",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 14344,
+   "triangles": 156,
+   "anims": [],
+   "description": "桥直柱，156 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/bridge-straight-pillar.glb",
+   "sha256": "c85521e13dcf55ba8d015a04bbdbd0f063c31d01befb69a7c9fb097d128f195b"
+  },
+  {
+   "name": "桥直",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 16832,
+   "triangles": 192,
+   "anims": [],
+   "description": "桥直，192 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/bridge-straight.glb",
+   "sha256": "ef15989c3d5c7392563888bbedda86de3c1ec4b3013c71c61e25b5257a6f9180"
+  },
+  {
+   "name": "门",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 16968,
+   "triangles": 188,
+   "anims": [],
+   "description": "门，188 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/door.glb",
+   "sha256": "d9bc817e776e34fc24ad5b448b8cfc2c02603e79f6d90597de8936dc65a07359"
+  },
+  {
+   "name": "旗幡长",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 6660,
+   "triangles": 68,
+   "anims": [],
+   "description": "旗幡长，68 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/flag-banner-long.glb",
+   "sha256": "e6a4433f5770b9fc31bf67d72424a877d5c010486d5b7373ce7af900566827e4"
+  },
+  {
+   "name": "旗幡short",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 6664,
+   "triangles": 68,
+   "anims": [],
+   "description": "旗幡short，68 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/flag-banner-short.glb",
+   "sha256": "9561b6afd1d551199d02f520d31eab46dbff137eef4f9aa13f12e311b588fbd7"
+  },
+  {
+   "name": "旗三角旗",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 13652,
+   "triangles": 118,
+   "anims": [],
+   "description": "旗三角旗，118 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/flag-pennant.glb",
+   "sha256": "741368448bd21991700a488dfc5125330594c4dccd9395feecaa6bbfa682b65d"
+  },
+  {
+   "name": "旗宽",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 25460,
+   "triangles": 256,
+   "anims": [],
+   "description": "旗宽，256 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/flag-wide.glb",
+   "sha256": "74e94f48dffb40aca288676191265523c3e752aef40b868bfa3a51394083519b"
+  },
+  {
+   "name": "旗",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 15192,
+   "triangles": 144,
+   "anims": [],
+   "description": "旗，144 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/flag.glb",
+   "sha256": "263fc3c7bedcfcd2b30f1aca6feb76c8f249f8f79dc9a694f47ec63b77b180d6"
+  },
+  {
+   "name": "大门",
+   "kind": "3D机关模型",
+   "category": "机关",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 13880,
+   "triangles": 146,
+   "anims": [],
+   "description": "大门，146 三角面。",
+   "tags": [
+    "3D机关模型",
+    "机关",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/gate.glb",
+   "sha256": "fdc3d5b07f619dcacbf2af36024dc9a356696e541f6ce409a5305be782665ec9"
+  },
+  {
+   "name": "地面丘陵",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 12732,
+   "triangles": 116,
+   "anims": [],
+   "description": "地面丘陵，116 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/ground-hills.glb",
+   "sha256": "2593ba3265f3ecdf2ee0a73580986ae6d9b76a536497356cdf093bb2735ecd6e"
+  },
+  {
+   "name": "地面",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 1788,
+   "triangles": 2,
+   "anims": [],
+   "description": "地面，2 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/ground.glb",
+   "sha256": "470e9637694bba581e7a67a07399920c9785d8fa9a01a688c80dfc6a0c06ff77"
+  },
+  {
+   "name": "金属大门",
+   "kind": "3D机关模型",
+   "category": "机关",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 23240,
+   "triangles": 190,
+   "anims": [],
+   "description": "金属大门，190 三角面。",
+   "tags": [
+    "3D机关模型",
+    "机关",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/metal-gate.glb",
+   "sha256": "7d41f469c9ed3000370bd7995b2fca5ac77ebe0ae1d1f321bb7a9d6f4b86f677"
+  },
+  {
+   "name": "岩石大",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 16204,
+   "triangles": 150,
+   "anims": [],
+   "description": "岩石大，150 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/rocks-large.glb",
+   "sha256": "7ea1ee769eb063b192c3c3744cd32a11616320f7ca491fbe23289552f6655595"
+  },
+  {
+   "name": "岩石小",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 15192,
+   "triangles": 140,
+   "anims": [],
+   "description": "岩石小，140 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/rocks-small.glb",
+   "sha256": "d860d3a053e1fc7b5825a39f6df68f14c49bab7443c1703e1f5b28444bd60e0d"
+  },
+  {
+   "name": "攻城弩炮损毁",
+   "kind": "3D机关模型",
+   "category": "机关",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 54576,
+   "triangles": 618,
+   "anims": [],
+   "description": "攻城弩炮损毁，618 三角面。",
+   "tags": [
+    "3D机关模型",
+    "机关",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/siege-ballista-demolished.glb",
+   "sha256": "a19ed023a15af7e148fcd0186cb73d0d26983e24de54e858655fa2d77799be46"
+  },
+  {
+   "name": "攻城弩炮",
+   "kind": "3D机关模型",
+   "category": "机关",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 64608,
+   "triangles": 676,
+   "anims": [],
+   "description": "攻城弩炮，676 三角面。",
+   "tags": [
+    "3D机关模型",
+    "机关",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/siege-ballista.glb",
+   "sha256": "8b2317b6820dd9782c7c2b5da9b7cf77cc3704f3b4d27a4c32e50069852a6b0d"
+  },
+  {
+   "name": "攻城投石机损毁",
+   "kind": "3D机关模型",
+   "category": "机关",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 71252,
+   "triangles": 842,
+   "anims": [],
+   "description": "攻城投石机损毁，842 三角面。",
+   "tags": [
+    "3D机关模型",
+    "机关",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/siege-catapult-demolished.glb",
+   "sha256": "e0663eb42a97c5d992b1864ba3459e8246de11cf29fd72f10ef5ffd271f3029a"
+  },
+  {
+   "name": "攻城投石机",
+   "kind": "3D机关模型",
+   "category": "机关",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 86164,
+   "triangles": 928,
+   "anims": [],
+   "description": "攻城投石机，928 三角面。",
+   "tags": [
+    "3D机关模型",
+    "机关",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/siege-catapult.glb",
+   "sha256": "35a7484ff74630228e474fae885bdc9176c30e0af0d94def80307bdbc87b7583"
+  },
+  {
+   "name": "攻城撞城锤损毁",
+   "kind": "3D机关模型",
+   "category": "机关",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 68036,
+   "triangles": 776,
+   "anims": [],
+   "description": "攻城撞城锤损毁，776 三角面。",
+   "tags": [
+    "3D机关模型",
+    "机关",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/siege-ram-demolished.glb",
+   "sha256": "f895ff0152fb004c72310f6e7b51645babc8f8d22864c468b960f86252d2d8fc"
+  },
+  {
+   "name": "攻城撞城锤",
+   "kind": "3D机关模型",
+   "category": "机关",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 103620,
+   "triangles": 1112,
+   "anims": [],
+   "description": "攻城撞城锤，1112 三角面。",
+   "tags": [
+    "3D机关模型",
+    "机关",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/siege-ram.glb",
+   "sha256": "6473c77747b1d0a2c273d5a013454a0c85e5fc33b831150dced46d89b8ff9a5e"
+  },
+  {
+   "name": "攻城塔楼损毁",
+   "kind": "3D机关模型",
+   "category": "机关",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 119700,
+   "triangles": 1390,
+   "anims": [],
+   "description": "攻城塔楼损毁，1390 三角面。",
+   "tags": [
+    "3D机关模型",
+    "机关",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/siege-tower-demolished.glb",
+   "sha256": "6504a432e6e72a51c75f862ea08e144058727add6eb0f76dc7d9f7352e8a23d0"
+  },
+  {
+   "name": "攻城塔楼",
+   "kind": "3D机关模型",
+   "category": "机关",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 144200,
+   "triangles": 1598,
+   "anims": [],
+   "description": "攻城塔楼，1598 三角面。",
+   "tags": [
+    "3D机关模型",
+    "机关",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/siege-tower.glb",
+   "sha256": "81909d6c33b181a9935fc7f800e8ee309454bbf99ff3b6b0ab2ecf16c3bf5e9b"
+  },
+  {
+   "name": "攻城配重投石机损毁",
+   "kind": "3D机关模型",
+   "category": "机关",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 66012,
+   "triangles": 804,
+   "anims": [],
+   "description": "攻城配重投石机损毁，804 三角面。",
+   "tags": [
+    "3D机关模型",
+    "机关",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/siege-trebuchet-demolished.glb",
+   "sha256": "6706dee3ec118323ea93ac58545cfcfd46e36c1ffffd750abbea54258aeda495"
+  },
+  {
+   "name": "攻城配重投石机",
+   "kind": "3D机关模型",
+   "category": "机关",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 139848,
+   "triangles": 1518,
+   "anims": [],
+   "description": "攻城配重投石机，1518 三角面。",
+   "tags": [
+    "3D机关模型",
+    "机关",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/siege-trebuchet.glb",
+   "sha256": "123711fd475e35d061738f648d9bf46c7f463d57681325c369977cee8954679a"
+  },
+  {
+   "name": "楼梯石方",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 9556,
+   "triangles": 100,
+   "anims": [],
+   "description": "楼梯石方，100 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/stairs-stone-square.glb",
+   "sha256": "22b52789ae3b0b208bcf5e9d5e8a70c6e307d51672217a122eaa58c42f2d7b36"
+  },
+  {
+   "name": "楼梯石",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 9836,
+   "triangles": 104,
+   "anims": [],
+   "description": "楼梯石，104 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/stairs-stone.glb",
+   "sha256": "ec21b1d65c04ba6384734c31ac542bb4015541e652c411796fd7bcf292e6413c"
+  },
+  {
+   "name": "塔楼底座",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 41724,
+   "triangles": 332,
+   "anims": [],
+   "description": "塔楼底座，332 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-base.glb",
+   "sha256": "575e6463b9bc58b8294690b2c1a15409b0624e0253af1a215bf67ea5e9cbaaba"
+  },
+  {
+   "name": "塔楼六角底座",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 8336,
+   "triangles": 68,
+   "anims": [],
+   "description": "塔楼六角底座，68 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-hexagon-base.glb",
+   "sha256": "1185110eb885e70652558465bfabd07b80bb09afaa7b4be0a2e309fd685982b9"
+  },
+  {
+   "name": "塔楼六角中段",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 33568,
+   "triangles": 404,
+   "anims": [],
+   "description": "塔楼六角中段，404 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-hexagon-mid.glb",
+   "sha256": "131045c750296bc84e8f6192918270a4424217484b03627a73e9f584ac4f4888"
+  },
+  {
+   "name": "塔楼六角屋顶副",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 12540,
+   "triangles": 114,
+   "anims": [],
+   "description": "塔楼六角屋顶副，114 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-hexagon-roof-secondary.glb",
+   "sha256": "c2c0c2fe60bac1b0b27c65cfc118e98b2bcbaeeb9f32cdbe5b34b96a2c168132"
+  },
+  {
+   "name": "塔楼六角屋顶",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 8400,
+   "triangles": 68,
+   "anims": [],
+   "description": "塔楼六角屋顶，68 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-hexagon-roof.glb",
+   "sha256": "6bd3fb7fd8069419787e806990c9cf3869396e766a1b8cd16c2b3a1414961a0a"
+  },
+  {
+   "name": "塔楼六角顶部木",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 13852,
+   "triangles": 164,
+   "anims": [],
+   "description": "塔楼六角顶部木，164 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-hexagon-top-wood.glb",
+   "sha256": "66c7697375b61acdc42cf90c16aaf1340a285a93402426098bc2ab9175bb7bbd"
+  },
+  {
+   "name": "塔楼六角顶部",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 13848,
+   "triangles": 168,
+   "anims": [],
+   "description": "塔楼六角顶部，168 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-hexagon-top.glb",
+   "sha256": "22a043cde795ebc6e5720daee4944f468de5f0ef62296495d0374d4b169ec892"
+  },
+  {
+   "name": "塔楼斜屋顶",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 47488,
+   "triangles": 534,
+   "anims": [],
+   "description": "塔楼斜屋顶，534 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-slant-roof.glb",
+   "sha256": "f2dd82eca828d2b43c523927e6825539f5a648a18e7fcb68b7a4698f7d6d3d10"
+  },
+  {
+   "name": "塔楼方拱门",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 29724,
+   "triangles": 308,
+   "anims": [],
+   "description": "塔楼方拱门，308 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-square-arch.glb",
+   "sha256": "90ccb41a792ea3c5b8c98a3f18b710b52ebfdcd1e389024168c5ac6e591dd564"
+  },
+  {
+   "name": "塔楼方底座边条",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 3684,
+   "triangles": 20,
+   "anims": [],
+   "description": "塔楼方底座边条，20 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-square-base-border.glb",
+   "sha256": "7c48a3a8f8af838c0d7e114115c5abb7a557023b89e08aa421f14bd6add924e3"
+  },
+  {
+   "name": "塔楼方底座配色",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 6908,
+   "triangles": 68,
+   "anims": [],
+   "description": "塔楼方底座配色，68 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-square-base-color.glb",
+   "sha256": "0d9b180fba2229bf62deaaac381e16e912a0f5f2c48a8152e38fec2792e990b5"
+  },
+  {
+   "name": "塔楼方底座",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4456,
+   "triangles": 28,
+   "anims": [],
+   "description": "塔楼方底座，28 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-square-base.glb",
+   "sha256": "996887e98957eeea2ba7b5d14f0d17877c91e4e99e1c5b8ee57d87b7f7c9d5e8"
+  },
+  {
+   "name": "塔楼方中段配色",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5380,
+   "triangles": 52,
+   "anims": [],
+   "description": "塔楼方中段配色，52 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-square-mid-color.glb",
+   "sha256": "a12235eb6e86d1e1b46a13e9ea3757ecb0e2fa8e5d82a9a0ae2017e78cf3baf6"
+  },
+  {
+   "name": "塔楼方中段门",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 28996,
+   "triangles": 344,
+   "anims": [],
+   "description": "塔楼方中段门，344 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-square-mid-door.glb",
+   "sha256": "1a7d065cb548b73adcdd497cac10397247bd70377cb2f6b9d36b78b61087b35d"
+  },
+  {
+   "name": "塔楼方中段敞开simple",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 19752,
+   "triangles": 176,
+   "anims": [],
+   "description": "塔楼方中段敞开simple，176 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-square-mid-open-simple.glb",
+   "sha256": "aa95f69fd90b20c299628830a9abd635a48f440f25dbbe131fe3fdd003742c20"
+  },
+  {
+   "name": "塔楼方中段敞开",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 23568,
+   "triangles": 240,
+   "anims": [],
+   "description": "塔楼方中段敞开，240 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-square-mid-open.glb",
+   "sha256": "dd5d242d41654cf4f60b1bbb05ab7263bc8dd9adc671feee08911bba7a46d569"
+  },
+  {
+   "name": "塔楼方中段窗",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 30852,
+   "triangles": 364,
+   "anims": [],
+   "description": "塔楼方中段窗，364 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-square-mid-windows.glb",
+   "sha256": "68c186f978135ba77969cdbee502a1c0d9d8f40bd01e8aa33b7cc6859a2ba766"
+  },
+  {
+   "name": "塔楼方中段",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 7744,
+   "triangles": 76,
+   "anims": [],
+   "description": "塔楼方中段，76 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-square-mid.glb",
+   "sha256": "34a43b162b0984df0c691cb12fcd169ff374412deca0de5fdfdd702a9fa0c98f"
+  },
+  {
+   "name": "塔楼方屋顶",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 14036,
+   "triangles": 144,
+   "anims": [],
+   "description": "塔楼方屋顶，144 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-square-roof.glb",
+   "sha256": "94215209b27f5274188d70906d2a4df357529abd878b6b916bfb61ac5e64d1c8"
+  },
+  {
+   "name": "塔楼方顶部配色",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 14088,
+   "triangles": 156,
+   "anims": [],
+   "description": "塔楼方顶部配色，156 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-square-top-color.glb",
+   "sha256": "56b5677ad749ab114818638bf8a3fd8fcfb64ef25f627fd6d5aefe5203366698"
+  },
+  {
+   "name": "塔楼方顶部屋顶高窗",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 22788,
+   "triangles": 258,
+   "anims": [],
+   "description": "塔楼方顶部屋顶高窗，258 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-square-top-roof-high-windows.glb",
+   "sha256": "8e673350705e369a25afd6e8706946f0e41abeaf01b94abfe06c358e2e31876b"
+  },
+  {
+   "name": "塔楼方顶部屋顶高",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 11288,
+   "triangles": 116,
+   "anims": [],
+   "description": "塔楼方顶部屋顶高，116 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-square-top-roof-high.glb",
+   "sha256": "b9345255366bc88744eea5469dddb4dedf2c70f33075b0fde53144ca251e25ea"
+  },
+  {
+   "name": "塔楼方顶部屋顶圆角",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 11296,
+   "triangles": 116,
+   "anims": [],
+   "description": "塔楼方顶部屋顶圆角，116 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-square-top-roof-rounded.glb",
+   "sha256": "2127ee2431efa89c4f40932093b43b9b724073a32fc7010547bd46bb58e4b04d"
+  },
+  {
+   "name": "塔楼方顶部屋顶",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 11256,
+   "triangles": 116,
+   "anims": [],
+   "description": "塔楼方顶部屋顶，116 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-square-top-roof.glb",
+   "sha256": "5516fb45c3158e03773e15e83f5fc8b9bafbbcb3f35fc8e1e06e823cdb01e3bb"
+  },
+  {
+   "name": "塔楼方顶部",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 13276,
+   "triangles": 148,
+   "anims": [],
+   "description": "塔楼方顶部，148 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-square-top.glb",
+   "sha256": "5e98cdf2bf4d885edc3fa514719f80d63872e11c54ee629c11859223dad8489c"
+  },
+  {
+   "name": "塔楼方",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 16564,
+   "triangles": 176,
+   "anims": [],
+   "description": "塔楼方，176 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-square.glb",
+   "sha256": "ae2e4f11247fef4e8e550011c20bc1862839cd4cfd21590aec9781ae0fbbbc7f"
+  },
+  {
+   "name": "塔楼顶部",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 27408,
+   "triangles": 320,
+   "anims": [],
+   "description": "塔楼顶部，320 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-top.glb",
+   "sha256": "222537f0daa9167788a468b4ee71918d1066b7c142e7e251c449c50be3438068"
+  },
+  {
+   "name": "树大",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 21248,
+   "triangles": 229,
+   "anims": [],
+   "description": "树大，229 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tree-large.glb",
+   "sha256": "a72a7c237857a9fb04d51b05e3513e97a4d5d5572a709b3251f96b5bffd0a5ab"
+  },
+  {
+   "name": "树原木",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 7952,
+   "triangles": 64,
+   "anims": [],
+   "description": "树原木，64 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tree-log.glb",
+   "sha256": "50b4d452ee818afa9b37f325a594bdd4ffc1cef0f3c87ff3908251350c9960bf"
+  },
+  {
+   "name": "树小",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 15816,
+   "triangles": 164,
+   "anims": [],
+   "description": "树小，164 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tree-small.glb",
+   "sha256": "ad5b2d7225241eb0599dbc7f1a9f9c39915be56ccccf88ad091bc9c1b4334034"
+  },
+  {
+   "name": "树树干",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5684,
+   "triangles": 38,
+   "anims": [],
+   "description": "树树干，38 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tree-trunk.glb",
+   "sha256": "f07a2ed87d6a636aba46a0ec1e9ffae27b17b4c6ae019e77924bdb9b8f6fe28f"
+  },
+  {
+   "name": "墙转角半塔楼",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 80020,
+   "triangles": 632,
+   "anims": [],
+   "description": "墙转角半塔楼，632 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/wall-corner-half-tower.glb",
+   "sha256": "95a7e63c7716d31a47ffe1fe423c4ed65a610bd802b1d4286d743c1248255ffe"
+  },
+  {
+   "name": "墙转角半",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 12976,
+   "triangles": 144,
+   "anims": [],
+   "description": "墙转角半，144 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/wall-corner-half.glb",
+   "sha256": "2a64baa9c8adf4581c3ef28b7c4fc424890c9ed2da2d958bcbf38e239bb49f83"
+  },
+  {
+   "name": "墙转角斜",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 16028,
+   "triangles": 140,
+   "anims": [],
+   "description": "墙转角斜，140 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/wall-corner-slant.glb",
+   "sha256": "fd687db9c9fe6e3e446bd23ba2db23e993cf1119dd3fbcfbf543d23345c98d40"
+  },
+  {
+   "name": "墙转角",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 15264,
+   "triangles": 168,
+   "anims": [],
+   "description": "墙转角，168 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/wall-corner.glb",
+   "sha256": "82d27b869162b6a9ee19b0d7480913f56928b6620708f3b3899131495803cc9a"
+  },
+  {
+   "name": "墙门洞",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 37560,
+   "triangles": 500,
+   "anims": [],
+   "description": "墙门洞，500 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/wall-doorway.glb",
+   "sha256": "8daf5cccceace888d51d74b0e0254e192004faf926e07f1b28e94191879af3a6"
+  },
+  {
+   "name": "墙半模块",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 8016,
+   "triangles": 80,
+   "anims": [],
+   "description": "墙半模块，80 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/wall-half-modular.glb",
+   "sha256": "2241397b813c069858987750eaf7dce4a549fca239ae2e40b30fc7e58ff82b0e"
+  },
+  {
+   "name": "墙半",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 12132,
+   "triangles": 126,
+   "anims": [],
+   "description": "墙半，126 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/wall-half.glb",
+   "sha256": "4f0baca90eb52d96717aaabf36db98f1f2b554876f44da533b57dd92b6f67965"
+  },
+  {
+   "name": "墙窄转角",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 9384,
+   "triangles": 96,
+   "anims": [],
+   "description": "墙窄转角，96 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/wall-narrow-corner.glb",
+   "sha256": "3e0a2fb0c7d6b4d8bb52ee30c1a3f5bac01ad558dc382b15a5c5a2d52131aa8a"
+  },
+  {
+   "name": "墙窄大门",
+   "kind": "3D机关模型",
+   "category": "机关",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 17092,
+   "triangles": 192,
+   "anims": [],
+   "description": "墙窄大门，192 三角面。",
+   "tags": [
+    "3D机关模型",
+    "机关",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/wall-narrow-gate.glb",
+   "sha256": "f01e3005f2cfe7451a0376a4fdba2408594cb60664e24e53e736e52d5b3ec934"
+  },
+  {
+   "name": "墙窄楼梯栏杆",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 40896,
+   "triangles": 430,
+   "anims": [],
+   "description": "墙窄楼梯栏杆，430 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/wall-narrow-stairs-rail.glb",
+   "sha256": "d1791d278f01ad436c7062f9807e6280f11070c47cbb40567ea280c859fe3a72"
+  },
+  {
+   "name": "墙窄楼梯",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 26972,
+   "triangles": 262,
+   "anims": [],
+   "description": "墙窄楼梯，262 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/wall-narrow-stairs.glb",
+   "sha256": "51672d47bb3cec6f190334fcb29c3c2f464f605b85f5e13b918e868d72c632e7"
+  },
+  {
+   "name": "墙窄木栅栏",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 32988,
+   "triangles": 326,
+   "anims": [],
+   "description": "墙窄木栅栏，326 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/wall-narrow-wood-fence.glb",
+   "sha256": "253d7f8fd3e9113ef5ae064eed49351b387532d83ccce284851d0a2190872fc6"
+  },
+  {
+   "name": "墙窄木",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 26812,
+   "triangles": 266,
+   "anims": [],
+   "description": "墙窄木，266 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/wall-narrow-wood.glb",
+   "sha256": "b536f63dd753575d551ace334549949bd3594559d62356f93b6a577f0efbeb4e"
+  },
+  {
+   "name": "墙窄",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 12160,
+   "triangles": 126,
+   "anims": [],
+   "description": "墙窄，126 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/wall-narrow.glb",
+   "sha256": "347fcdb0842ed47f20931b962dc0a2ad212690812386a3cb634016b4229145a7"
+  },
+  {
+   "name": "墙柱",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 18156,
+   "triangles": 186,
+   "anims": [],
+   "description": "墙柱，186 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/wall-pillar.glb",
+   "sha256": "22d359abfaa3cf3dc5a2fece09a108024a07a4e263b21a4a0689da0e630699ed"
+  },
+  {
+   "name": "墙立柱",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 3212,
+   "triangles": 16,
+   "anims": [],
+   "description": "墙立柱，16 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/wall-stud.glb",
+   "sha256": "203abbac850f78bb2250005350427d60355532623173730a53e12674798e9637"
+  },
+  {
+   "name": "墙to窄",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 19776,
+   "triangles": 214,
+   "anims": [],
+   "description": "墙to窄，214 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/wall-to-narrow.glb",
+   "sha256": "bb99eb1d5d93affcb2466f74d69a370c32ce5b62307a081fc5a12850e741c707"
+  },
+  {
+   "name": "墙",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/castle",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 16552,
+   "triangles": 178,
+   "anims": [],
+   "description": "墙，178 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/wall.glb",
+   "sha256": "b2ea00acbf4ba91ff0d4b8b942edf9fa12d821abd0b2c945c57a2b9b3153cfe3"
+  }
+ ],
+ "count": 76
+}

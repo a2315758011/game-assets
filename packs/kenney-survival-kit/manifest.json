@@ -1,0 +1,1630 @@
+{
+ "id": "kenney-survival-kit",
+ "name": "Kenney 生存建造包",
+ "creator": "Kenney",
+ "source": "Kenney 生存建造包（Kenney 官方 CC0）",
+ "source_url": "https://kenney.nl/assets/survival",
+ "download_url": "https://kenney.nl/assets",
+ "license": "CC0 1.0 Universal",
+ "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "format": [
+  "GLB"
+ ],
+ "storage_mode": "official_cc0_glb",
+ "binary_imported": true,
+ "note": "栅栏地板篝火帐篷与工作台。GLB 二进制镜像入库，逐项记录来源、许可、文件大小与 SHA-256。",
+ "description": "栅栏地板篝火帐篷与工作台",
+ "tags": [
+  "建筑",
+  "机关",
+  "Kenney",
+  "CC0"
+ ],
+ "items": [
+  {
+   "name": "木桶敞开",
+   "kind": "3D家具模型",
+   "category": "家具",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 31772,
+   "triangles": 380,
+   "anims": [],
+   "description": "木桶敞开，380 三角面。",
+   "tags": [
+    "3D家具模型",
+    "家具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/barrel-open.glb",
+   "sha256": "f24ab1c5ab3685fc758f7e7298bf4f255f039fc6dfc7463711fbe90c4c011a41"
+  },
+  {
+   "name": "木桶",
+   "kind": "3D家具模型",
+   "category": "家具",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 34256,
+   "triangles": 412,
+   "anims": [],
+   "description": "木桶，412 三角面。",
+   "tags": [
+    "3D家具模型",
+    "家具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/barrel.glb",
+   "sha256": "3a0d12f6bdd1badd361f64ce0fbbf878a4ccfc2de8ff1ac4ed4c1aea2a9ee04a"
+  },
+  {
+   "name": "铺盖架",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 10152,
+   "triangles": 100,
+   "anims": [],
+   "description": "铺盖架，100 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/bedroll-frame.glb",
+   "sha256": "e1b311123e23b7bc5b724a818baaa45aab8401599781564aa4b0621aefcfcfbf"
+  },
+  {
+   "name": "铺盖捆",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 13680,
+   "triangles": 124,
+   "anims": [],
+   "description": "铺盖捆，124 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/bedroll-packed.glb",
+   "sha256": "980c222917e8564c68aa184af025d701612c7395e8ad8ef55b5b00785637a98f"
+  },
+  {
+   "name": "铺盖",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 14036,
+   "triangles": 144,
+   "anims": [],
+   "description": "铺盖，144 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/bedroll.glb",
+   "sha256": "2ad9baa2d800845195c7c92bd8423b0d99519530dee0afd3bd0ac4b2e255d728"
+  },
+  {
+   "name": "瓶大",
+   "kind": "3D家具模型",
+   "category": "家具",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 10484,
+   "triangles": 96,
+   "anims": [],
+   "description": "瓶大，96 三角面。",
+   "tags": [
+    "3D家具模型",
+    "家具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/bottle-large.glb",
+   "sha256": "be7c0c52633c76bb7d00fd23878726d40651e5b38a87f2d4c4a03b0b2ead749a"
+  },
+  {
+   "name": "瓶",
+   "kind": "3D家具模型",
+   "category": "家具",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 10468,
+   "triangles": 96,
+   "anims": [],
+   "description": "瓶，96 三角面。",
+   "tags": [
+    "3D家具模型",
+    "家具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/bottle.glb",
+   "sha256": "23f847b8812838830df686fb8b472fa225693a3b85c526f2796f7b0790831a9a"
+  },
+  {
+   "name": "箱大敞开",
+   "kind": "3D家具模型",
+   "category": "家具",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 17068,
+   "triangles": 156,
+   "anims": [],
+   "description": "箱大敞开，156 三角面。",
+   "tags": [
+    "3D家具模型",
+    "家具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/box-large-open.glb",
+   "sha256": "b9a243c7c9aaaf211251ba6ad74f3221bd233613d91e228d7207200db01f40f7"
+  },
+  {
+   "name": "箱大",
+   "kind": "3D家具模型",
+   "category": "家具",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 14072,
+   "triangles": 124,
+   "anims": [],
+   "description": "箱大，124 三角面。",
+   "tags": [
+    "3D家具模型",
+    "家具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/box-large.glb",
+   "sha256": "69b4052f32b7b27e5d2ee27041b091a07d4a2dd4d877168a701607a97609f0f6"
+  },
+  {
+   "name": "箱敞开",
+   "kind": "3D家具模型",
+   "category": "家具",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 17052,
+   "triangles": 156,
+   "anims": [],
+   "description": "箱敞开，156 三角面。",
+   "tags": [
+    "3D家具模型",
+    "家具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/box-open.glb",
+   "sha256": "2169e2291052ef9c378af4d6736df3fcff4ebca8fc39cbcdb4b7ad6accdff568"
+  },
+  {
+   "name": "箱",
+   "kind": "3D家具模型",
+   "category": "家具",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 14056,
+   "triangles": 124,
+   "anims": [],
+   "description": "箱，124 三角面。",
+   "tags": [
+    "3D家具模型",
+    "家具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/box.glb",
+   "sha256": "346eebd23986793b992ca6e05e9f98d6f5db96a9bfa3aa7c8360ac8b7920def8"
+  },
+  {
+   "name": "水桶",
+   "kind": "3D家具模型",
+   "category": "家具",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 7816,
+   "triangles": 68,
+   "anims": [],
+   "description": "水桶，68 三角面。",
+   "tags": [
+    "3D家具模型",
+    "家具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/bucket.glb",
+   "sha256": "ff173908480929067cd634d5edfedba038428f1503db487521492975fa5c8274"
+  },
+  {
+   "name": "篝火钓鱼stand",
+   "kind": "3D家具模型",
+   "category": "家具",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 10188,
+   "triangles": 100,
+   "anims": [],
+   "description": "篝火钓鱼stand，100 三角面。",
+   "tags": [
+    "3D家具模型",
+    "家具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/campfire-fishing-stand.glb",
+   "sha256": "7bb233454f69921f0eecfd8b5122eb19f0aae0d3740daa58075deab8cde461de"
+  },
+  {
+   "name": "篝火坑",
+   "kind": "3D家具模型",
+   "category": "家具",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 26468,
+   "triangles": 305,
+   "anims": [],
+   "description": "篝火坑，305 三角面。",
+   "tags": [
+    "3D家具模型",
+    "家具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/campfire-pit.glb",
+   "sha256": "a78ce38de408456649146077e1917d70bb39f7c87c3c7370276d809d2409b0ab"
+  },
+  {
+   "name": "篝火stand",
+   "kind": "3D家具模型",
+   "category": "家具",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 8320,
+   "triangles": 76,
+   "anims": [],
+   "description": "篝火stand，76 三角面。",
+   "tags": [
+    "3D家具模型",
+    "家具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/campfire-stand.glb",
+   "sha256": "12fe58a0aa3f73bc4cc0a817f4e8bfa331bb304703384852ca38b38ab38ee5ea"
+  },
+  {
+   "name": "宝箱",
+   "kind": "3D家具模型",
+   "category": "家具",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 35172,
+   "triangles": 322,
+   "anims": [
+    "open",
+    "close",
+    "open-close"
+   ],
+   "description": "宝箱，3 段动画，322 三角面。",
+   "tags": [
+    "3D家具模型",
+    "家具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/chest.glb",
+   "sha256": "84b03023e425cc1f96c6d0b0f352608be9e8e01b112790e6b00b8651bf84379b"
+  },
+  {
+   "name": "栅栏门洞",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 13588,
+   "triangles": 108,
+   "anims": [],
+   "description": "栅栏门洞，108 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/fence-doorway.glb",
+   "sha256": "f52756aa5150704dba49ef4d4d179a20dfd333e4ce9a914a5e9b0088cf2db933"
+  },
+  {
+   "name": "栅栏加固",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 13592,
+   "triangles": 120,
+   "anims": [],
+   "description": "栅栏加固，120 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/fence-fortified.glb",
+   "sha256": "c50f420e9ebf0f1383a9f95766d47f377b19852651760b8223219cc2be850ece"
+  },
+  {
+   "name": "栅栏",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 6428,
+   "triangles": 48,
+   "anims": [],
+   "description": "栅栏，48 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/fence.glb",
+   "sha256": "5d8050e39c8b83b5835ea38b9b17429b4a03e289b566a1db771b7e1d9c6e4050"
+  },
+  {
+   "name": "鱼大",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 31728,
+   "triangles": 233,
+   "anims": [],
+   "description": "鱼大，233 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/fish-large.glb",
+   "sha256": "c8fc10fdf493cc21751bd5846ea5639268ecc064a82f3a050ee915fdbe2c45e3"
+  },
+  {
+   "name": "鱼",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 31688,
+   "triangles": 233,
+   "anims": [],
+   "description": "鱼，233 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/fish.glb",
+   "sha256": "274842585f064b42baa84cb4ec086c8613971726a16acd5c955d2bf90dabe6c2"
+  },
+  {
+   "name": "地板洞",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 16432,
+   "triangles": 144,
+   "anims": [],
+   "description": "地板洞，144 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/floor-hole.glb",
+   "sha256": "2969344bdaef5b481d91a656064a61a7819d12859278ec7d62c21f075582eef4"
+  },
+  {
+   "name": "地板旧",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 10056,
+   "triangles": 84,
+   "anims": [],
+   "description": "地板旧，84 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/floor-old.glb",
+   "sha256": "a66581f16641c7da6c67de84f64c36c35c5b18367640e44aada5a9c6a62487aa"
+  },
+  {
+   "name": "地板",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 10044,
+   "triangles": 84,
+   "anims": [],
+   "description": "地板，84 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/floor.glb",
+   "sha256": "f55838210cf23836db136de661ac260f7f667c277ed134a0faa8c2ca811db9ac"
+  },
+  {
+   "name": "草大",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 18848,
+   "triangles": 144,
+   "anims": [],
+   "description": "草大，144 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/grass-large.glb",
+   "sha256": "68d23ba79b8b8c7a8fc5da6c4b688cce6d9a739720fbf9c3134e5388e91d6f07"
+  },
+  {
+   "name": "草",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5992,
+   "triangles": 36,
+   "anims": [],
+   "description": "草，36 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/grass.glb",
+   "sha256": "f9430602f076fad8f67b396008ba412fc0c073a93eb8c863ec0944564cbda93d"
+  },
+  {
+   "name": "金属面板窄",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 13700,
+   "triangles": 152,
+   "anims": [],
+   "description": "金属面板窄，152 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/metal-panel-narrow.glb",
+   "sha256": "48a1589691274a4c6280a2873900e714e0f8f5e7c8ef877096af7bf56c2797d0"
+  },
+  {
+   "name": "金属面板螺丝半",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 28272,
+   "triangles": 320,
+   "anims": [],
+   "description": "金属面板螺丝半，320 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/metal-panel-screws-half.glb",
+   "sha256": "eb8834be52b9766a6a553799dfacaaff63e7fac191b9392c154725ff102faa91"
+  },
+  {
+   "name": "金属面板螺丝窄",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 18292,
+   "triangles": 192,
+   "anims": [],
+   "description": "金属面板螺丝窄，192 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/metal-panel-screws-narrow.glb",
+   "sha256": "0ff152364e2982565acbe699d38e68056191990b99dcf52186a115919faa6ffd"
+  },
+  {
+   "name": "金属面板螺丝",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 28256,
+   "triangles": 320,
+   "anims": [],
+   "description": "金属面板螺丝，320 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/metal-panel-screws.glb",
+   "sha256": "c7b5bcea3aa19ebbcfdbfdc2d52cbb0120176f798186b137231d3f9102e75932"
+  },
+  {
+   "name": "金属面板",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 24120,
+   "triangles": 280,
+   "anims": [],
+   "description": "金属面板，280 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/metal-panel.glb",
+   "sha256": "834d387590b599c68d8b7ef0e35410adbf53f5b5abafc82cd24df04a8d3c03c2"
+  },
+  {
+   "name": "地块草大",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 3508,
+   "triangles": 33,
+   "anims": [],
+   "description": "地块草大，33 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/patch-grass-large.glb",
+   "sha256": "458f467382babd3f0d075a8bef781119c8fead62f806366a274cbc0e7e65b3a1"
+  },
+  {
+   "name": "地块草",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 3492,
+   "triangles": 33,
+   "anims": [],
+   "description": "地块草，33 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/patch-grass.glb",
+   "sha256": "ae22da8e00dfdf5c12969d9dc27bd0fad70d1c5dc2a8b32f8cf441833f0d203c"
+  },
+  {
+   "name": "资源木板",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 8884,
+   "triangles": 72,
+   "anims": [],
+   "description": "资源木板，72 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/resource-planks.glb",
+   "sha256": "d3804257474a3baab7ac067be91de5c3d6d18d5803775dc876cb6d9442c30873"
+  },
+  {
+   "name": "资源石大",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 12664,
+   "triangles": 132,
+   "anims": [],
+   "description": "资源石大，132 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/resource-stone-large.glb",
+   "sha256": "6faf73c4998d253f944c0f2372cbd770b2780dd45248221537bf9983d55e0323"
+  },
+  {
+   "name": "资源石",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5464,
+   "triangles": 44,
+   "anims": [],
+   "description": "资源石，44 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/resource-stone.glb",
+   "sha256": "c0ad4ecc890f99dc7c62da067824e31de0f0515de4437e73d8690136bd06e3c0"
+  },
+  {
+   "name": "资源木",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 7272,
+   "triangles": 64,
+   "anims": [],
+   "description": "资源木，64 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/resource-wood.glb",
+   "sha256": "1d5f559da9432f89bd323731ef76b60372e0deb261a96d0da8d5af570c485d80"
+  },
+  {
+   "name": "rockA",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 10812,
+   "triangles": 104,
+   "anims": [],
+   "description": "rockA，104 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/rock-a.glb",
+   "sha256": "343bab63ea4c51a5b6c881a9d546f165789cfc26e1f60c517d59e4baa384c82a"
+  },
+  {
+   "name": "rockB",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 15184,
+   "triangles": 156,
+   "anims": [],
+   "description": "rockB，156 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/rock-b.glb",
+   "sha256": "f0f4eec72f18722dee56f799c6045953835a91856929dff6fb71331602b12c2e"
+  },
+  {
+   "name": "rockC",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 11692,
+   "triangles": 120,
+   "anims": [],
+   "description": "rockC，120 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/rock-c.glb",
+   "sha256": "a0f2e78460acfc4e02e029065472360f2e491c389d6e82f02837e3ed643b9d75"
+  },
+  {
+   "name": "rock平草",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 65376,
+   "triangles": 758,
+   "anims": [],
+   "description": "rock平草，758 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/rock-flat-grass.glb",
+   "sha256": "1e14dbd2603467f607f7a099aa40a7b8abfdb6fcbd63b7c06bb746bdd085ecac"
+  },
+  {
+   "name": "rock平",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 24780,
+   "triangles": 274,
+   "anims": [],
+   "description": "rock平，274 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/rock-flat.glb",
+   "sha256": "350f6440743ed400728d8889d711e0eb3eed56e8d7389e386352d9d98411a49d"
+  },
+  {
+   "name": "rock沙A",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 9636,
+   "triangles": 92,
+   "anims": [],
+   "description": "rock沙A，92 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/rock-sand-a.glb",
+   "sha256": "df5e623e23d5d16ea24a754cbd4af5dbd086d4a2481566bf4abb05df0ac88be0"
+  },
+  {
+   "name": "rock沙B",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 17624,
+   "triangles": 180,
+   "anims": [],
+   "description": "rock沙B，180 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/rock-sand-b.glb",
+   "sha256": "55fbc0ebb6c6cba3e62ac2592117b0033d0e4a90a3863b24339d5dcf1d347090"
+  },
+  {
+   "name": "rock沙C",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 14084,
+   "triangles": 144,
+   "anims": [],
+   "description": "rock沙C，144 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/rock-sand-c.glb",
+   "sha256": "386d4b6729871288c7a4805f98c049089daeb5943656364131012edb92f8d5ee"
+  },
+  {
+   "name": "路牌单",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4452,
+   "triangles": 28,
+   "anims": [],
+   "description": "路牌单，28 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/signpost-single.glb",
+   "sha256": "ca011990b4e1a48240bb78edeb4b6f3b1bf7265dcc6500a5268fc8de1a54262c"
+  },
+  {
+   "name": "路牌",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5924,
+   "triangles": 44,
+   "anims": [],
+   "description": "路牌，44 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/signpost.glb",
+   "sha256": "6d33757888c4ec9249610266ca8d60532b1138ae28fd37e93fa843ec4856fd25"
+  },
+  {
+   "name": "结构件帆布",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 11276,
+   "triangles": 96,
+   "anims": [],
+   "description": "结构件帆布，96 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/structure-canvas.glb",
+   "sha256": "f450f215599f8962b63737825c7d55d7be498742551ba21e5633d6459b194134"
+  },
+  {
+   "name": "结构件地板",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 19236,
+   "triangles": 164,
+   "anims": [],
+   "description": "结构件地板，164 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/structure-floor.glb",
+   "sha256": "43271d5b1f55c0c832408293454e49c04d8d5d2ed41acdfb9de7fc9d26a5a275"
+  },
+  {
+   "name": "结构件金属门洞",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 18532,
+   "triangles": 160,
+   "anims": [],
+   "description": "结构件金属门洞，160 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/structure-metal-doorway.glb",
+   "sha256": "c91e83d64cc0991e73758fe722618e07b0c282894f7a3f4b9040209a6d006b9e"
+  },
+  {
+   "name": "结构件金属地板",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 33068,
+   "triangles": 352,
+   "anims": [],
+   "description": "结构件金属地板，352 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/structure-metal-floor.glb",
+   "sha256": "bdc18745841626540c9b47163e963df437dc2baf1c3f68da38d50bc4a2259cb1"
+  },
+  {
+   "name": "结构件金属屋顶",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 40704,
+   "triangles": 456,
+   "anims": [],
+   "description": "结构件金属屋顶，456 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/structure-metal-roof.glb",
+   "sha256": "7dbcfa227640df53dcd2f54dd9198413b78d5cd26f3ea062c9371be4284709f3"
+  },
+  {
+   "name": "结构件金属墙",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 10172,
+   "triangles": 92,
+   "anims": [],
+   "description": "结构件金属墙，92 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/structure-metal-wall.glb",
+   "sha256": "7577a371dde174ba48b59187f3ce0ed2dd9e20c1cca130f38cecafe2d485f5fb"
+  },
+  {
+   "name": "结构件金属",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 19088,
+   "triangles": 184,
+   "anims": [],
+   "description": "结构件金属，184 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/structure-metal.glb",
+   "sha256": "36ec4b3e71bb02822f839fa4baf68295b5078aa778a81282c4a4e9348fa56ee5"
+  },
+  {
+   "name": "结构件屋顶",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 21740,
+   "triangles": 188,
+   "anims": [],
+   "description": "结构件屋顶，188 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/structure-roof.glb",
+   "sha256": "645e0454780d0b07084e3d5ffc6c5b164742f62b07b810e1cb838897c7ca83ac"
+  },
+  {
+   "name": "结构件",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 9672,
+   "triangles": 80,
+   "anims": [],
+   "description": "结构件，80 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/structure.glb",
+   "sha256": "2ff24b6e283bc687c04cd3e0341049e34ce10fe2394a9856af89226a72eebd9d"
+  },
+  {
+   "name": "帐篷帆布半",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 15656,
+   "triangles": 136,
+   "anims": [],
+   "description": "帐篷帆布半，136 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tent-canvas-half.glb",
+   "sha256": "f6e12c0de280a9d5e93e27652a3e80ea620374865a6053dbe6fd5fb7eaca9d93"
+  },
+  {
+   "name": "帐篷帆布",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 16864,
+   "triangles": 148,
+   "anims": [],
+   "description": "帐篷帆布，148 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tent-canvas.glb",
+   "sha256": "efc4bca46a22e4cc4fe391aeafba161c24bc39bfa75e192c57eaacaf686f9717"
+  },
+  {
+   "name": "帐篷",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 14020,
+   "triangles": 124,
+   "anims": [],
+   "description": "帐篷，124 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tent.glb",
+   "sha256": "2c1c5fcc213929af0904a84921084361599ffab5077423a44d3d72a81d8c87c6"
+  },
+  {
+   "name": "工具斧强化",
+   "kind": "3D工具模型",
+   "category": "工具",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 13132,
+   "triangles": 140,
+   "anims": [],
+   "description": "工具斧强化，140 三角面。",
+   "tags": [
+    "3D工具模型",
+    "工具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tool-axe-upgraded.glb",
+   "sha256": "18ffed02c818a25bc0a87609ccebdf3c55e238131efa2c50bdd6991fc6a2d8f2"
+  },
+  {
+   "name": "工具斧",
+   "kind": "3D工具模型",
+   "category": "工具",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 8612,
+   "triangles": 84,
+   "anims": [],
+   "description": "工具斧，84 三角面。",
+   "tags": [
+    "3D工具模型",
+    "工具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tool-axe.glb",
+   "sha256": "de5c6cc51cdb5bcfad8bd7128b7ff0e37a34e6f4f8deddec82bb8634c25cc20d"
+  },
+  {
+   "name": "工具锤强化",
+   "kind": "3D工具模型",
+   "category": "工具",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 8940,
+   "triangles": 80,
+   "anims": [],
+   "description": "工具锤强化，80 三角面。",
+   "tags": [
+    "3D工具模型",
+    "工具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tool-hammer-upgraded.glb",
+   "sha256": "68a3d4330b79e027d0667e6426d4999fd0b818b84514ea0f3f76e7efaa5e7d57"
+  },
+  {
+   "name": "工具锤",
+   "kind": "3D工具模型",
+   "category": "工具",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 6520,
+   "triangles": 52,
+   "anims": [],
+   "description": "工具锤，52 三角面。",
+   "tags": [
+    "3D工具模型",
+    "工具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tool-hammer.glb",
+   "sha256": "9b27f03c26dabd49a7ea358615e63fe65e1c3d0157887d4ee1ecdfa1f0e688f3"
+  },
+  {
+   "name": "工具锄强化",
+   "kind": "3D工具模型",
+   "category": "工具",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 10740,
+   "triangles": 106,
+   "anims": [],
+   "description": "工具锄强化，106 三角面。",
+   "tags": [
+    "3D工具模型",
+    "工具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tool-hoe-upgraded.glb",
+   "sha256": "5eeb272214900705e2a147ca2500e233b629e5dc6fc53ffc82f29534fda4378a"
+  },
+  {
+   "name": "工具锄",
+   "kind": "3D工具模型",
+   "category": "工具",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 6628,
+   "triangles": 58,
+   "anims": [],
+   "description": "工具锄，58 三角面。",
+   "tags": [
+    "3D工具模型",
+    "工具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tool-hoe.glb",
+   "sha256": "5286bd677d5cf5266ac1a8f06ef034e1d30d442c4387bfc1b7e0dea6bcb34686"
+  },
+  {
+   "name": "工具镐强化",
+   "kind": "3D工具模型",
+   "category": "工具",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 11168,
+   "triangles": 110,
+   "anims": [],
+   "description": "工具镐强化，110 三角面。",
+   "tags": [
+    "3D工具模型",
+    "工具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tool-pickaxe-upgraded.glb",
+   "sha256": "3a42ad099f37fc064e5c87c7331a4ef96e12b100d6c2e6dc69241085a94c2105"
+  },
+  {
+   "name": "工具镐",
+   "kind": "3D工具模型",
+   "category": "工具",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 8152,
+   "triangles": 74,
+   "anims": [],
+   "description": "工具镐，74 三角面。",
+   "tags": [
+    "3D工具模型",
+    "工具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tool-pickaxe.glb",
+   "sha256": "2b77a238b8666338094d83fc5561984643c335c49ccacd9e0e0a50fb2849c542"
+  },
+  {
+   "name": "工具铲强化",
+   "kind": "3D工具模型",
+   "category": "工具",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 16400,
+   "triangles": 176,
+   "anims": [],
+   "description": "工具铲强化，176 三角面。",
+   "tags": [
+    "3D工具模型",
+    "工具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tool-shovel-upgraded.glb",
+   "sha256": "85c0afbca34cb4f274cae75eb4a75714b5d377cde74fca8595350500ac750289"
+  },
+  {
+   "name": "工具铲",
+   "kind": "3D工具模型",
+   "category": "工具",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 11656,
+   "triangles": 124,
+   "anims": [],
+   "description": "工具铲，124 三角面。",
+   "tags": [
+    "3D工具模型",
+    "工具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tool-shovel.glb",
+   "sha256": "20abb2420f0215c59694287207b7a6324114552b9f59846ab2a2673e3a7c1147"
+  },
+  {
+   "name": "树秋高",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 19748,
+   "triangles": 198,
+   "anims": [],
+   "description": "树秋高，198 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tree-autumn-tall.glb",
+   "sha256": "4d06aab26b6a4decf3888d637b6d3bb5199ecace33cb914fac1afdc2718ab2f9"
+  },
+  {
+   "name": "树秋树干",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 6928,
+   "triangles": 52,
+   "anims": [],
+   "description": "树秋树干，52 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tree-autumn-trunk.glb",
+   "sha256": "72815ab1b66d91c3f00f309d3715a10a3b202ef8fc86bef35ad6722a47d01aed"
+  },
+  {
+   "name": "树秋",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 19732,
+   "triangles": 198,
+   "anims": [],
+   "description": "树秋，198 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tree-autumn.glb",
+   "sha256": "1945b56b6a17e57ade4f14716fac40d53c3c322e8855c3825d40825845bbfd92"
+  },
+  {
+   "name": "树原木小",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 9216,
+   "triangles": 88,
+   "anims": [],
+   "description": "树原木小，88 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tree-log-small.glb",
+   "sha256": "5b416addc4cb01d9d6ad30ec282606a8fefb018043d3253d5e42c1e353aab3c8"
+  },
+  {
+   "name": "树原木",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 9180,
+   "triangles": 88,
+   "anims": [],
+   "description": "树原木，88 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tree-log.glb",
+   "sha256": "bd358e55e63a75bd54bea1e4b40ed362baa937ce8e503f2aa2370a5a1d9da11c"
+  },
+  {
+   "name": "树高",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 24672,
+   "triangles": 254,
+   "anims": [],
+   "description": "树高，254 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tree-tall.glb",
+   "sha256": "c4822d1c6fc127701b2f7958c3e97c779103d6beaa19925ba439c99092ccea4c"
+  },
+  {
+   "name": "树树干",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 6920,
+   "triangles": 52,
+   "anims": [],
+   "description": "树树干，52 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tree-trunk.glb",
+   "sha256": "4f833d091adbae0af77ab78783e4717b53a918c512c59e46612936ea42f22b8f"
+  },
+  {
+   "name": "树",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 22184,
+   "triangles": 226,
+   "anims": [],
+   "description": "树，226 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tree.glb",
+   "sha256": "7f8c2381a747882fc4fb534dcf803002f2cc925aa400f1328b24bd5576c3dca0"
+  },
+  {
+   "name": "工作台铁砧",
+   "kind": "3D家具模型",
+   "category": "家具",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 30084,
+   "triangles": 298,
+   "anims": [],
+   "description": "工作台铁砧，298 三角面。",
+   "tags": [
+    "3D家具模型",
+    "家具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/workbench-anvil.glb",
+   "sha256": "a6253df726c1eba7cbaddf7e31cd5a4adfac31309894bf647e4b803d9d75c275"
+  },
+  {
+   "name": "工作台磨盘",
+   "kind": "3D家具模型",
+   "category": "家具",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 24704,
+   "triangles": 232,
+   "anims": [],
+   "description": "工作台磨盘，232 三角面。",
+   "tags": [
+    "3D家具模型",
+    "家具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/workbench-grind.glb",
+   "sha256": "93aa1468ee12b16bd2a554e65eab2beebe7e14cf52ed5a35a9530c6123292773"
+  },
+  {
+   "name": "工作台",
+   "kind": "3D家具模型",
+   "category": "家具",
+   "sourceUrl": "https://kenney.nl/assets/survival",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 26104,
+   "triangles": 236,
+   "anims": [],
+   "description": "工作台，236 三角面。",
+   "tags": [
+    "3D家具模型",
+    "家具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/workbench.glb",
+   "sha256": "bf72d2d535fa29127e5078a6c4c2023a74fa5cd7d02d91ad550e897e088e1dc8"
+  }
+ ],
+ "count": 80
+}

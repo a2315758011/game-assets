@@ -1,0 +1,2186 @@
+{
+ "id": "kenney-modular-buildings",
+ "name": "Kenney 模块化建筑包",
+ "creator": "Kenney",
+ "source": "Kenney 模块化建筑包（Kenney 官方 CC0）",
+ "source_url": "https://kenney.nl/assets/modular-buildings",
+ "download_url": "https://kenney.nl/assets",
+ "license": "CC0 1.0 Universal",
+ "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "format": [
+  "GLB"
+ ],
+ "storage_mode": "official_cc0_glb",
+ "binary_imported": true,
+ "note": "墙体门窗屋顶全模块，自由盖房子的核心件。GLB 二进制镜像入库，逐项记录来源、许可、文件大小与 SHA-256。",
+ "description": "墙体门窗屋顶全模块，自由盖房子的核心件",
+ "tags": [
+  "建筑",
+  "机关",
+  "Kenney",
+  "CC0"
+ ],
+ "items": [
+  {
+   "name": "建筑方块",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 2848,
+   "triangles": 12,
+   "anims": [],
+   "description": "建筑方块，12 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-block.glb",
+   "sha256": "c289bc818d2b32fa0cce6cb4d75e162f759c2571b686206293fdc5a63571f65f"
+  },
+  {
+   "name": "建筑转角底部",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4460,
+   "triangles": 28,
+   "anims": [],
+   "description": "建筑转角底部，28 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-corner-bottom.glb",
+   "sha256": "62c472d29adab3ab87d0a3ff56846f772fdfd2654bfe8b32ad2692181c19ce8f"
+  },
+  {
+   "name": "建筑转角顶部",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 3064,
+   "triangles": 14,
+   "anims": [],
+   "description": "建筑转角顶部，14 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-corner-top.glb",
+   "sha256": "040fb2548f667e795a520dd7ab266c6dfb7a8dbb5b3db52d5d366b4f55cb3fb6"
+  },
+  {
+   "name": "建筑转角窗中层",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4396,
+   "triangles": 32,
+   "anims": [],
+   "description": "建筑转角窗中层，32 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-corner-window-middle.glb",
+   "sha256": "f891f11d67ce906269c1155ad5c6ea662a24b9244927a6e7a54e92977a7cf42f"
+  },
+  {
+   "name": "建筑转角窗窄",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4396,
+   "triangles": 32,
+   "anims": [],
+   "description": "建筑转角窗窄，32 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-corner-window-narrow.glb",
+   "sha256": "4acc251cddae18dc4cb969c2cf24b677eeba41a808d51b796327e0824bd71720"
+  },
+  {
+   "name": "建筑转角窗窗台",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 9180,
+   "triangles": 72,
+   "anims": [],
+   "description": "建筑转角窗窗台，72 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-corner-window-sill.glb",
+   "sha256": "5c6e26770ab2b8893a177b6af68dd0abe9585c93a3acf77c6c94f09242400e9c"
+  },
+  {
+   "name": "建筑转角窗顶部圆",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5308,
+   "triangles": 44,
+   "anims": [],
+   "description": "建筑转角窗顶部圆，44 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-corner-window-top-round.glb",
+   "sha256": "4fdf6ee3a437653fb886ebfcdd32c96d098f689cb5f398b9a1e9ee7e1ca5ed6c"
+  },
+  {
+   "name": "建筑转角窗顶部方",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4408,
+   "triangles": 32,
+   "anims": [],
+   "description": "建筑转角窗顶部方，32 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-corner-window-top-square.glb",
+   "sha256": "c483edcb4b49c2ee9aef7e420fae9520ea634b40aa4d1b2140b62b907e37055a"
+  },
+  {
+   "name": "建筑转角窗",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4376,
+   "triangles": 32,
+   "anims": [],
+   "description": "建筑转角窗，32 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-corner-window.glb",
+   "sha256": "c7f4e4507c44a0a8c236ce64278b8973382bb54fcb019f5a78e77c55eb33e64c"
+  },
+  {
+   "name": "建筑转角",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 3152,
+   "triangles": 16,
+   "anims": [],
+   "description": "建筑转角，16 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-corner.glb",
+   "sha256": "2afe63d13e10f072ff4be782c5ef1a44a5cda2062959d1901fd9272308da2d79"
+  },
+  {
+   "name": "建筑门窗窄",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5292,
+   "triangles": 44,
+   "anims": [],
+   "description": "建筑门窗窄，44 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-door-window-narrow.glb",
+   "sha256": "c152ae61d5afb73158d588f698bf2383463b29f9ebb947f97c8a756086db80cb"
+  },
+  {
+   "name": "建筑门窗",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5272,
+   "triangles": 44,
+   "anims": [],
+   "description": "建筑门窗，44 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-door-window.glb",
+   "sha256": "90a8cf6f5bf30420ef2e4065589ca462c93d34ecb05ae006f40c614701334b8e"
+  },
+  {
+   "name": "建筑门",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4048,
+   "triangles": 28,
+   "anims": [],
+   "description": "建筑门，28 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-door.glb",
+   "sha256": "a4f72c92f47e9a98896baedfdb95b5da97d5fd6e49ca56ccf9a79b39bd35b14d"
+  },
+  {
+   "name": "建筑边框门",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4668,
+   "triangles": 36,
+   "anims": [],
+   "description": "建筑边框门，36 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-edges-door.glb",
+   "sha256": "557a9ffc5584b6973afa5a0ac388558ec16dfd6fc6b61fb39198ebdeda306fbd"
+  },
+  {
+   "name": "建筑示例房屋A",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 28336,
+   "triangles": 312,
+   "anims": [],
+   "description": "建筑示例房屋A，312 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-sample-house-a.glb",
+   "sha256": "28fae63b748ee8610174092c1d648a2b913a0c5f1ba07426656571766c69b415"
+  },
+  {
+   "name": "建筑示例房屋B",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 33788,
+   "triangles": 374,
+   "anims": [],
+   "description": "建筑示例房屋B，374 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-sample-house-b.glb",
+   "sha256": "6c00dc5fcd4552dbad0ef5850265a7741ed20b943929df0a9cd2bdef92e34228"
+  },
+  {
+   "name": "建筑示例房屋C",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 31552,
+   "triangles": 322,
+   "anims": [],
+   "description": "建筑示例房屋C，322 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-sample-house-c.glb",
+   "sha256": "66e3c287792b84559af4c1de4cd42ca7ca3230c0a4f0bade5a92c42a3ef31f95"
+  },
+  {
+   "name": "建筑示例塔楼A",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 35256,
+   "triangles": 398,
+   "anims": [],
+   "description": "建筑示例塔楼A，398 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-sample-tower-a.glb",
+   "sha256": "e44adf48cbde19f84d579fbd492664e4b39e39f96cad234bbd6d5758f83f89a6"
+  },
+  {
+   "name": "建筑示例塔楼B",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 28904,
+   "triangles": 326,
+   "anims": [],
+   "description": "建筑示例塔楼B，326 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-sample-tower-b.glb",
+   "sha256": "b7360904ab4a6e26098b4ae6f761a6a98022c851faf04ea7760a0ef11328c704"
+  },
+  {
+   "name": "建筑示例塔楼C",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 33964,
+   "triangles": 384,
+   "anims": [],
+   "description": "建筑示例塔楼C，384 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-sample-tower-c.glb",
+   "sha256": "46c3f2133649fb92b5fb70768f8e409fb560797375be9453de8154d69e63b8f8"
+  },
+  {
+   "name": "建筑示例塔楼D",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 44856,
+   "triangles": 524,
+   "anims": [],
+   "description": "建筑示例塔楼D，524 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-sample-tower-d.glb",
+   "sha256": "7d9604a6890872e785da67135faf498ea27ad538f4dc2cceae45d761f3e9e8b7"
+  },
+  {
+   "name": "建筑台阶窄窗圆",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 12180,
+   "triangles": 130,
+   "anims": [],
+   "description": "建筑台阶窄窗圆，130 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-steps-narrow-windows-round.glb",
+   "sha256": "2c97ff6e100410af81a9aa5ec165c8a3422e9c8055d158cdd663d1656d55ab1b"
+  },
+  {
+   "name": "建筑台阶窄窗",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 10324,
+   "triangles": 106,
+   "anims": [],
+   "description": "建筑台阶窄窗，106 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-steps-narrow-windows.glb",
+   "sha256": "bdacc1186ddc8a60e87a5973dcfe220ae2e9ab26b4e7f1a9909784f8c8706898"
+  },
+  {
+   "name": "建筑台阶窄",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 7900,
+   "triangles": 74,
+   "anims": [],
+   "description": "建筑台阶窄，74 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-steps-narrow.glb",
+   "sha256": "bd1616dbb155bb26a5f6b34ab9563d944212dff9f631ce95d7f58f3a081ea83d"
+  },
+  {
+   "name": "建筑台阶宽",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 8512,
+   "triangles": 82,
+   "anims": [],
+   "description": "建筑台阶宽，82 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-steps-wide.glb",
+   "sha256": "b3c10bce5ead461125744fbc45fec24a2d57b3351bee017208895f5713143fcf"
+  },
+  {
+   "name": "建筑窗awnings",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 10912,
+   "triangles": 116,
+   "anims": [],
+   "description": "建筑窗awnings，116 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-window-awnings.glb",
+   "sha256": "04e5e97a6382342a0a7a534dd3ead72cc5794c77fd6565f5e28de3311630d22e"
+  },
+  {
+   "name": "建筑窗阳台",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 7512,
+   "triangles": 72,
+   "anims": [],
+   "description": "建筑窗阳台，72 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-window-balcony.glb",
+   "sha256": "35287369925027795dabbe83600342518b708daedcf53f92a57bed1f863d3c19"
+  },
+  {
+   "name": "建筑窗门窗圆",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 8320,
+   "triangles": 84,
+   "anims": [],
+   "description": "建筑窗门窗圆，84 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-window-door-window-round.glb",
+   "sha256": "70a73fc234b7a8d24addd235719b1c145629589ff0d41731cf1ca526cd20dfca"
+  },
+  {
+   "name": "建筑窗门窗",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 6496,
+   "triangles": 60,
+   "anims": [],
+   "description": "建筑窗门窗，60 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-window-door-window.glb",
+   "sha256": "68b0f43e02fc8ebaabf91a781354197f66b011b118f12bb19319078f5707f017"
+  },
+  {
+   "name": "建筑窗大左",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 3788,
+   "triangles": 24,
+   "anims": [],
+   "description": "建筑窗大左，24 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-window-large-left.glb",
+   "sha256": "9eff8f35e47d2a492f9e2714fb083d8a03e6d275c804fea691f6f87f053d4b67"
+  },
+  {
+   "name": "建筑窗大中层",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 3492,
+   "triangles": 20,
+   "anims": [],
+   "description": "建筑窗大中层，20 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-window-large-middle.glb",
+   "sha256": "056375d18bcdfe65d505eb7cc78fea04959f6bf8123907a4487bf22de7af997e"
+  },
+  {
+   "name": "建筑窗大右",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 3788,
+   "triangles": 24,
+   "anims": [],
+   "description": "建筑窗大右，24 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-window-large-right.glb",
+   "sha256": "51c5d2d085b12d15701e0a76555383e1e1e68ef6bd809b393f9c819300fb213f"
+  },
+  {
+   "name": "建筑窗大",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4072,
+   "triangles": 28,
+   "anims": [],
+   "description": "建筑窗大，28 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-window-large.glb",
+   "sha256": "906b92fe14e4c44b8c5c83d465b581994949ba59df4823e72feed9886526ad20"
+  },
+  {
+   "name": "建筑窗左窗台",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5096,
+   "triangles": 40,
+   "anims": [],
+   "description": "建筑窗左窗台，40 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-window-left-sill.glb",
+   "sha256": "45cdf315157e8425c07b83bac8dc003d9dd0607866eaa5d3acb06a37310e31ca"
+  },
+  {
+   "name": "建筑窗左",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4068,
+   "triangles": 28,
+   "anims": [],
+   "description": "建筑窗左，28 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-window-left.glb",
+   "sha256": "f5da4dfc53c0d3f155fd1d6e3dfd79db52bfc7f2857188eba52232ef7e3f45fb"
+  },
+  {
+   "name": "建筑窗右窗台",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 9032,
+   "triangles": 68,
+   "anims": [],
+   "description": "建筑窗右窗台，68 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-window-right-sill.glb",
+   "sha256": "177e63e4a213f6366a94536e541b6a38ab89c360361f0a4cffd13b5217694755"
+  },
+  {
+   "name": "建筑窗右",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4072,
+   "triangles": 28,
+   "anims": [],
+   "description": "建筑窗右，28 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-window-right.glb",
+   "sha256": "792ea026da1750343151d472ed295fac292ba30ab19ee5576137147060689a55"
+  },
+  {
+   "name": "建筑窗窗台",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5080,
+   "triangles": 40,
+   "anims": [],
+   "description": "建筑窗窗台，40 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-window-sill.glb",
+   "sha256": "da467306683bb1c57a46ebb8a29be5cfc269d1bdd616fa2fd986f2dc9fa5856a"
+  },
+  {
+   "name": "建筑窗宽窗台",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5116,
+   "triangles": 40,
+   "anims": [],
+   "description": "建筑窗宽窗台，40 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-window-wide-sill.glb",
+   "sha256": "452a8392ae41f2d84fa05a5a82879731864168d753970e4e535be72acc4035de"
+  },
+  {
+   "name": "建筑窗宽",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4068,
+   "triangles": 28,
+   "anims": [],
+   "description": "建筑窗宽，28 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-window-wide.glb",
+   "sha256": "4a4974404b5c7011445f8ab69d1f2772a7d6470e49acaee101c1dae7a6479f59"
+  },
+  {
+   "name": "建筑窗",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4052,
+   "triangles": 28,
+   "anims": [],
+   "description": "建筑窗，28 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-window.glb",
+   "sha256": "c79c30258bfd049d91f456092c0df05f1c7c5d32bac95497c97732a07830c56a"
+  },
+  {
+   "name": "建筑窗高中层",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5480,
+   "triangles": 44,
+   "anims": [],
+   "description": "建筑窗高中层，44 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-windows-high-middle.glb",
+   "sha256": "20c03741aea6f271fbe02d4efbaea6832da1a103cb55861976a2ff136b1fb588"
+  },
+  {
+   "name": "建筑窗高顶部圆",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 7112,
+   "triangles": 68,
+   "anims": [],
+   "description": "建筑窗高顶部圆，68 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-windows-high-top-round.glb",
+   "sha256": "1ca1d414dbedd544a429c197ea9ebe59fdfe407a504aa0bee0a79fd29a79420e"
+  },
+  {
+   "name": "建筑窗高顶部方",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5308,
+   "triangles": 44,
+   "anims": [],
+   "description": "建筑窗高顶部方，44 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-windows-high-top-square.glb",
+   "sha256": "6f2c72675569b40881718a6efdc40b8ae45a1813c3455c736a0000882a00bf86"
+  },
+  {
+   "name": "建筑窗圆",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 7084,
+   "triangles": 68,
+   "anims": [],
+   "description": "建筑窗圆，68 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-windows-round.glb",
+   "sha256": "06e60785f8ad6b562bac71c92a12adbdaa6fc25a1b80b590152bb71ea1ff2e64"
+  },
+  {
+   "name": "建筑窗窗台圆",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 9128,
+   "triangles": 92,
+   "anims": [],
+   "description": "建筑窗窗台圆，92 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-windows-sills-round.glb",
+   "sha256": "f7f1e8b4269afbe5ee750295d791fc0871c722e5f8a6793c72cf56d4ea18670c"
+  },
+  {
+   "name": "建筑窗窗台",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 7292,
+   "triangles": 68,
+   "anims": [],
+   "description": "建筑窗窗台，68 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-windows-sills.glb",
+   "sha256": "dcededd1d7a07758ea0913bcfc16b5de1ec50e3db2563924862205289ad20413"
+  },
+  {
+   "name": "建筑窗",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5260,
+   "triangles": 44,
+   "anims": [],
+   "description": "建筑窗，44 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/building-windows.glb",
+   "sha256": "08a65ac609c1b81035d9d72f2bee022b4586b7952d20d53f888013d6161cb608"
+  },
+  {
+   "name": "装饰件空调A",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 6560,
+   "triangles": 60,
+   "anims": [],
+   "description": "装饰件空调A，60 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/detail-ac-a.glb",
+   "sha256": "9301b6dd4a25a49225c375964b70280398d67ae33cf6a9733d4ded2fc965770d"
+  },
+  {
+   "name": "装饰件空调B",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 8956,
+   "triangles": 84,
+   "anims": [],
+   "description": "装饰件空调B，84 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/detail-ac-b.glb",
+   "sha256": "d18769b363be1c858aeaf0b7921788f6ff211c61162c9c7e43ed9708d13f09e4"
+  },
+  {
+   "name": "门棕玻璃",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4072,
+   "triangles": 28,
+   "anims": [],
+   "description": "门棕玻璃，28 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/door-brown-glass.glb",
+   "sha256": "0aba787bb7c0d59a0d76b107226c0be2a534d501dd6483d91213c6e09ec57f95"
+  },
+  {
+   "name": "门棕窗",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4076,
+   "triangles": 28,
+   "anims": [],
+   "description": "门棕窗，28 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/door-brown-window.glb",
+   "sha256": "47f270606049b8b3790c0009186497899a16d73ad578171664fcc1d7d7dbd669"
+  },
+  {
+   "name": "门棕",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4072,
+   "triangles": 28,
+   "anims": [],
+   "description": "门棕，28 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/door-brown.glb",
+   "sha256": "05d107b6443dd210c451ae176db2fb2cc0f1c1729259aea7fbd26e89b6d769e0"
+  },
+  {
+   "name": "门白玻璃",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4092,
+   "triangles": 28,
+   "anims": [],
+   "description": "门白玻璃，28 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/door-white-glass.glb",
+   "sha256": "e7f21a2a54519714f7149b0616fbc1534d09e5bb24bc740b4f5f3cdff6d36e2b"
+  },
+  {
+   "name": "门白窗",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4092,
+   "triangles": 28,
+   "anims": [],
+   "description": "门白窗，28 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/door-white-window.glb",
+   "sha256": "dc465c78d70faac302bfba0b52a1289aa89b9a7ba78c96770b86c53e92a82b41"
+  },
+  {
+   "name": "门白",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4056,
+   "triangles": 28,
+   "anims": [],
+   "description": "门白，28 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/door-white.glb",
+   "sha256": "da55684ad9213adde6f1c01d4e1667ca538eec11507846c465eb7013d34c45b5"
+  },
+  {
+   "name": "屋顶平雨棚A",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4452,
+   "triangles": 28,
+   "anims": [],
+   "description": "屋顶平雨棚A，28 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-flat-awning-a.glb",
+   "sha256": "9fd940215f252ea982ad3df9301b46e4f1d1a8802779830df2e9780d658b9858"
+  },
+  {
+   "name": "屋顶平雨棚B",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 3852,
+   "triangles": 20,
+   "anims": [],
+   "description": "屋顶平雨棚B，20 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-flat-awning-b.glb",
+   "sha256": "c0b6f7776ea76bfa84fa5d1e2bca8895da929ee04d4adca5521ae2ebd101377d"
+  },
+  {
+   "name": "屋顶平雨棚C",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 7044,
+   "triangles": 56,
+   "anims": [],
+   "description": "屋顶平雨棚C，56 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-flat-awning-c.glb",
+   "sha256": "5586828be99383fb06305fcb0aceb01b1696dd2fc35f130603b27b6f9878d05a"
+  },
+  {
+   "name": "屋顶平边条中央转角",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4716,
+   "triangles": 36,
+   "anims": [],
+   "description": "屋顶平边条中央转角，36 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-flat-border-center-corner.glb",
+   "sha256": "054d5c810a8bc196ccbbe8d71e3458eae0a8c97a0d0fcaf78ff80a72f5fdb397"
+  },
+  {
+   "name": "屋顶平边条中央",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4092,
+   "triangles": 28,
+   "anims": [],
+   "description": "屋顶平边条中央，28 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-flat-border-center.glb",
+   "sha256": "13c21fea32027df0746d9d7429b47a342d4fca7fc3daeee921c7611759947dfa"
+  },
+  {
+   "name": "屋顶平边条转角斜通道",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5344,
+   "triangles": 44,
+   "anims": [],
+   "description": "屋顶平边条转角斜通道，44 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-flat-border-corner-slanted-passage.glb",
+   "sha256": "0ac63e39c1b14f2fa70b7a2edd3904dc4170c80551f287cad170982482cdc607"
+  },
+  {
+   "name": "屋顶平边条转角斜",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4416,
+   "triangles": 32,
+   "anims": [],
+   "description": "屋顶平边条转角斜，32 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-flat-border-corner-slanted.glb",
+   "sha256": "0c92d142424a23f3ac1ae7b715d2abf63e6c79f84864f2e4d0d13efd4d5d56e6"
+  },
+  {
+   "name": "屋顶平边条转角",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 3792,
+   "triangles": 24,
+   "anims": [],
+   "description": "屋顶平边条转角，24 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-flat-border-corner.glb",
+   "sha256": "da32f11eab7e5b3d996888402486e82f19b8c928a75f3bfb975a72c3078ccaa7"
+  },
+  {
+   "name": "屋顶平边条末端",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4084,
+   "triangles": 28,
+   "anims": [],
+   "description": "屋顶平边条末端，28 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-flat-border-end.glb",
+   "sha256": "6acf17c4107955f9cc8c772d355cc87d59cf21e618be4dbeba91cd328d17f5c2"
+  },
+  {
+   "name": "屋顶平边条侧",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 3484,
+   "triangles": 20,
+   "anims": [],
+   "description": "屋顶平边条侧，20 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-flat-border-side.glb",
+   "sha256": "de11c932dce59ad7ba9f4df205216b40a65a13b6350cfb61e4a907447e359e7e"
+  },
+  {
+   "name": "屋顶平边条直",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4096,
+   "triangles": 28,
+   "anims": [],
+   "description": "屋顶平边条直，28 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-flat-border-straight.glb",
+   "sha256": "4360bb7e57ca38b405e51c7016941ec145b83d471a3b60435b6e8ce293dc3fae"
+  },
+  {
+   "name": "屋顶平中央",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 2868,
+   "triangles": 12,
+   "anims": [],
+   "description": "屋顶平中央，12 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-flat-center.glb",
+   "sha256": "e785aa9eec03c3720e97dd9046b2c567600dca1ab588c118e4f5ef138dc2d889"
+  },
+  {
+   "name": "屋顶平转角高",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 3184,
+   "triangles": 16,
+   "anims": [],
+   "description": "屋顶平转角高，16 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-flat-corner-high.glb",
+   "sha256": "0e893e58cf0f32c3cc3b55852e4eefee25a5edaaf0a4118d31ac1b6ecb639f6a"
+  },
+  {
+   "name": "屋顶平转角",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 3168,
+   "triangles": 16,
+   "anims": [],
+   "description": "屋顶平转角，16 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-flat-corner.glb",
+   "sha256": "92e74059d5c729992a7246a9fb6cd140af31e63a3a8471a60575c3b1f4c0c8e4"
+  },
+  {
+   "name": "屋顶平装饰件A",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 6892,
+   "triangles": 50,
+   "anims": [],
+   "description": "屋顶平装饰件A，50 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-flat-detail-a.glb",
+   "sha256": "c7b91e7b2bbe6e63e03aedd15d038d78ed55cf16582d1f811366e5e4732c2fd1"
+  },
+  {
+   "name": "屋顶平装饰件B",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5676,
+   "triangles": 48,
+   "anims": [],
+   "description": "屋顶平装饰件B，48 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-flat-detail-b.glb",
+   "sha256": "10e3db8ad130f4d236e6d19507331f7f283d4fce82bdaa8b503fa74c2a98a963"
+  },
+  {
+   "name": "屋顶平装饰件C",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5124,
+   "triangles": 34,
+   "anims": [],
+   "description": "屋顶平装饰件C，34 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-flat-detail-c.glb",
+   "sha256": "3224118bd375b6cc54344a4a78b5b1e7166c1df1316da962cac5bd1b2481dc7c"
+  },
+  {
+   "name": "屋顶平装饰件D",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 6148,
+   "triangles": 44,
+   "anims": [],
+   "description": "屋顶平装饰件D，44 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-flat-detail-d.glb",
+   "sha256": "de2bd3691c5cdfceb8d991d87a57ca565822457ac6bd116b60c9adca285b3c95"
+  },
+  {
+   "name": "屋顶平顶部",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4212,
+   "triangles": 28,
+   "anims": [],
+   "description": "屋顶平顶部，28 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-flat-top.glb",
+   "sha256": "bba09a68499585628abe5c117ff0300ec79189c38036612aa1d3a22b69e9fd5c"
+  },
+  {
+   "name": "屋顶人字转角",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 3548,
+   "triangles": 18,
+   "anims": [],
+   "description": "屋顶人字转角，18 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-gable-corner.glb",
+   "sha256": "1c8bdaed97c920ad07d0ca7b31e0d9f29048c84e35eb984d50f58e8e09bec7fe"
+  },
+  {
+   "name": "屋顶人字末端",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 3452,
+   "triangles": 16,
+   "anims": [],
+   "description": "屋顶人字末端，16 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-gable-end.glb",
+   "sha256": "b68db641f6bf36e9ced4fe00e92dc711e6b3edbc9cb85881f918a6af66ef8a28"
+  },
+  {
+   "name": "屋顶人字",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 3624,
+   "triangles": 20,
+   "anims": [],
+   "description": "屋顶人字，20 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-gable.glb",
+   "sha256": "46c82911f18f6f6c65a5f814538626477321fc97c9eaf2d4549628c890f87dde"
+  },
+  {
+   "name": "屋顶斜转角A",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4688,
+   "triangles": 32,
+   "anims": [],
+   "description": "屋顶斜转角A，32 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-slanted-corner-a.glb",
+   "sha256": "8aef6d4ee6dc6c8c9e5d9f631f99184d48185cc3dc02fb40841730b94f489b80"
+  },
+  {
+   "name": "屋顶斜转角B",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4288,
+   "triangles": 26,
+   "anims": [],
+   "description": "屋顶斜转角B，26 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-slanted-corner-b.glb",
+   "sha256": "6d898e694bc230b16de71f4a43f5d1269f8324e03ffe723775ec5944873f104d"
+  },
+  {
+   "name": "屋顶斜转角C",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 3992,
+   "triangles": 24,
+   "anims": [],
+   "description": "屋顶斜转角C，24 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-slanted-corner-c.glb",
+   "sha256": "8a585f96e9766e07a0cfc0b2efd2219dd2ab6b7c48999f64f01d1245b73f7cf8"
+  },
+  {
+   "name": "屋顶斜转角inner",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 3428,
+   "triangles": 18,
+   "anims": [],
+   "description": "屋顶斜转角inner，18 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-slanted-corner-inner.glb",
+   "sha256": "bc13aa72d027c149f9b526bb35ef79a8737db6a05e15ad7222fc679fb0676cf6"
+  },
+  {
+   "name": "屋顶斜装饰件",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5120,
+   "triangles": 42,
+   "anims": [],
+   "description": "屋顶斜装饰件，42 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-slanted-detail.glb",
+   "sha256": "ae18dec5a179505a03902c068e1f1d4e4882e2f4bce6df9cba2ee2bf22d72ed0"
+  },
+  {
+   "name": "屋顶斜平",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 2872,
+   "triangles": 12,
+   "anims": [],
+   "description": "屋顶斜平，12 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-slanted-flat.glb",
+   "sha256": "b979c64f35a5f036a8764c2468cd14c765ece83d50e34f9d2bc1a166957eb994"
+  },
+  {
+   "name": "屋顶斜窗",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 9080,
+   "triangles": 80,
+   "anims": [],
+   "description": "屋顶斜窗，80 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-slanted-window.glb",
+   "sha256": "53c02f27ad166d96ca93cac0e61e52f9305290f2d14a9a87ad4803ea01a4386c"
+  },
+  {
+   "name": "屋顶斜",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4104,
+   "triangles": 28,
+   "anims": [],
+   "description": "屋顶斜，28 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/roof-slanted.glb",
+   "sha256": "18a4bc25e2e411ed7236ae8000eb211194b59e04f6823b3f41f0a2f891610ccc"
+  },
+  {
+   "name": "窗棕精细",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4324,
+   "triangles": 34,
+   "anims": [],
+   "description": "窗棕精细，34 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/window-brown-detailed.glb",
+   "sha256": "84d1aec5f074a08609eb46b2f064b19c5c8949a19fbe2ec7915665376111b6f2"
+  },
+  {
+   "name": "窗棕大",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4504,
+   "triangles": 40,
+   "anims": [],
+   "description": "窗棕大，40 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/window-brown-large.glb",
+   "sha256": "67aa7208b5f237bfe80ecabd52f7076347e2d8f2ad17bed6b0900d3934acf9cf"
+  },
+  {
+   "name": "窗棕窄",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 7344,
+   "triangles": 80,
+   "anims": [],
+   "description": "窗棕窄，80 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/window-brown-narrow.glb",
+   "sha256": "9836a755654b65e85cf50e05abfa387049a9b44d9f82d84f0eb6ec13f1ab4063"
+  },
+  {
+   "name": "窗棕圆low",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5948,
+   "triangles": 56,
+   "anims": [],
+   "description": "窗棕圆low，56 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/window-brown-round-low.glb",
+   "sha256": "9c92630c3ce291af3ad1ef5213a302000895d4efb9ce9da45616886a92444163"
+  },
+  {
+   "name": "窗棕圆中层",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4116,
+   "triangles": 24,
+   "anims": [],
+   "description": "窗棕圆中层，24 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/window-brown-round-middle.glb",
+   "sha256": "4ec68aff73cef6e5b7ed83a424bf35858641e4fc4362363a6a5db128d1c875e5"
+  },
+  {
+   "name": "窗棕圆窄",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5940,
+   "triangles": 56,
+   "anims": [],
+   "description": "窗棕圆窄，56 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/window-brown-round-narrow.glb",
+   "sha256": "1072527a9367b015f0308720d94efab2d543740fe2632e4000c311ac52df0358"
+  },
+  {
+   "name": "窗棕圆顶部",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5916,
+   "triangles": 52,
+   "anims": [],
+   "description": "窗棕圆顶部，52 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/window-brown-round-top.glb",
+   "sha256": "7c93b9632031dd5d11f7bdb8fcde8997f59317b84d4189ed18f2908bcd96053e"
+  },
+  {
+   "name": "窗棕圆宽",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5932,
+   "triangles": 56,
+   "anims": [],
+   "description": "窗棕圆宽，56 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/window-brown-round-wide.glb",
+   "sha256": "eccb7b9e4fb1a4113eae9b2a67b2e8172d0f9eb60731b74ed32709d654f1d6d7"
+  },
+  {
+   "name": "窗棕高",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 7320,
+   "triangles": 80,
+   "anims": [],
+   "description": "窗棕高，80 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/window-brown-tall.glb",
+   "sha256": "57435424a52d092346b3428712727bbff23101f83cb47c7942adadf8ab722b11"
+  },
+  {
+   "name": "窗棕宽",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4516,
+   "triangles": 40,
+   "anims": [],
+   "description": "窗棕宽，40 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/window-brown-wide.glb",
+   "sha256": "b7e764d76093277316740b15d903491907e224f437abc24a00511c8cf9ef0403"
+  },
+  {
+   "name": "窗棕",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 7320,
+   "triangles": 80,
+   "anims": [],
+   "description": "窗棕，80 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/window-brown.glb",
+   "sha256": "d0f6de0dae3e8e66c981fa89f970242562ded3e150599286b140ec5e8a5f75bd"
+  },
+  {
+   "name": "窗白精细",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4324,
+   "triangles": 34,
+   "anims": [],
+   "description": "窗白精细，34 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/window-white-detailed.glb",
+   "sha256": "0669529ff365456d090dbb524947486c7c85f1a152134d4ff2f5e0eae849eac5"
+  },
+  {
+   "name": "窗白大",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4504,
+   "triangles": 40,
+   "anims": [],
+   "description": "窗白大，40 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/window-white-large.glb",
+   "sha256": "9a2aeb9bd2e61bb6199bf8419c2a1b40f7c89032f5788bd800e30afdee0d9cfb"
+  },
+  {
+   "name": "窗白窄",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4524,
+   "triangles": 40,
+   "anims": [],
+   "description": "窗白窄，40 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/window-white-narrow.glb",
+   "sha256": "72e1b49a229c034b05a5ae469bc98bc06050ab1bac8476e72bcffdd10c78e5a6"
+  },
+  {
+   "name": "窗白圆low",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5928,
+   "triangles": 56,
+   "anims": [],
+   "description": "窗白圆low，56 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/window-white-round-low.glb",
+   "sha256": "20348c98f1a4f9198b8ab57ed14361dee7392b7a8114a0aafe3d81c5b363f8ff"
+  },
+  {
+   "name": "窗白圆中层",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4116,
+   "triangles": 24,
+   "anims": [],
+   "description": "窗白圆中层，24 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/window-white-round-middle.glb",
+   "sha256": "69eb24ac5039b96cff160b0eccbeb263855652b84ffb705712404c24342e22c6"
+  },
+  {
+   "name": "窗白圆窄",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5940,
+   "triangles": 56,
+   "anims": [],
+   "description": "窗白圆窄，56 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/window-white-round-narrow.glb",
+   "sha256": "2acfa0e0e8755405fe453e06474414e3592c2a423b4ec945aeba14445f38e696"
+  },
+  {
+   "name": "窗白圆顶部",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5916,
+   "triangles": 52,
+   "anims": [],
+   "description": "窗白圆顶部，52 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/window-white-round-top.glb",
+   "sha256": "0c1764efacecdfbd6d01e03724b5c9b0e18fb23e017bfa7ca7c6b243e401a650"
+  },
+  {
+   "name": "窗白圆宽",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5932,
+   "triangles": 56,
+   "anims": [],
+   "description": "窗白圆宽，56 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/window-white-round-wide.glb",
+   "sha256": "ff7071e1ecc11ce05c5c90cd43a7f1279843ef4e5bd22c8d09403fdea16defa3"
+  },
+  {
+   "name": "窗白高",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4504,
+   "triangles": 40,
+   "anims": [],
+   "description": "窗白高，40 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/window-white-tall.glb",
+   "sha256": "63acf228cfd610f7bdfaac82a0499467ec2492ac6dfcde4ad8d069fe703c7fdc"
+  },
+  {
+   "name": "窗白宽",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4532,
+   "triangles": 40,
+   "anims": [],
+   "description": "窗白宽，40 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/window-white-wide.glb",
+   "sha256": "f63dc64f1dfcabaedcc655aaf586ede2bf5e3e1b19d355b20428ef3aefb1c382"
+  },
+  {
+   "name": "窗白",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-buildings",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 4504,
+   "triangles": 40,
+   "anims": [],
+   "description": "窗白，40 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/window-white.glb",
+   "sha256": "2bb5161351c1660fc619af68d2ef5db9b2c4296a991ba1d2ef882cd3bda08a62"
+  }
+ ],
+ "count": 108
+}

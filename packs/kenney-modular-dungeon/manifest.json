@@ -1,0 +1,814 @@
+{
+ "id": "kenney-modular-dungeon",
+ "name": "Kenney 模块化地牢包",
+ "creator": "Kenney",
+ "source": "Kenney 模块化地牢包（Kenney 官方 CC0）",
+ "source_url": "https://kenney.nl/assets/modular-dungeon",
+ "download_url": "https://kenney.nl/assets",
+ "license": "CC0 1.0 Universal",
+ "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "format": [
+  "GLB"
+ ],
+ "storage_mode": "official_cc0_glb",
+ "binary_imported": true,
+ "note": "走廊房间墙体与闸门。GLB 二进制镜像入库，逐项记录来源、许可、文件大小与 SHA-256。",
+ "description": "走廊房间墙体与闸门",
+ "tags": [
+  "建筑",
+  "机关",
+  "Kenney",
+  "CC0"
+ ],
+ "items": [
+  {
+   "name": "走廊转角",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 80616,
+   "triangles": 858,
+   "anims": [],
+   "description": "走廊转角，858 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/corridor-corner.glb",
+   "sha256": "9c8efc6da00f45f1bb9986e596bea9bec5433d776bfd440e315f1f14570edfe8"
+  },
+  {
+   "name": "走廊末端",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 126740,
+   "triangles": 1348,
+   "anims": [],
+   "description": "走廊末端，1348 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/corridor-end.glb",
+   "sha256": "aa0cc13ebf45c7d3af0c072f53bf74c9fc1d8b4eec949484bc7ce551615bff66"
+  },
+  {
+   "name": "走廊十字口",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 35028,
+   "triangles": 340,
+   "anims": [],
+   "description": "走廊十字口，340 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/corridor-intersection.glb",
+   "sha256": "8391b37a520da2e81ba00f9992f74eb338d4b93263ef180b895508b7096edce8"
+  },
+  {
+   "name": "走廊丁字口",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 60144,
+   "triangles": 620,
+   "anims": [],
+   "description": "走廊丁字口，620 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/corridor-junction.glb",
+   "sha256": "024813c67150354bae6fa9dceb618eae00c918461d38a3e8f2e5d5241df600e7"
+  },
+  {
+   "name": "走廊过渡",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 236320,
+   "triangles": 2524,
+   "anims": [],
+   "description": "走廊过渡，2524 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/corridor-transition.glb",
+   "sha256": "b8628cee5af8ea7ea89024ee5e0eb30c91b217680daed8188e0cb7babb27ab8f"
+  },
+  {
+   "name": "走廊宽转角",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 164848,
+   "triangles": 1766,
+   "anims": [],
+   "description": "走廊宽转角，1766 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/corridor-wide-corner.glb",
+   "sha256": "c1613a016eb107379c51c75ae7ced7e5244b27d7904910981584ce73f78a6db1"
+  },
+  {
+   "name": "走廊宽末端",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 327232,
+   "triangles": 3514,
+   "anims": [],
+   "description": "走廊宽末端，3514 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/corridor-wide-end.glb",
+   "sha256": "ecaef7f049d790a14da8ec6169afd9f81e12e5c9f3629429e07790a998cc197c"
+  },
+  {
+   "name": "走廊宽十字口",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 36236,
+   "triangles": 352,
+   "anims": [],
+   "description": "走廊宽十字口，352 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/corridor-wide-intersection.glb",
+   "sha256": "258d31b3658fb3015b50be9169259e3c1f4ee4fa0d8b68ed937e8bc7664a461a"
+  },
+  {
+   "name": "走廊宽丁字口",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 127796,
+   "triangles": 1350,
+   "anims": [],
+   "description": "走廊宽丁字口，1350 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/corridor-wide-junction.glb",
+   "sha256": "a1653befb7ae2fe7c99fdb9ec600930be04c0c5e1fd8c0d112ddaf3c9c4aa6f9"
+  },
+  {
+   "name": "走廊宽",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 219188,
+   "triangles": 2348,
+   "anims": [],
+   "description": "走廊宽，2348 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/corridor-wide.glb",
+   "sha256": "0a24c93238ebd1178c522e5effc7f0bfc1963133f2d50635a84c2465d5dd0f43"
+  },
+  {
+   "name": "走廊",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 85104,
+   "triangles": 900,
+   "anims": [],
+   "description": "走廊，900 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/corridor.glb",
+   "sha256": "e70f61e46cdfcea4b52e722abdbbdc5cf727461660ccd8556ad4b7a39a5997d5"
+  },
+  {
+   "name": "大门门窗",
+   "kind": "3D机关模型",
+   "category": "机关",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 95080,
+   "triangles": 1048,
+   "anims": [
+    "open",
+    "close",
+    "open-and-close"
+   ],
+   "description": "大门门窗，3 段动画，1048 三角面。",
+   "tags": [
+    "3D机关模型",
+    "机关",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/gate-door-window.glb",
+   "sha256": "9fca8b1307efae4c4305c646ab61c1532c06ad389e011de604d58a49912642db"
+  },
+  {
+   "name": "大门门",
+   "kind": "3D机关模型",
+   "category": "机关",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 90640,
+   "triangles": 984,
+   "anims": [
+    "open",
+    "close",
+    "open-and-close"
+   ],
+   "description": "大门门，3 段动画，984 三角面。",
+   "tags": [
+    "3D机关模型",
+    "机关",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/gate-door.glb",
+   "sha256": "902ac6617d56143799aa2ca73d1113838cb09a9ebc7cbd7c7eeb785504099fd8"
+  },
+  {
+   "name": "大门金属栅格",
+   "kind": "3D机关模型",
+   "category": "机关",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 68172,
+   "triangles": 720,
+   "anims": [],
+   "description": "大门金属栅格，720 三角面。",
+   "tags": [
+    "3D机关模型",
+    "机关",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/gate-metal-bars.glb",
+   "sha256": "e3a2228906e1601c6d4fbb53d615f03541094177a624168e77b1ab0220e081f4"
+  },
+  {
+   "name": "大门",
+   "kind": "3D机关模型",
+   "category": "机关",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 53804,
+   "triangles": 592,
+   "anims": [],
+   "description": "大门，592 三角面。",
+   "tags": [
+    "3D机关模型",
+    "机关",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/gate.glb",
+   "sha256": "491c9e9980751cf4fee75e3cfc4390075402c0070962ff1d33fe98138ea289c9"
+  },
+  {
+   "name": "房间转角",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 437160,
+   "triangles": 4718,
+   "anims": [],
+   "description": "房间转角，4718 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/room-corner.glb",
+   "sha256": "2141c0636c857a62b040063adbeef9aba86d1271245a2a83f89ed4ca8f942b98"
+  },
+  {
+   "name": "房间大变体",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 875848,
+   "triangles": 9304,
+   "anims": [],
+   "description": "房间大变体，9304 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/room-large-variation.glb",
+   "sha256": "824d58bbc23ab56f4588dbc8d3f89ec91a4d53dfbb75104fe70b37aa3e7540a8"
+  },
+  {
+   "name": "房间大",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 921468,
+   "triangles": 9776,
+   "anims": [],
+   "description": "房间大，9776 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/room-large.glb",
+   "sha256": "07873ae13a1ddbc0e067fb91a792c1fd4f26f876e73d415502e558baec40023d"
+  },
+  {
+   "name": "房间小变体",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 421372,
+   "triangles": 4464,
+   "anims": [],
+   "description": "房间小变体，4464 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/room-small-variation.glb",
+   "sha256": "19069719157fef9d3a24c8176767cd8de9fe5efc3534d6aa7e6967955b142c86"
+  },
+  {
+   "name": "房间小",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 412996,
+   "triangles": 4388,
+   "anims": [],
+   "description": "房间小，4388 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/room-small.glb",
+   "sha256": "a7e74a5f2c91ce0503190bcda140259545478d7c80f60243d2c13a897e01af20"
+  },
+  {
+   "name": "房间宽变体",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 827716,
+   "triangles": 8864,
+   "anims": [],
+   "description": "房间宽变体，8864 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/room-wide-variation.glb",
+   "sha256": "c64720b297c4847746f720dd928cc5b70b11ff45c817e39e9d067f18198d9510"
+  },
+  {
+   "name": "房间宽",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 684096,
+   "triangles": 7268,
+   "anims": [],
+   "description": "房间宽，7268 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/room-wide.glb",
+   "sha256": "8b953028a4254ea4e342768cb561e01a02ca7ec5d0b752d3cabf83347de413b0"
+  },
+  {
+   "name": "楼梯宽",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 280952,
+   "triangles": 3194,
+   "anims": [],
+   "description": "楼梯宽，3194 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/stairs-wide.glb",
+   "sha256": "f620cd90dbd6bbb6c6667d6529d5ded2c26205470b1580163b0c52e2410c2640"
+  },
+  {
+   "name": "楼梯",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 271196,
+   "triangles": 3074,
+   "anims": [],
+   "description": "楼梯，3074 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/stairs.glb",
+   "sha256": "1110a2578cc74e4954901cf688b184a191d34bd8eebcb15215a0efc5e9ca50c1"
+  },
+  {
+   "name": "模板转角",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 72396,
+   "triangles": 774,
+   "anims": [],
+   "description": "模板转角，774 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/template-corner.glb",
+   "sha256": "9b91d52743f284704b15aaa68b2bb2a7041bcd968d2dfd3617ed107f1db235d2"
+  },
+  {
+   "name": "模板装饰件",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 18216,
+   "triangles": 176,
+   "anims": [],
+   "description": "模板装饰件，176 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/template-detail.glb",
+   "sha256": "1e996e74b9e841418009c9292a8247dc6413588bbdcdf298b7f2666be73b6a68"
+  },
+  {
+   "name": "模板地板大",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 50396,
+   "triangles": 492,
+   "anims": [],
+   "description": "模板地板大，492 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/template-floor-big.glb",
+   "sha256": "01fa0798d42dbbd7536750de3e33b4ee9acb74eca6523d54d456e884ed1c81da"
+  },
+  {
+   "name": "模板地板装饰件A",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 22668,
+   "triangles": 204,
+   "anims": [],
+   "description": "模板地板装饰件A，204 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/template-floor-detail-a.glb",
+   "sha256": "403a357e1d59760f171d9def9db4ff01859372bde885dad2322e1519dafa4351"
+  },
+  {
+   "name": "模板地板装饰件",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 22664,
+   "triangles": 204,
+   "anims": [],
+   "description": "模板地板装饰件，204 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/template-floor-detail.glb",
+   "sha256": "0acd25cbb92a565ad9559c47a3c60dcf6a22ee05ad6dcad2e5b2bf32de63d84d"
+  },
+  {
+   "name": "模板地板层洞",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 41092,
+   "triangles": 384,
+   "anims": [],
+   "description": "模板地板层洞，384 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/template-floor-layer-hole.glb",
+   "sha256": "e1f1f7338d3b7aae87cfd97301d04bb3d22b5300680141b072d12a11e64062dc"
+  },
+  {
+   "name": "模板地板层抬高",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 33704,
+   "triangles": 312,
+   "anims": [],
+   "description": "模板地板层抬高，312 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/template-floor-layer-raised.glb",
+   "sha256": "7fc682e72dce4eb16e524d0af577f1ccdc0c4681f309fc5f450dd80e4676a9bc"
+  },
+  {
+   "name": "模板地板层",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 18992,
+   "triangles": 168,
+   "anims": [],
+   "description": "模板地板层，168 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/template-floor-layer.glb",
+   "sha256": "384d960dc5c79fd6b966cce37a246177dfd7b40c6131a98a19ee1553497da643"
+  },
+  {
+   "name": "模板地板",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 2052,
+   "triangles": 4,
+   "anims": [],
+   "description": "模板地板，4 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/template-floor.glb",
+   "sha256": "2499e536e31a15ed29da17f1c8ae500c274fb169c993edb39f4072e486dadc41"
+  },
+  {
+   "name": "模板墙转角",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 9688,
+   "triangles": 84,
+   "anims": [],
+   "description": "模板墙转角，84 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/template-wall-corner.glb",
+   "sha256": "fbccb15028552ba779cd765b5d41ea328f3b4a5e2c61be11fda5de87b1b81f9d"
+  },
+  {
+   "name": "模板墙装饰件A",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 58744,
+   "triangles": 614,
+   "anims": [],
+   "description": "模板墙装饰件A，614 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/template-wall-detail-a.glb",
+   "sha256": "441384f33790b7a6fe3caddc8c4637c3a58a0f7ed6015be1011704353b2e4886"
+  },
+  {
+   "name": "模板墙半",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 27220,
+   "triangles": 276,
+   "anims": [],
+   "description": "模板墙半，276 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/template-wall-half.glb",
+   "sha256": "69b0cabe772ca9fb88545ef21e303e434a57cde2fb3bd2373627136534168c56"
+  },
+  {
+   "name": "模板墙楼梯",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 15376,
+   "triangles": 170,
+   "anims": [],
+   "description": "模板墙楼梯，170 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/template-wall-stairs.glb",
+   "sha256": "c62afcc130d896836e454cc42320372b8d047cc568c32f5401bcc585b5ff1032"
+  },
+  {
+   "name": "模板墙顶部",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 27600,
+   "triangles": 330,
+   "anims": [],
+   "description": "模板墙顶部，330 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/template-wall-top.glb",
+   "sha256": "253fbea03d92a52c895ab731194ac011c65a2a2d1d53b62b8586723024acd8f7"
+  },
+  {
+   "name": "模板墙",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/modular-dungeon",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 43216,
+   "triangles": 448,
+   "anims": [],
+   "description": "模板墙，448 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/template-wall.glb",
+   "sha256": "58a34df2429968d82b45f0666ed1371cdcaa1e42468c1d4697c04bff47e9fbe5"
+  }
+ ],
+ "count": 39
+}

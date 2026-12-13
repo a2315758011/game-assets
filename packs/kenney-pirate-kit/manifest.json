@@ -1,0 +1,1470 @@
+{
+ "id": "kenney-pirate-kit",
+ "name": "Kenney 海盗包",
+ "creator": "Kenney",
+ "source": "Kenney 海盗包（Kenney 官方 CC0）",
+ "source_url": "https://kenney.nl/assets/pirate",
+ "download_url": "https://kenney.nl/assets",
+ "license": "CC0 1.0 Universal",
+ "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "format": [
+  "GLB"
+ ],
+ "storage_mode": "official_cc0_glb",
+ "binary_imported": true,
+ "note": "大炮城墙瞭望塔与船只。GLB 二进制镜像入库，逐项记录来源、许可、文件大小与 SHA-256。",
+ "description": "大炮城墙瞭望塔与船只",
+ "tags": [
+  "建筑",
+  "机关",
+  "Kenney",
+  "CC0"
+ ],
+ "items": [
+  {
+   "name": "木桶",
+   "kind": "3D家具模型",
+   "category": "家具",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 14092,
+   "triangles": 148,
+   "anims": [],
+   "description": "木桶，148 三角面。",
+   "tags": [
+    "3D家具模型",
+    "家具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/barrel.glb",
+   "sha256": "7616dedf7c1023afa6ecd3c52a4609460aae0e582dee14e60ec5e47c1174793b"
+  },
+  {
+   "name": "小船划艇大",
+   "kind": "3D载具",
+   "category": "载具",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 15972,
+   "triangles": 174,
+   "anims": [],
+   "description": "小船划艇大，174 三角面。",
+   "tags": [
+    "3D载具",
+    "载具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/boat-row-large.glb",
+   "sha256": "b496c0d5f9053ebc7e9b9a39a4770d5ccaff5510c51b7c72c1b8391442e61d0f"
+  },
+  {
+   "name": "小船划艇小",
+   "kind": "3D载具",
+   "category": "载具",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 17616,
+   "triangles": 168,
+   "anims": [],
+   "description": "小船划艇小，168 三角面。",
+   "tags": [
+    "3D载具",
+    "载具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/boat-row-small.glb",
+   "sha256": "846d9b17a73f80e03f7201d3bf0ad1b1bbb49e114b99697740d3426e4f42482d"
+  },
+  {
+   "name": "瓶大",
+   "kind": "3D家具模型",
+   "category": "家具",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 12232,
+   "triangles": 108,
+   "anims": [],
+   "description": "瓶大，108 三角面。",
+   "tags": [
+    "3D家具模型",
+    "家具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/bottle-large.glb",
+   "sha256": "03ae246d2fe0a76c448626b5e6e12ff10313175d713489abac7cbf42f14c0b1f"
+  },
+  {
+   "name": "瓶",
+   "kind": "3D家具模型",
+   "category": "家具",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 13796,
+   "triangles": 124,
+   "anims": [],
+   "description": "瓶，124 三角面。",
+   "tags": [
+    "3D家具模型",
+    "家具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/bottle.glb",
+   "sha256": "b59ff617014ace27dacf2909bba94f3ad3a9a9d1660c6ae4d468b5e8561637ae"
+  },
+  {
+   "name": "大炮炮弹",
+   "kind": "3D机关模型",
+   "category": "机关",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 7192,
+   "triangles": 48,
+   "anims": [],
+   "description": "大炮炮弹，48 三角面。",
+   "tags": [
+    "3D机关模型",
+    "机关",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/cannon-ball.glb",
+   "sha256": "8d60d9f56df1bf118d3c589bc14a1b37d21b7834ecb9541b7840a4e8200797e6"
+  },
+  {
+   "name": "大炮移动式",
+   "kind": "3D机关模型",
+   "category": "机关",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 43824,
+   "triangles": 472,
+   "anims": [],
+   "description": "大炮移动式，472 三角面。",
+   "tags": [
+    "3D机关模型",
+    "机关",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/cannon-mobile.glb",
+   "sha256": "0e8ae9889b35bb43c0da779a7eed3c2a7a204b80350516f7c4ad523a550d8867"
+  },
+  {
+   "name": "大炮",
+   "kind": "3D机关模型",
+   "category": "机关",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 24024,
+   "triangles": 232,
+   "anims": [],
+   "description": "大炮，232 三角面。",
+   "tags": [
+    "3D机关模型",
+    "机关",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/cannon.glb",
+   "sha256": "b2ea71475fa52de312a0fe3fb9085e1a3f83f9e6bb167668fb62f71383cbc41a"
+  },
+  {
+   "name": "城堡门",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 37648,
+   "triangles": 392,
+   "anims": [],
+   "description": "城堡门，392 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/castle-door.glb",
+   "sha256": "e91a7c08e36a1ca5d85189f8b375c6dc9ac27a4b6567d64d0bc3b517ab68cbbd"
+  },
+  {
+   "name": "城堡大门",
+   "kind": "3D机关模型",
+   "category": "机关",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 67440,
+   "triangles": 716,
+   "anims": [],
+   "description": "城堡大门，716 三角面。",
+   "tags": [
+    "3D机关模型",
+    "机关",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/castle-gate.glb",
+   "sha256": "2d798e124b46a48d94eb40009fadb3cf77a9bf403f63b8a83d434aa8df84db2b"
+  },
+  {
+   "name": "城堡墙",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 30504,
+   "triangles": 306,
+   "anims": [],
+   "description": "城堡墙，306 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/castle-wall.glb",
+   "sha256": "92cd2e842f4bda218289a7c7b5ca7714780dfc943735e7ff60097b08114dd40f"
+  },
+  {
+   "name": "城堡窗",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 28668,
+   "triangles": 292,
+   "anims": [],
+   "description": "城堡窗，292 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/castle-window.glb",
+   "sha256": "242345b513261c46ddf832e387d580f530c8be29b3cb0b8afa33aabe467d25a1"
+  },
+  {
+   "name": "宝箱",
+   "kind": "3D家具模型",
+   "category": "家具",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 25240,
+   "triangles": 232,
+   "anims": [
+    "open",
+    "close",
+    "open-close"
+   ],
+   "description": "宝箱，3 段动画，232 三角面。",
+   "tags": [
+    "3D家具模型",
+    "家具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/chest.glb",
+   "sha256": "26d26c4c032a12320fe05b5005a72eba96db7167db0d35873639a4b7dcc06bcb"
+  },
+  {
+   "name": "板条箱bottles",
+   "kind": "3D家具模型",
+   "category": "家具",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 58588,
+   "triangles": 572,
+   "anims": [],
+   "description": "板条箱bottles，572 三角面。",
+   "tags": [
+    "3D家具模型",
+    "家具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/crate-bottles.glb",
+   "sha256": "8412a3d3dc00a81ac61f0975682ef9f08288bee5c5eb783b09dbc1144e655302"
+  },
+  {
+   "name": "板条箱",
+   "kind": "3D家具模型",
+   "category": "家具",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 9232,
+   "triangles": 76,
+   "anims": [],
+   "description": "板条箱，76 三角面。",
+   "tags": [
+    "3D家具模型",
+    "家具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/crate.glb",
+   "sha256": "b525674e07c8b83667512a8dd93be0d7684358347d0e64d2bb16b156ac382ed1"
+  },
+  {
+   "name": "旗高三角旗",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 13656,
+   "triangles": 118,
+   "anims": [],
+   "description": "旗高三角旗，118 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/flag-high-pennant.glb",
+   "sha256": "e322c06023b5cbc6a187cef12c296ae1c65ea3582c5b101b83756213d8a700e1"
+  },
+  {
+   "name": "旗高",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 15196,
+   "triangles": 144,
+   "anims": [],
+   "description": "旗高，144 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/flag-high.glb",
+   "sha256": "a82a944b7bf57a1329e4595fde4d076f3ac8bb650b6d212d47791ec90cb4f47a"
+  },
+  {
+   "name": "旗三角旗",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 13640,
+   "triangles": 118,
+   "anims": [],
+   "description": "旗三角旗，118 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/flag-pennant.glb",
+   "sha256": "05956b9389135492e0644bd7d49711d1e4f865cd67808f7da5709a23e02d7d6f"
+  },
+  {
+   "name": "旗pirate高三角旗",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 13676,
+   "triangles": 118,
+   "anims": [],
+   "description": "旗pirate高三角旗，118 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/flag-pirate-high-pennant.glb",
+   "sha256": "baa86b7557b1875afa56054bd41963acbb39e6a7cd5667162066f505a6a3664e"
+  },
+  {
+   "name": "旗pirate高",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 15220,
+   "triangles": 144,
+   "anims": [],
+   "description": "旗pirate高，144 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/flag-pirate-high.glb",
+   "sha256": "5fe71dae983b573920515e980784ce70b67549cc987b4fdb2fd35a3ed767abf9"
+  },
+  {
+   "name": "旗pirate三角旗",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 13660,
+   "triangles": 118,
+   "anims": [],
+   "description": "旗pirate三角旗，118 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/flag-pirate-pennant.glb",
+   "sha256": "b08d6605b85e69e5541e9947bb59e7618b89f1e156f3a3f6d9aaccf69f04e224"
+  },
+  {
+   "name": "旗pirate",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 15204,
+   "triangles": 144,
+   "anims": [],
+   "description": "旗pirate，144 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/flag-pirate.glb",
+   "sha256": "4672c3a8c2844e9fb09838b65c97fdf5c49447c2566310918f8e7563f7200baf"
+  },
+  {
+   "name": "旗",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 15184,
+   "triangles": 144,
+   "anims": [],
+   "description": "旗，144 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/flag.glb",
+   "sha256": "374500dc875e3e713fbd3e2d4bf18087b4a450bfc5a7b04b4329aaf0c0e3a877"
+  },
+  {
+   "name": "草地块",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 38640,
+   "triangles": 360,
+   "anims": [],
+   "description": "草地块，360 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/grass-patch.glb",
+   "sha256": "6458a2b3224bb709f3da175ef33833494357f425583b28c12eec2ca5df421c60"
+  },
+  {
+   "name": "草plant",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 14400,
+   "triangles": 144,
+   "anims": [],
+   "description": "草plant，144 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/grass-plant.glb",
+   "sha256": "f422f991fdf75df2b7bd7cd642d67f9ec884279590130e7a213e2ddaea5d0a54"
+  },
+  {
+   "name": "草",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 8964,
+   "triangles": 72,
+   "anims": [],
+   "description": "草，72 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/grass.glb",
+   "sha256": "0edde2aeb269b7d6498b27647b7e379ae177a12a0732b82bc966d5610f44008e"
+  },
+  {
+   "name": "洞",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 28168,
+   "triangles": 286,
+   "anims": [],
+   "description": "洞，286 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/hole.glb",
+   "sha256": "700b45b6f97046298cd3936637f5ad3e484a742adf21bc7b7ca0c280b15c311d"
+  },
+  {
+   "name": "桅杆绳",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 36156,
+   "triangles": 350,
+   "anims": [],
+   "description": "桅杆绳，350 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/mast-ropes.glb",
+   "sha256": "ad2bd14acacd3f4901177d8b13bcc6158f558e8c1959b6e19576e17ea8b10570"
+  },
+  {
+   "name": "桅杆",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 30816,
+   "triangles": 302,
+   "anims": [],
+   "description": "桅杆，302 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/mast.glb",
+   "sha256": "22b04158e300d9a1c99c27d884214be5241d599dc93cba7394e9164043f99db8"
+  },
+  {
+   "name": "棕榈弯头",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 36528,
+   "triangles": 338,
+   "anims": [],
+   "description": "棕榈弯头，338 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/palm-bend.glb",
+   "sha256": "8c5c6f119ca62b63d4a6e5e3e3b74b3a7415815a9e448fd1408a2858ae95d40f"
+  },
+  {
+   "name": "棕榈精细弯头",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 52012,
+   "triangles": 482,
+   "anims": [],
+   "description": "棕榈精细弯头，482 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/palm-detailed-bend.glb",
+   "sha256": "9bc339e2942d6fba9007caa9fa4301a6a08f4b134511bea65ce236ba2910e7f8"
+  },
+  {
+   "name": "棕榈精细直",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 51916,
+   "triangles": 482,
+   "anims": [],
+   "description": "棕榈精细直，482 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/palm-detailed-straight.glb",
+   "sha256": "cdc42b4bd02d01a5e15a5d69f1db83e1c77ca7d0a97ad2d9ae8f6a409fed8a36"
+  },
+  {
+   "name": "棕榈直",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 36524,
+   "triangles": 338,
+   "anims": [],
+   "description": "棕榈直，338 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/palm-straight.glb",
+   "sha256": "a4101242b8c825280dfb6152900285aacc091203ce7bf9c743579599f1496520"
+  },
+  {
+   "name": "地块草灌丛",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 30716,
+   "triangles": 300,
+   "anims": [],
+   "description": "地块草灌丛，300 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/patch-grass-foliage.glb",
+   "sha256": "b6915f81ab6ddb19b1e552b27f5a16a02e9650d7250e70b9e6e3147b47c680f4"
+  },
+  {
+   "name": "地块草",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 8416,
+   "triangles": 84,
+   "anims": [],
+   "description": "地块草，84 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/patch-grass.glb",
+   "sha256": "0c928d062fc8094bf2be7fe319b7831fbb3d798567b93d5b24d04739ab3c370d"
+  },
+  {
+   "name": "地块沙灌丛",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 63008,
+   "triangles": 636,
+   "anims": [],
+   "description": "地块沙灌丛，636 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/patch-sand-foliage.glb",
+   "sha256": "35eea1e7ad6ef7c2349aa69f67824e4698ec1320f19b42bf1870013106e51680"
+  },
+  {
+   "name": "地块沙",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 10212,
+   "triangles": 108,
+   "anims": [],
+   "description": "地块沙，108 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/patch-sand.glb",
+   "sha256": "9c7331c40897f293d2fec4035d534581ccb9b4e105e4cbce5cfd3abd0bb15f90"
+  },
+  {
+   "name": "平台木板",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 6524,
+   "triangles": 48,
+   "anims": [],
+   "description": "平台木板，48 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/platform-planks.glb",
+   "sha256": "4313f45d4feb8cd01adbb4b4785f368c7df091f33e473dea536172868805b167"
+  },
+  {
+   "name": "平台",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 7668,
+   "triangles": 60,
+   "anims": [],
+   "description": "平台，60 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/platform.glb",
+   "sha256": "c6b688473f8ffbd41810d0e9aed7a572c148400f2f8bb0aab3560dbc4d6e407b"
+  },
+  {
+   "name": "岩石A",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 27644,
+   "triangles": 264,
+   "anims": [],
+   "description": "岩石A，264 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/rocks-a.glb",
+   "sha256": "df8f27bd88a9b624337b08adde53c73dd25ddabd52dbee1de9da412d68bb4f08"
+  },
+  {
+   "name": "岩石B",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 31316,
+   "triangles": 300,
+   "anims": [],
+   "description": "岩石B，300 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/rocks-b.glb",
+   "sha256": "218cf9bfbe51228c78c9fa48a8543bef1037a695024f8fd5f3c47eec4c3a26d4"
+  },
+  {
+   "name": "岩石C",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 24572,
+   "triangles": 232,
+   "anims": [],
+   "description": "岩石C，232 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/rocks-c.glb",
+   "sha256": "67c086e5d522fda43f3c84b34092ae88c4b142ad23c11be9cf9743659a138032"
+  },
+  {
+   "name": "岩石沙A",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 57052,
+   "triangles": 552,
+   "anims": [],
+   "description": "岩石沙A，552 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/rocks-sand-a.glb",
+   "sha256": "bde0570946080d6f2dafd63a34be640d5c3713abd4559d6a9d689ce63f74113f"
+  },
+  {
+   "name": "岩石沙B",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 53404,
+   "triangles": 516,
+   "anims": [],
+   "description": "岩石沙B，516 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/rocks-sand-b.glb",
+   "sha256": "55ef34f2e96fcd8687a422b6287295cb94e04540ec964a0f42900ce55c89b719"
+  },
+  {
+   "name": "岩石沙C",
+   "kind": "3D模型",
+   "category": "其他",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 46624,
+   "triangles": 448,
+   "anims": [],
+   "description": "岩石沙C，448 三角面。",
+   "tags": [
+    "3D模型",
+    "其他",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/rocks-sand-c.glb",
+   "sha256": "ffd3a911a3b916b047245427526405d390eb12f97f90f657e8ca230048e78865"
+  },
+  {
+   "name": "船幽灵",
+   "kind": "3D载具",
+   "category": "载具",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 155692,
+   "triangles": 1703,
+   "anims": [],
+   "description": "船幽灵，1703 三角面。",
+   "tags": [
+    "3D载具",
+    "载具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/ship-ghost.glb",
+   "sha256": "16a99fc478826c151a2f2612f385ec3eae440ec86700491eb0049e05e70793ce"
+  },
+  {
+   "name": "船大",
+   "kind": "3D载具",
+   "category": "载具",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 155792,
+   "triangles": 1849,
+   "anims": [],
+   "description": "船大，1849 三角面。",
+   "tags": [
+    "3D载具",
+    "载具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/ship-large.glb",
+   "sha256": "270fff44a9c97f0f5038b0776f9a9b661961ff2098109a9ce614b645cc5e0d20"
+  },
+  {
+   "name": "船medium",
+   "kind": "3D载具",
+   "category": "载具",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 144944,
+   "triangles": 1723,
+   "anims": [],
+   "description": "船medium，1723 三角面。",
+   "tags": [
+    "3D载具",
+    "载具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/ship-medium.glb",
+   "sha256": "279ea019268f855240c3cebf7616644c8141c20bee617da72eae4733b8e310af"
+  },
+  {
+   "name": "船pirate大",
+   "kind": "3D载具",
+   "category": "载具",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 177216,
+   "triangles": 1938,
+   "anims": [],
+   "description": "船pirate大，1938 三角面。",
+   "tags": [
+    "3D载具",
+    "载具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/ship-pirate-large.glb",
+   "sha256": "7c3959e0f039a13e5294904282ddc678dfc442fb8b055555cc45eae7a0d2adf8"
+  },
+  {
+   "name": "船piratemedium",
+   "kind": "3D载具",
+   "category": "载具",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 166388,
+   "triangles": 1812,
+   "anims": [],
+   "description": "船piratemedium，1812 三角面。",
+   "tags": [
+    "3D载具",
+    "载具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/ship-pirate-medium.glb",
+   "sha256": "193590503ed533ace1260e4a4c6b30e13b13bf7c2ce6f5fad667cde5979859cc"
+  },
+  {
+   "name": "船pirate小",
+   "kind": "3D载具",
+   "category": "载具",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 131464,
+   "triangles": 1461,
+   "anims": [],
+   "description": "船pirate小，1461 三角面。",
+   "tags": [
+    "3D载具",
+    "载具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/ship-pirate-small.glb",
+   "sha256": "4b075cd7f90cc152acd477c2636b38dad08890391c5947b060a7ac0c6da8fcdb"
+  },
+  {
+   "name": "船小",
+   "kind": "3D载具",
+   "category": "载具",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 116440,
+   "triangles": 1370,
+   "anims": [],
+   "description": "船小，1370 三角面。",
+   "tags": [
+    "3D载具",
+    "载具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/ship-small.glb",
+   "sha256": "6fdabdfd358f345ad3dd0510af4165843ab3fffe46357395c94ca00db4f317b3"
+  },
+  {
+   "name": "船残骸",
+   "kind": "3D载具",
+   "category": "载具",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 223676,
+   "triangles": 2282,
+   "anims": [],
+   "description": "船残骸，2282 三角面。",
+   "tags": [
+    "3D载具",
+    "载具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/ship-wreck.glb",
+   "sha256": "0b2cac74f23ffdc3bf5020880126338287a0a0317d6a98ce4250123d8821ad2b"
+  },
+  {
+   "name": "结构件栅栏侧板",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 44480,
+   "triangles": 436,
+   "anims": [],
+   "description": "结构件栅栏侧板，436 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/structure-fence-sides.glb",
+   "sha256": "8c11f8e0bc274cd287f7d6f9b8abe054aa5ee3b2bb9b60d53bee4c1266004031"
+  },
+  {
+   "name": "结构件栅栏",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 35752,
+   "triangles": 356,
+   "anims": [],
+   "description": "结构件栅栏，356 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/structure-fence.glb",
+   "sha256": "d4b9eca0f219efc7ec37d45170c5888a4ba6e0e8f39905f9d92d491ae5de7281"
+  },
+  {
+   "name": "结构件平台码头小",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 32156,
+   "triangles": 312,
+   "anims": [],
+   "description": "结构件平台码头小，312 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/structure-platform-dock-small.glb",
+   "sha256": "63fb708c20db73860da2380ba6c13e4725930c07535bb2ed5958a2f30eeea36c"
+  },
+  {
+   "name": "结构件平台码头",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 33336,
+   "triangles": 324,
+   "anims": [],
+   "description": "结构件平台码头，324 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/structure-platform-dock.glb",
+   "sha256": "bf64343d37b5570cb78cf0918e3eeb98f96f9b2c69b3f16d103c61ebc8f063f7"
+  },
+  {
+   "name": "结构件平台小",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 23068,
+   "triangles": 208,
+   "anims": [],
+   "description": "结构件平台小，208 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/structure-platform-small.glb",
+   "sha256": "6f056b0563f4a980908129fe3c53df1d83f3f41c2fb31bbea87e074515107880"
+  },
+  {
+   "name": "结构件平台",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 24248,
+   "triangles": 220,
+   "anims": [],
+   "description": "结构件平台，220 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/structure-platform.glb",
+   "sha256": "250e85e6021c47a1244603bba3924f04dbc4b0ab171fb589fb9eacc952609904"
+  },
+  {
+   "name": "结构件屋顶",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 34480,
+   "triangles": 348,
+   "anims": [],
+   "description": "结构件屋顶，348 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/structure-roof.glb",
+   "sha256": "d7518ffa7cf209b91dc07920e762f28706a367742edc45c27ae45c434b089329"
+  },
+  {
+   "name": "结构件",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 27988,
+   "triangles": 276,
+   "anims": [],
+   "description": "结构件，276 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/structure.glb",
+   "sha256": "b82b2f949063fc418576dc14fcaedf407db6badf87dc529a33114e2f62606f9a"
+  },
+  {
+   "name": "工具船桨",
+   "kind": "3D工具模型",
+   "category": "工具",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 6864,
+   "triangles": 60,
+   "anims": [],
+   "description": "工具船桨，60 三角面。",
+   "tags": [
+    "3D工具模型",
+    "工具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tool-paddle.glb",
+   "sha256": "2a387ead62c44ec4218d664582a956f92a66b3c7db168d68394ccfabefae58b8"
+  },
+  {
+   "name": "工具铲",
+   "kind": "3D工具模型",
+   "category": "工具",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 16144,
+   "triangles": 168,
+   "anims": [],
+   "description": "工具铲，168 三角面。",
+   "tags": [
+    "3D工具模型",
+    "工具",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tool-shovel.glb",
+   "sha256": "b468372526e419c712f50b824eff50d6e7838de646eaa5a6aacfc4dcdfcfa265"
+  },
+  {
+   "name": "塔楼底座门",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 12592,
+   "triangles": 130,
+   "anims": [],
+   "description": "塔楼底座门，130 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-base-door.glb",
+   "sha256": "b53f9cb400834ad802e9cf48ca55b7a6111c54cad660afc8a5bbc4b3c41b6eb6"
+  },
+  {
+   "name": "塔楼底座",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 5772,
+   "triangles": 44,
+   "anims": [],
+   "description": "塔楼底座，44 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-base.glb",
+   "sha256": "18277cd7710d86d4161c524c41f55f1d0faf5e48baab7e73f4748a7054a46c96"
+  },
+  {
+   "name": "塔楼完整大",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 54660,
+   "triangles": 604,
+   "anims": [],
+   "description": "塔楼完整大，604 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-complete-large.glb",
+   "sha256": "3e65bcb990840a59c0b7c0c1237ba41da5a2b5434cab65d6f904a732d4899eb0"
+  },
+  {
+   "name": "塔楼完整小",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 58412,
+   "triangles": 650,
+   "anims": [],
+   "description": "塔楼完整小，650 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-complete-small.glb",
+   "sha256": "0932848a81ecf78c6dcfd1f54440ff802e024cd744ef255aaf0c05d05a7d8699"
+  },
+  {
+   "name": "塔楼中层窗",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 23188,
+   "triangles": 242,
+   "anims": [],
+   "description": "塔楼中层窗，242 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-middle-windows.glb",
+   "sha256": "69d866461a2b2a48639596145b5befacd398a566fb0bf4c9059b2e1f8f456e58"
+  },
+  {
+   "name": "塔楼中层",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 21112,
+   "triangles": 210,
+   "anims": [],
+   "description": "塔楼中层，210 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-middle.glb",
+   "sha256": "0dfb39c4e8450843d57b8ac27086989070b1cbb50907eace8640a971d9eb07c4"
+  },
+  {
+   "name": "塔楼屋顶",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 11772,
+   "triangles": 110,
+   "anims": [],
+   "description": "塔楼屋顶，110 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-roof.glb",
+   "sha256": "41a84e37594bd3eff2552c7aceb208c9790cff5d22db32350853e6a91929709b"
+  },
+  {
+   "name": "塔楼顶部",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 29484,
+   "triangles": 334,
+   "anims": [],
+   "description": "塔楼顶部，334 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-top.glb",
+   "sha256": "256c7f2e1d0929a8736a9ea168fa261edcc4aa68ff693c63ee201eeec16a0761"
+  },
+  {
+   "name": "塔楼瞭望",
+   "kind": "3D建筑模块",
+   "category": "墙体",
+   "sourceUrl": "https://kenney.nl/assets/pirate",
+   "license": "CC0 1.0 Universal",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fileSize": 21672,
+   "triangles": 248,
+   "anims": [],
+   "description": "塔楼瞭望，248 三角面。",
+   "tags": [
+    "3D建筑模块",
+    "墙体",
+    "Kenney",
+    "CC0"
+   ],
+   "file": "models/tower-watch.glb",
+   "sha256": "0cdba767016b9ee8831084f94357f6b6dd00e2f10c6db41d81f15352dff5c4b4"
+  }
+ ],
+ "count": 72
+}

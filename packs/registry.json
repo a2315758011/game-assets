@@ -1,6 +1,6 @@
 {
  "说明": "素材编号总表：编号一旦分配永不复用、永不改号，新素材追加最大号；游戏侧按编号或 asset_id 取件。",
- "count": 918,
+ "count": 1436,
  "items": [
   {
    "asset_id": "001",
@@ -7430,6 +7430,4150 @@
    "type": "vfx",
    "license": "CC0 1.0",
    "source": "opengameart.org/content/idylwilds-aerial-arsenal"
+  },
+  {
+   "asset_id": "919",
+   "name": "建筑方块",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-block.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "920",
+   "name": "建筑转角底部",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-corner-bottom.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "921",
+   "name": "建筑转角顶部",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-corner-top.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "922",
+   "name": "建筑转角窗中层",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-corner-window-middle.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "923",
+   "name": "建筑转角窗窄",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-corner-window-narrow.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "924",
+   "name": "建筑转角窗窗台",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-corner-window-sill.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "925",
+   "name": "建筑转角窗顶部圆",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-corner-window-top-round.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "926",
+   "name": "建筑转角窗顶部方",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-corner-window-top-square.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "927",
+   "name": "建筑转角窗",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-corner-window.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "928",
+   "name": "建筑转角",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-corner.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "929",
+   "name": "建筑门窗窄",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-door-window-narrow.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "930",
+   "name": "建筑门窗",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-door-window.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "931",
+   "name": "建筑门",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-door.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "932",
+   "name": "建筑边框门",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-edges-door.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "933",
+   "name": "建筑示例房屋A",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-sample-house-a.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "934",
+   "name": "建筑示例房屋B",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-sample-house-b.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "935",
+   "name": "建筑示例房屋C",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-sample-house-c.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "936",
+   "name": "建筑示例塔楼A",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-sample-tower-a.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "937",
+   "name": "建筑示例塔楼B",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-sample-tower-b.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "938",
+   "name": "建筑示例塔楼C",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-sample-tower-c.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "939",
+   "name": "建筑示例塔楼D",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-sample-tower-d.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "940",
+   "name": "建筑台阶窄窗圆",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-steps-narrow-windows-round.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "941",
+   "name": "建筑台阶窄窗",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-steps-narrow-windows.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "942",
+   "name": "建筑台阶窄",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-steps-narrow.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "943",
+   "name": "建筑台阶宽",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-steps-wide.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "944",
+   "name": "建筑窗awnings",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-window-awnings.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "945",
+   "name": "建筑窗阳台",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-window-balcony.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "946",
+   "name": "建筑窗门窗圆",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-window-door-window-round.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "947",
+   "name": "建筑窗门窗",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-window-door-window.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "948",
+   "name": "建筑窗大左",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-window-large-left.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "949",
+   "name": "建筑窗大中层",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-window-large-middle.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "950",
+   "name": "建筑窗大右",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-window-large-right.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "951",
+   "name": "建筑窗大",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-window-large.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "952",
+   "name": "建筑窗左窗台",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-window-left-sill.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "953",
+   "name": "建筑窗左",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-window-left.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "954",
+   "name": "建筑窗右窗台",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-window-right-sill.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "955",
+   "name": "建筑窗右",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-window-right.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "956",
+   "name": "建筑窗窗台",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-window-sill.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "957",
+   "name": "建筑窗宽窗台",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-window-wide-sill.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "958",
+   "name": "建筑窗宽",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-window-wide.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "959",
+   "name": "建筑窗",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-window.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "960",
+   "name": "建筑窗高中层",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-windows-high-middle.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "961",
+   "name": "建筑窗高顶部圆",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-windows-high-top-round.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "962",
+   "name": "建筑窗高顶部方",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-windows-high-top-square.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "963",
+   "name": "建筑窗圆",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-windows-round.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "964",
+   "name": "建筑窗窗台圆",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-windows-sills-round.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "965",
+   "name": "建筑窗窗台",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-windows-sills.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "966",
+   "name": "建筑窗",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/building-windows.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "967",
+   "name": "装饰件空调A",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/detail-ac-a.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "968",
+   "name": "装饰件空调B",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/detail-ac-b.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "969",
+   "name": "门棕玻璃",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/door-brown-glass.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "970",
+   "name": "门棕窗",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/door-brown-window.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "971",
+   "name": "门棕",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/door-brown.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "972",
+   "name": "门白玻璃",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/door-white-glass.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "973",
+   "name": "门白窗",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/door-white-window.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "974",
+   "name": "门白",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/door-white.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "975",
+   "name": "屋顶平雨棚A",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-flat-awning-a.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "976",
+   "name": "屋顶平雨棚B",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-flat-awning-b.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "977",
+   "name": "屋顶平雨棚C",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-flat-awning-c.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "978",
+   "name": "屋顶平边条中央转角",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-flat-border-center-corner.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "979",
+   "name": "屋顶平边条中央",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-flat-border-center.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "980",
+   "name": "屋顶平边条转角斜通道",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-flat-border-corner-slanted-passage.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "981",
+   "name": "屋顶平边条转角斜",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-flat-border-corner-slanted.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "982",
+   "name": "屋顶平边条转角",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-flat-border-corner.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "983",
+   "name": "屋顶平边条末端",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-flat-border-end.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "984",
+   "name": "屋顶平边条侧",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-flat-border-side.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "985",
+   "name": "屋顶平边条直",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-flat-border-straight.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "986",
+   "name": "屋顶平中央",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-flat-center.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "987",
+   "name": "屋顶平转角高",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-flat-corner-high.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "988",
+   "name": "屋顶平转角",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-flat-corner.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "989",
+   "name": "屋顶平装饰件A",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-flat-detail-a.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "990",
+   "name": "屋顶平装饰件B",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-flat-detail-b.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "991",
+   "name": "屋顶平装饰件C",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-flat-detail-c.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "992",
+   "name": "屋顶平装饰件D",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-flat-detail-d.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "993",
+   "name": "屋顶平顶部",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-flat-top.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "994",
+   "name": "屋顶人字转角",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-gable-corner.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "995",
+   "name": "屋顶人字末端",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-gable-end.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "996",
+   "name": "屋顶人字",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-gable.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "997",
+   "name": "屋顶斜转角A",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-slanted-corner-a.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "998",
+   "name": "屋顶斜转角B",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-slanted-corner-b.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "999",
+   "name": "屋顶斜转角C",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-slanted-corner-c.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1000",
+   "name": "屋顶斜转角inner",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-slanted-corner-inner.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1001",
+   "name": "屋顶斜装饰件",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-slanted-detail.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1002",
+   "name": "屋顶斜平",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-slanted-flat.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1003",
+   "name": "屋顶斜窗",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-slanted-window.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1004",
+   "name": "屋顶斜",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/roof-slanted.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1005",
+   "name": "窗棕精细",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/window-brown-detailed.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1006",
+   "name": "窗棕大",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/window-brown-large.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1007",
+   "name": "窗棕窄",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/window-brown-narrow.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1008",
+   "name": "窗棕圆low",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/window-brown-round-low.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1009",
+   "name": "窗棕圆中层",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/window-brown-round-middle.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1010",
+   "name": "窗棕圆窄",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/window-brown-round-narrow.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1011",
+   "name": "窗棕圆顶部",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/window-brown-round-top.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1012",
+   "name": "窗棕圆宽",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/window-brown-round-wide.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1013",
+   "name": "窗棕高",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/window-brown-tall.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1014",
+   "name": "窗棕宽",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/window-brown-wide.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1015",
+   "name": "窗棕",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/window-brown.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1016",
+   "name": "窗白精细",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/window-white-detailed.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1017",
+   "name": "窗白大",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/window-white-large.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1018",
+   "name": "窗白窄",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/window-white-narrow.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1019",
+   "name": "窗白圆low",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/window-white-round-low.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1020",
+   "name": "窗白圆中层",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/window-white-round-middle.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1021",
+   "name": "窗白圆窄",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/window-white-round-narrow.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1022",
+   "name": "窗白圆顶部",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/window-white-round-top.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1023",
+   "name": "窗白圆宽",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/window-white-round-wide.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1024",
+   "name": "窗白高",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/window-white-tall.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1025",
+   "name": "窗白宽",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/window-white-wide.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1026",
+   "name": "窗白",
+   "pack": "kenney-modular-buildings",
+   "pack_dir": "kenney-modular-buildings",
+   "file": "kenney-modular-buildings/models/window-white.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1027",
+   "name": "桥吊",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/bridge-draw.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1028",
+   "name": "桥直柱",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/bridge-straight-pillar.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1029",
+   "name": "桥直",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/bridge-straight.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1030",
+   "name": "门",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/door.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1031",
+   "name": "旗幡长",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/flag-banner-long.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1032",
+   "name": "旗幡short",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/flag-banner-short.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1033",
+   "name": "旗三角旗",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/flag-pennant.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1034",
+   "name": "旗宽",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/flag-wide.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1035",
+   "name": "旗",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/flag.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1036",
+   "name": "大门",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/gate.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1037",
+   "name": "地面丘陵",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/ground-hills.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1038",
+   "name": "地面",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/ground.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1039",
+   "name": "金属大门",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/metal-gate.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1040",
+   "name": "岩石大",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/rocks-large.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1041",
+   "name": "岩石小",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/rocks-small.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1042",
+   "name": "攻城弩炮损毁",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/siege-ballista-demolished.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1043",
+   "name": "攻城弩炮",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/siege-ballista.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1044",
+   "name": "攻城投石机损毁",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/siege-catapult-demolished.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1045",
+   "name": "攻城投石机",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/siege-catapult.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1046",
+   "name": "攻城撞城锤损毁",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/siege-ram-demolished.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1047",
+   "name": "攻城撞城锤",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/siege-ram.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1048",
+   "name": "攻城塔楼损毁",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/siege-tower-demolished.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1049",
+   "name": "攻城塔楼",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/siege-tower.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1050",
+   "name": "攻城配重投石机损毁",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/siege-trebuchet-demolished.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1051",
+   "name": "攻城配重投石机",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/siege-trebuchet.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1052",
+   "name": "楼梯石方",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/stairs-stone-square.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1053",
+   "name": "楼梯石",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/stairs-stone.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1054",
+   "name": "塔楼底座",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tower-base.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1055",
+   "name": "塔楼六角底座",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tower-hexagon-base.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1056",
+   "name": "塔楼六角中段",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tower-hexagon-mid.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1057",
+   "name": "塔楼六角屋顶副",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tower-hexagon-roof-secondary.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1058",
+   "name": "塔楼六角屋顶",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tower-hexagon-roof.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1059",
+   "name": "塔楼六角顶部木",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tower-hexagon-top-wood.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1060",
+   "name": "塔楼六角顶部",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tower-hexagon-top.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1061",
+   "name": "塔楼斜屋顶",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tower-slant-roof.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1062",
+   "name": "塔楼方拱门",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tower-square-arch.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1063",
+   "name": "塔楼方底座边条",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tower-square-base-border.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1064",
+   "name": "塔楼方底座配色",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tower-square-base-color.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1065",
+   "name": "塔楼方底座",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tower-square-base.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1066",
+   "name": "塔楼方中段配色",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tower-square-mid-color.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1067",
+   "name": "塔楼方中段门",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tower-square-mid-door.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1068",
+   "name": "塔楼方中段敞开simple",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tower-square-mid-open-simple.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1069",
+   "name": "塔楼方中段敞开",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tower-square-mid-open.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1070",
+   "name": "塔楼方中段窗",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tower-square-mid-windows.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1071",
+   "name": "塔楼方中段",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tower-square-mid.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1072",
+   "name": "塔楼方屋顶",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tower-square-roof.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1073",
+   "name": "塔楼方顶部配色",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tower-square-top-color.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1074",
+   "name": "塔楼方顶部屋顶高窗",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tower-square-top-roof-high-windows.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1075",
+   "name": "塔楼方顶部屋顶高",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tower-square-top-roof-high.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1076",
+   "name": "塔楼方顶部屋顶圆角",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tower-square-top-roof-rounded.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1077",
+   "name": "塔楼方顶部屋顶",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tower-square-top-roof.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1078",
+   "name": "塔楼方顶部",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tower-square-top.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1079",
+   "name": "塔楼方",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tower-square.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1080",
+   "name": "塔楼顶部",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tower-top.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1081",
+   "name": "树大",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tree-large.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1082",
+   "name": "树原木",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tree-log.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1083",
+   "name": "树小",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tree-small.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1084",
+   "name": "树树干",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/tree-trunk.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1085",
+   "name": "墙转角半塔楼",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/wall-corner-half-tower.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1086",
+   "name": "墙转角半",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/wall-corner-half.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1087",
+   "name": "墙转角斜",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/wall-corner-slant.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1088",
+   "name": "墙转角",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/wall-corner.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1089",
+   "name": "墙门洞",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/wall-doorway.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1090",
+   "name": "墙半模块",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/wall-half-modular.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1091",
+   "name": "墙半",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/wall-half.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1092",
+   "name": "墙窄转角",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/wall-narrow-corner.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1093",
+   "name": "墙窄大门",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/wall-narrow-gate.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1094",
+   "name": "墙窄楼梯栏杆",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/wall-narrow-stairs-rail.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1095",
+   "name": "墙窄楼梯",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/wall-narrow-stairs.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1096",
+   "name": "墙窄木栅栏",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/wall-narrow-wood-fence.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1097",
+   "name": "墙窄木",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/wall-narrow-wood.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1098",
+   "name": "墙窄",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/wall-narrow.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1099",
+   "name": "墙柱",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/wall-pillar.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1100",
+   "name": "墙立柱",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/wall-stud.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1101",
+   "name": "墙to窄",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/wall-to-narrow.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1102",
+   "name": "墙",
+   "pack": "kenney-castle-kit",
+   "pack_dir": "kenney-castle-kit",
+   "file": "kenney-castle-kit/models/wall.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1103",
+   "name": "走廊转角",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/corridor-corner.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1104",
+   "name": "走廊末端",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/corridor-end.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1105",
+   "name": "走廊十字口",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/corridor-intersection.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1106",
+   "name": "走廊丁字口",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/corridor-junction.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1107",
+   "name": "走廊过渡",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/corridor-transition.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1108",
+   "name": "走廊宽转角",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/corridor-wide-corner.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1109",
+   "name": "走廊宽末端",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/corridor-wide-end.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1110",
+   "name": "走廊宽十字口",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/corridor-wide-intersection.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1111",
+   "name": "走廊宽丁字口",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/corridor-wide-junction.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1112",
+   "name": "走廊宽",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/corridor-wide.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1113",
+   "name": "走廊",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/corridor.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1114",
+   "name": "大门门窗",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/gate-door-window.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1115",
+   "name": "大门门",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/gate-door.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1116",
+   "name": "大门金属栅格",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/gate-metal-bars.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1117",
+   "name": "大门",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/gate.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1118",
+   "name": "房间转角",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/room-corner.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1119",
+   "name": "房间大变体",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/room-large-variation.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1120",
+   "name": "房间大",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/room-large.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1121",
+   "name": "房间小变体",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/room-small-variation.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1122",
+   "name": "房间小",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/room-small.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1123",
+   "name": "房间宽变体",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/room-wide-variation.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1124",
+   "name": "房间宽",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/room-wide.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1125",
+   "name": "楼梯宽",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/stairs-wide.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1126",
+   "name": "楼梯",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/stairs.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1127",
+   "name": "模板转角",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/template-corner.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1128",
+   "name": "模板装饰件",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/template-detail.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1129",
+   "name": "模板地板大",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/template-floor-big.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1130",
+   "name": "模板地板装饰件A",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/template-floor-detail-a.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1131",
+   "name": "模板地板装饰件",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/template-floor-detail.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1132",
+   "name": "模板地板层洞",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/template-floor-layer-hole.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1133",
+   "name": "模板地板层抬高",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/template-floor-layer-raised.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1134",
+   "name": "模板地板层",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/template-floor-layer.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1135",
+   "name": "模板地板",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/template-floor.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1136",
+   "name": "模板墙转角",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/template-wall-corner.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1137",
+   "name": "模板墙装饰件A",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/template-wall-detail-a.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1138",
+   "name": "模板墙半",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/template-wall-half.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1139",
+   "name": "模板墙楼梯",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/template-wall-stairs.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1140",
+   "name": "模板墙顶部",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/template-wall-top.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1141",
+   "name": "模板墙",
+   "pack": "kenney-modular-dungeon",
+   "pack_dir": "kenney-modular-dungeon",
+   "file": "kenney-modular-dungeon/models/template-wall.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1142",
+   "name": "箭头基础圆角",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/arrow-basic-rounded.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1143",
+   "name": "箭头基础",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/arrow-basic.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1144",
+   "name": "箭头圆角",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/arrow-rounded.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1145",
+   "name": "箭头",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/arrow.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1146",
+   "name": "箱大",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/box-large.glb",
+   "kind": "3D家具模型"
+  },
+  {
+   "asset_id": "1147",
+   "name": "箱长",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/box-long.glb",
+   "kind": "3D家具模型"
+  },
+  {
+   "asset_id": "1148",
+   "name": "箱小",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/box-small.glb",
+   "kind": "3D家具模型"
+  },
+  {
+   "asset_id": "1149",
+   "name": "箱宽",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/box-wide.glb",
+   "kind": "3D家具模型"
+  },
+  {
+   "asset_id": "1150",
+   "name": "按钮地板圆小",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/button-floor-round-small.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1151",
+   "name": "按钮地板圆",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/button-floor-round.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1152",
+   "name": "按钮地板方小",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/button-floor-square-small.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1153",
+   "name": "按钮地板方",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/button-floor-square.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1154",
+   "name": "栈桥转角",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/catwalk-corner.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1155",
+   "name": "栈桥交叉",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/catwalk-cross.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1156",
+   "name": "栈桥丁字口",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/catwalk-junction.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1157",
+   "name": "栈桥楼梯环",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/catwalk-stairs-loop.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1158",
+   "name": "栈桥楼梯",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/catwalk-stairs.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1159",
+   "name": "栈桥直",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/catwalk-straight.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1160",
+   "name": "齿轮A",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/cog-a.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1161",
+   "name": "齿轮B",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/cog-b.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1162",
+   "name": "齿轮C",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/cog-c.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1163",
+   "name": "齿轮D",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/cog-d.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1164",
+   "name": "齿轮E",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/cog-e.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1165",
+   "name": "锥",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/cone.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1166",
+   "name": "传送带栅格栅栏坡",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-bars-fence-slope.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1167",
+   "name": "传送带栅格栅栏",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-bars-fence.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1168",
+   "name": "传送带栅格高坡",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-bars-high-slope.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1169",
+   "name": "传送带栅格高",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-bars-high.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1170",
+   "name": "传送带栅格侧板",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-bars-sides.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1171",
+   "name": "传送带栅格条纹栅栏坡",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-bars-stripe-fence-slope.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1172",
+   "name": "传送带栅格条纹栅栏",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-bars-stripe-fence.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1173",
+   "name": "传送带栅格条纹高坡",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-bars-stripe-high-slope.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1174",
+   "name": "传送带栅格条纹高",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-bars-stripe-high.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1175",
+   "name": "传送带栅格条纹侧",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-bars-stripe-side.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1176",
+   "name": "传送带栅格条纹",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-bars-stripe.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1177",
+   "name": "传送带栅格",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-bars.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1178",
+   "name": "传送带转角",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-corner.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1179",
+   "name": "传送带交叉",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-cross.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1180",
+   "name": "传送带丁字口T",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-junction-t.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1181",
+   "name": "传送带长段末端",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-long-part-end.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1182",
+   "name": "传送带长段中层",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-long-part-middle.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1183",
+   "name": "传送带长侧板段末端",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-long-sides-part-end.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1184",
+   "name": "传送带长侧板段中层",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-long-sides-part-middle.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1185",
+   "name": "传送带长侧板",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-long-sides.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1186",
+   "name": "传送带长条纹侧板段末端",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-long-stripe-sides-part-end.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1187",
+   "name": "传送带长条纹侧板段中层",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-long-stripe-sides-part-middle.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1188",
+   "name": "传送带长条纹侧板",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-long-stripe-sides.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1189",
+   "name": "传送带长条纹",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-long-stripe.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1190",
+   "name": "传送带长",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-long.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1191",
+   "name": "传送带侧板交叉",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-sides-cross.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1192",
+   "name": "传送带侧板丁字口T",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-sides-junction-t.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1193",
+   "name": "传送带侧板",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-sides.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1194",
+   "name": "传送带条纹转角",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-stripe-corner.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1195",
+   "name": "传送带条纹交叉",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-stripe-cross.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1196",
+   "name": "传送带条纹丁字口T",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-stripe-junction-t.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1197",
+   "name": "传送带条纹段末端",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-stripe-part-end.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1198",
+   "name": "传送带条纹段中层",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-stripe-part-middle.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1199",
+   "name": "传送带条纹侧板交叉",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-stripe-sides-cross.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1200",
+   "name": "传送带条纹侧板丁字口T",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-stripe-sides-junction-t.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1201",
+   "name": "传送带条纹侧板",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-stripe-sides.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1202",
+   "name": "传送带条纹",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor-stripe.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1203",
+   "name": "传送带",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/conveyor.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1204",
+   "name": "吊车提升",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/crane-lift.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1205",
+   "name": "吊车磁吸",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/crane-magnet.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1206",
+   "name": "吊车",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/crane.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1207",
+   "name": "门宽关闭",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/door-wide-closed.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1208",
+   "name": "门宽半",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/door-wide-half.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1209",
+   "name": "门宽敞开",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/door-wide-open.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1210",
+   "name": "门",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/door.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1211",
+   "name": "地板大",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/floor-large.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1212",
+   "name": "地板",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/floor.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1213",
+   "name": "料斗高圆",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/hopper-high-round.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1214",
+   "name": "料斗高方",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/hopper-high-square.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1215",
+   "name": "料斗圆",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/hopper-round.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1216",
+   "name": "料斗方",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/hopper-square.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1217",
+   "name": "指示牌特殊区域",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/indicator-special-area.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1218",
+   "name": "指示牌特殊箭头",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/indicator-special-arrow.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1219",
+   "name": "指示牌特殊交叉",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/indicator-special-cross.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1220",
+   "name": "指示牌特殊lines",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/indicator-special-lines.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1221",
+   "name": "操纵杆双",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/lever-double.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1222",
+   "name": "操纵杆单",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/lever-single.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1223",
+   "name": "机床底座",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/machine-bed.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1224",
+   "name": "机床接口洞",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/machine-connection-hole.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1225",
+   "name": "机床接口管道",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/machine-connection-pipe.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1226",
+   "name": "机床加固",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/machine-fortified.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1227",
+   "name": "机床窗栏",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/machine-window-bar.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1228",
+   "name": "机床窗",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/machine-window.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1229",
+   "name": "机床",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/machine.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1230",
+   "name": "管件",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/oopi.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1231",
+   "name": "管道玻璃大弯头",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/pipe-glass-large-bend.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1232",
+   "name": "管道玻璃大凸",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/pipe-glass-large-bump.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1233",
+   "name": "管道玻璃大交叉",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/pipe-glass-large-cross.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1234",
+   "name": "管道玻璃大曲线",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/pipe-glass-large-curve.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1235",
+   "name": "管道玻璃大丁字口",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/pipe-glass-large-junction.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1236",
+   "name": "管道玻璃大长",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/pipe-glass-large-long.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1237",
+   "name": "管道玻璃大侧",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/pipe-glass-large-side.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1238",
+   "name": "管道玻璃大阀门",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/pipe-glass-large-valve.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1239",
+   "name": "管道玻璃大",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/pipe-glass-large.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1240",
+   "name": "管道大弯头",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/pipe-large-bend.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1241",
+   "name": "管道大凸",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/pipe-large-bump.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1242",
+   "name": "管道大交叉",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/pipe-large-cross.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1243",
+   "name": "管道大曲线",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/pipe-large-curve.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1244",
+   "name": "管道大丁字口",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/pipe-large-junction.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1245",
+   "name": "管道大长",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/pipe-large-long.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1246",
+   "name": "管道大侧",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/pipe-large-side.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1247",
+   "name": "管道大阀门",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/pipe-large-valve.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1248",
+   "name": "管道大",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/pipe-large.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1249",
+   "name": "活塞圆",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/piston-round.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1250",
+   "name": "活塞方",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/piston-square.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1251",
+   "name": "活塞细圆",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/piston-thin-round.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1252",
+   "name": "活塞细方",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/piston-thin-square.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1253",
+   "name": "机械臂A",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/robot-arm-a.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1254",
+   "name": "机械臂B",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/robot-arm-b.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1255",
+   "name": "扫描仪高",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/scanner-high.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1256",
+   "name": "扫描仪low",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/scanner-low.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1257",
+   "name": "屏幕平",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/screen-flat.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1258",
+   "name": "屏幕吊挂小",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/screen-hanging-small.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1259",
+   "name": "屏幕吊挂宽",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/screen-hanging-wide.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1260",
+   "name": "屏幕面板平",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/screen-panel-flat.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1261",
+   "name": "屏幕面板小",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/screen-panel-small.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1262",
+   "name": "屏幕面板宽",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/screen-panel-wide.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1263",
+   "name": "屏幕小",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/screen-small.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1264",
+   "name": "屏幕宽",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/screen-wide.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1265",
+   "name": "结构件转角inner",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/structure-corner-inner.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1266",
+   "name": "结构件转角outer",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/structure-corner-outer.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1267",
+   "name": "结构件门洞宽",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/structure-doorway-wide.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1268",
+   "name": "结构件门洞",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/structure-doorway.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1269",
+   "name": "结构件高",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/structure-high.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1270",
+   "name": "结构件medium",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/structure-medium.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1271",
+   "name": "结构件short",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/structure-short.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1272",
+   "name": "结构件高",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/structure-tall.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1273",
+   "name": "结构件墙",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/structure-wall.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1274",
+   "name": "结构件窗宽",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/structure-window-wide.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1275",
+   "name": "结构件窗",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/structure-window.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1276",
+   "name": "结构件黄高",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/structure-yellow-high.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1277",
+   "name": "结构件黄medium",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/structure-yellow-medium.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1278",
+   "name": "结构件黄short",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/structure-yellow-short.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1279",
+   "name": "结构件黄高",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/structure-yellow-tall.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1280",
+   "name": "顶部大格纹",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/top-large-checkerboard.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1281",
+   "name": "顶部大",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/top-large.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1282",
+   "name": "顶部",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/top.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1283",
+   "name": "警示橙",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/warning-orange.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1284",
+   "name": "警示交通",
+   "pack": "kenney-factory-kit",
+   "pack_dir": "kenney-factory-kit",
+   "file": "kenney-factory-kit/models/warning-traffic.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1285",
+   "name": "木桶",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/barrel.glb",
+   "kind": "3D家具模型"
+  },
+  {
+   "asset_id": "1286",
+   "name": "小船划艇大",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/boat-row-large.glb",
+   "kind": "3D载具"
+  },
+  {
+   "asset_id": "1287",
+   "name": "小船划艇小",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/boat-row-small.glb",
+   "kind": "3D载具"
+  },
+  {
+   "asset_id": "1288",
+   "name": "瓶大",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/bottle-large.glb",
+   "kind": "3D家具模型"
+  },
+  {
+   "asset_id": "1289",
+   "name": "瓶",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/bottle.glb",
+   "kind": "3D家具模型"
+  },
+  {
+   "asset_id": "1290",
+   "name": "大炮炮弹",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/cannon-ball.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1291",
+   "name": "大炮移动式",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/cannon-mobile.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1292",
+   "name": "大炮",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/cannon.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1293",
+   "name": "城堡门",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/castle-door.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1294",
+   "name": "城堡大门",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/castle-gate.glb",
+   "kind": "3D机关模型"
+  },
+  {
+   "asset_id": "1295",
+   "name": "城堡墙",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/castle-wall.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1296",
+   "name": "城堡窗",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/castle-window.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1297",
+   "name": "宝箱",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/chest.glb",
+   "kind": "3D家具模型"
+  },
+  {
+   "asset_id": "1298",
+   "name": "板条箱bottles",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/crate-bottles.glb",
+   "kind": "3D家具模型"
+  },
+  {
+   "asset_id": "1299",
+   "name": "板条箱",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/crate.glb",
+   "kind": "3D家具模型"
+  },
+  {
+   "asset_id": "1300",
+   "name": "旗高三角旗",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/flag-high-pennant.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1301",
+   "name": "旗高",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/flag-high.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1302",
+   "name": "旗三角旗",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/flag-pennant.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1303",
+   "name": "旗pirate高三角旗",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/flag-pirate-high-pennant.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1304",
+   "name": "旗pirate高",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/flag-pirate-high.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1305",
+   "name": "旗pirate三角旗",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/flag-pirate-pennant.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1306",
+   "name": "旗pirate",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/flag-pirate.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1307",
+   "name": "旗",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/flag.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1308",
+   "name": "草地块",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/grass-patch.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1309",
+   "name": "草plant",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/grass-plant.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1310",
+   "name": "草",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/grass.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1311",
+   "name": "洞",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/hole.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1312",
+   "name": "桅杆绳",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/mast-ropes.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1313",
+   "name": "桅杆",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/mast.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1314",
+   "name": "棕榈弯头",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/palm-bend.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1315",
+   "name": "棕榈精细弯头",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/palm-detailed-bend.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1316",
+   "name": "棕榈精细直",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/palm-detailed-straight.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1317",
+   "name": "棕榈直",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/palm-straight.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1318",
+   "name": "地块草灌丛",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/patch-grass-foliage.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1319",
+   "name": "地块草",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/patch-grass.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1320",
+   "name": "地块沙灌丛",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/patch-sand-foliage.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1321",
+   "name": "地块沙",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/patch-sand.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1322",
+   "name": "平台木板",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/platform-planks.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1323",
+   "name": "平台",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/platform.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1324",
+   "name": "岩石A",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/rocks-a.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1325",
+   "name": "岩石B",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/rocks-b.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1326",
+   "name": "岩石C",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/rocks-c.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1327",
+   "name": "岩石沙A",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/rocks-sand-a.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1328",
+   "name": "岩石沙B",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/rocks-sand-b.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1329",
+   "name": "岩石沙C",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/rocks-sand-c.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1330",
+   "name": "船幽灵",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/ship-ghost.glb",
+   "kind": "3D载具"
+  },
+  {
+   "asset_id": "1331",
+   "name": "船大",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/ship-large.glb",
+   "kind": "3D载具"
+  },
+  {
+   "asset_id": "1332",
+   "name": "船medium",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/ship-medium.glb",
+   "kind": "3D载具"
+  },
+  {
+   "asset_id": "1333",
+   "name": "船pirate大",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/ship-pirate-large.glb",
+   "kind": "3D载具"
+  },
+  {
+   "asset_id": "1334",
+   "name": "船piratemedium",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/ship-pirate-medium.glb",
+   "kind": "3D载具"
+  },
+  {
+   "asset_id": "1335",
+   "name": "船pirate小",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/ship-pirate-small.glb",
+   "kind": "3D载具"
+  },
+  {
+   "asset_id": "1336",
+   "name": "船小",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/ship-small.glb",
+   "kind": "3D载具"
+  },
+  {
+   "asset_id": "1337",
+   "name": "船残骸",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/ship-wreck.glb",
+   "kind": "3D载具"
+  },
+  {
+   "asset_id": "1338",
+   "name": "结构件栅栏侧板",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/structure-fence-sides.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1339",
+   "name": "结构件栅栏",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/structure-fence.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1340",
+   "name": "结构件平台码头小",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/structure-platform-dock-small.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1341",
+   "name": "结构件平台码头",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/structure-platform-dock.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1342",
+   "name": "结构件平台小",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/structure-platform-small.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1343",
+   "name": "结构件平台",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/structure-platform.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1344",
+   "name": "结构件屋顶",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/structure-roof.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1345",
+   "name": "结构件",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/structure.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1346",
+   "name": "工具船桨",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/tool-paddle.glb",
+   "kind": "3D工具模型"
+  },
+  {
+   "asset_id": "1347",
+   "name": "工具铲",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/tool-shovel.glb",
+   "kind": "3D工具模型"
+  },
+  {
+   "asset_id": "1348",
+   "name": "塔楼底座门",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/tower-base-door.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1349",
+   "name": "塔楼底座",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/tower-base.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1350",
+   "name": "塔楼完整大",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/tower-complete-large.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1351",
+   "name": "塔楼完整小",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/tower-complete-small.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1352",
+   "name": "塔楼中层窗",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/tower-middle-windows.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1353",
+   "name": "塔楼中层",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/tower-middle.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1354",
+   "name": "塔楼屋顶",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/tower-roof.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1355",
+   "name": "塔楼顶部",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/tower-top.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1356",
+   "name": "塔楼瞭望",
+   "pack": "kenney-pirate-kit",
+   "pack_dir": "kenney-pirate-kit",
+   "file": "kenney-pirate-kit/models/tower-watch.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1357",
+   "name": "木桶敞开",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/barrel-open.glb",
+   "kind": "3D家具模型"
+  },
+  {
+   "asset_id": "1358",
+   "name": "木桶",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/barrel.glb",
+   "kind": "3D家具模型"
+  },
+  {
+   "asset_id": "1359",
+   "name": "铺盖架",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/bedroll-frame.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1360",
+   "name": "铺盖捆",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/bedroll-packed.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1361",
+   "name": "铺盖",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/bedroll.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1362",
+   "name": "瓶大",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/bottle-large.glb",
+   "kind": "3D家具模型"
+  },
+  {
+   "asset_id": "1363",
+   "name": "瓶",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/bottle.glb",
+   "kind": "3D家具模型"
+  },
+  {
+   "asset_id": "1364",
+   "name": "箱大敞开",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/box-large-open.glb",
+   "kind": "3D家具模型"
+  },
+  {
+   "asset_id": "1365",
+   "name": "箱大",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/box-large.glb",
+   "kind": "3D家具模型"
+  },
+  {
+   "asset_id": "1366",
+   "name": "箱敞开",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/box-open.glb",
+   "kind": "3D家具模型"
+  },
+  {
+   "asset_id": "1367",
+   "name": "箱",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/box.glb",
+   "kind": "3D家具模型"
+  },
+  {
+   "asset_id": "1368",
+   "name": "水桶",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/bucket.glb",
+   "kind": "3D家具模型"
+  },
+  {
+   "asset_id": "1369",
+   "name": "篝火钓鱼stand",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/campfire-fishing-stand.glb",
+   "kind": "3D家具模型"
+  },
+  {
+   "asset_id": "1370",
+   "name": "篝火坑",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/campfire-pit.glb",
+   "kind": "3D家具模型"
+  },
+  {
+   "asset_id": "1371",
+   "name": "篝火stand",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/campfire-stand.glb",
+   "kind": "3D家具模型"
+  },
+  {
+   "asset_id": "1372",
+   "name": "宝箱",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/chest.glb",
+   "kind": "3D家具模型"
+  },
+  {
+   "asset_id": "1373",
+   "name": "栅栏门洞",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/fence-doorway.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1374",
+   "name": "栅栏加固",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/fence-fortified.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1375",
+   "name": "栅栏",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/fence.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1376",
+   "name": "鱼大",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/fish-large.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1377",
+   "name": "鱼",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/fish.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1378",
+   "name": "地板洞",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/floor-hole.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1379",
+   "name": "地板旧",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/floor-old.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1380",
+   "name": "地板",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/floor.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1381",
+   "name": "草大",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/grass-large.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1382",
+   "name": "草",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/grass.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1383",
+   "name": "金属面板窄",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/metal-panel-narrow.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1384",
+   "name": "金属面板螺丝半",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/metal-panel-screws-half.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1385",
+   "name": "金属面板螺丝窄",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/metal-panel-screws-narrow.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1386",
+   "name": "金属面板螺丝",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/metal-panel-screws.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1387",
+   "name": "金属面板",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/metal-panel.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1388",
+   "name": "地块草大",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/patch-grass-large.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1389",
+   "name": "地块草",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/patch-grass.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1390",
+   "name": "资源木板",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/resource-planks.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1391",
+   "name": "资源石大",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/resource-stone-large.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1392",
+   "name": "资源石",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/resource-stone.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1393",
+   "name": "资源木",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/resource-wood.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1394",
+   "name": "rockA",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/rock-a.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1395",
+   "name": "rockB",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/rock-b.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1396",
+   "name": "rockC",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/rock-c.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1397",
+   "name": "rock平草",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/rock-flat-grass.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1398",
+   "name": "rock平",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/rock-flat.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1399",
+   "name": "rock沙A",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/rock-sand-a.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1400",
+   "name": "rock沙B",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/rock-sand-b.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1401",
+   "name": "rock沙C",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/rock-sand-c.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1402",
+   "name": "路牌单",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/signpost-single.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1403",
+   "name": "路牌",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/signpost.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1404",
+   "name": "结构件帆布",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/structure-canvas.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1405",
+   "name": "结构件地板",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/structure-floor.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1406",
+   "name": "结构件金属门洞",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/structure-metal-doorway.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1407",
+   "name": "结构件金属地板",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/structure-metal-floor.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1408",
+   "name": "结构件金属屋顶",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/structure-metal-roof.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1409",
+   "name": "结构件金属墙",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/structure-metal-wall.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1410",
+   "name": "结构件金属",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/structure-metal.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1411",
+   "name": "结构件屋顶",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/structure-roof.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1412",
+   "name": "结构件",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/structure.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1413",
+   "name": "帐篷帆布半",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/tent-canvas-half.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1414",
+   "name": "帐篷帆布",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/tent-canvas.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1415",
+   "name": "帐篷",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/tent.glb",
+   "kind": "3D建筑模块"
+  },
+  {
+   "asset_id": "1416",
+   "name": "工具斧强化",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/tool-axe-upgraded.glb",
+   "kind": "3D工具模型"
+  },
+  {
+   "asset_id": "1417",
+   "name": "工具斧",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/tool-axe.glb",
+   "kind": "3D工具模型"
+  },
+  {
+   "asset_id": "1418",
+   "name": "工具锤强化",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/tool-hammer-upgraded.glb",
+   "kind": "3D工具模型"
+  },
+  {
+   "asset_id": "1419",
+   "name": "工具锤",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/tool-hammer.glb",
+   "kind": "3D工具模型"
+  },
+  {
+   "asset_id": "1420",
+   "name": "工具锄强化",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/tool-hoe-upgraded.glb",
+   "kind": "3D工具模型"
+  },
+  {
+   "asset_id": "1421",
+   "name": "工具锄",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/tool-hoe.glb",
+   "kind": "3D工具模型"
+  },
+  {
+   "asset_id": "1422",
+   "name": "工具镐强化",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/tool-pickaxe-upgraded.glb",
+   "kind": "3D工具模型"
+  },
+  {
+   "asset_id": "1423",
+   "name": "工具镐",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/tool-pickaxe.glb",
+   "kind": "3D工具模型"
+  },
+  {
+   "asset_id": "1424",
+   "name": "工具铲强化",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/tool-shovel-upgraded.glb",
+   "kind": "3D工具模型"
+  },
+  {
+   "asset_id": "1425",
+   "name": "工具铲",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/tool-shovel.glb",
+   "kind": "3D工具模型"
+  },
+  {
+   "asset_id": "1426",
+   "name": "树秋高",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/tree-autumn-tall.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1427",
+   "name": "树秋树干",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/tree-autumn-trunk.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1428",
+   "name": "树秋",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/tree-autumn.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1429",
+   "name": "树原木小",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/tree-log-small.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1430",
+   "name": "树原木",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/tree-log.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1431",
+   "name": "树高",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/tree-tall.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1432",
+   "name": "树树干",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/tree-trunk.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1433",
+   "name": "树",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/tree.glb",
+   "kind": "3D模型"
+  },
+  {
+   "asset_id": "1434",
+   "name": "工作台铁砧",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/workbench-anvil.glb",
+   "kind": "3D家具模型"
+  },
+  {
+   "asset_id": "1435",
+   "name": "工作台磨盘",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/workbench-grind.glb",
+   "kind": "3D家具模型"
+  },
+  {
+   "asset_id": "1436",
+   "name": "工作台",
+   "pack": "kenney-survival-kit",
+   "pack_dir": "kenney-survival-kit",
+   "file": "kenney-survival-kit/models/workbench.glb",
+   "kind": "3D家具模型"
   }
  ]
 }
