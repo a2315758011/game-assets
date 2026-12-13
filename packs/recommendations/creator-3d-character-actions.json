@@ -370,6 +370,74 @@
       "warehouse_path": "packs/kaykit-skeletons",
       "official_page": "https://kaylousberg.itch.io/kaykit-skeletons",
       "notes": "已解析 Skeleton_Mage.glb 的 GLB JSON chunk，确认实际 95 段动画名称；manifest 原 anims 只列 8 项，属于元数据不完整，不能据此判断只有 8 段。4 个角色文件均存在且大小与 manifest 一致；380 为角色×动画实例数。"
+    },
+    {
+      "id": "rokoko-sports-12",
+      "name": "Rokoko 12 Free Sports Animations",
+      "creator": "Rokoko / Sam Lazarus",
+      "status": "official_link_only",
+      "license": "Rokoko 免费资源条款；官方页面明确允许商业项目使用，非 CC0",
+      "clip_count": 12,
+      "format": [
+        "FBX"
+      ],
+      "skeleton": "Mixamo",
+      "fps": 30,
+      "official_page": "https://www.rokoko.com/resources/rokoko-mocap-12-free-sports-animations",
+      "download_page": "https://drive.google.com/drive/folders/1lazpVXEa5Om8lEBmCUDGxueZdUgLnBr4",
+      "notes": "12 段全身运动捕捉，包含手指动作；Mixamo 骨架，可重定向，30 FPS。官方页面明确允许用于商业项目。Google Drive 文件夹为官方页面的下载入口；尚未下载镜像。"
+    },
+    {
+      "id": "rokoko-motion-library-fight-weapons-10",
+      "name": "Rokoko Motion Library · 10 Fight & Weapon Motions",
+      "creator": "Rokoko Motion Library",
+      "status": "official_link_only",
+      "license": "Rokoko 免费资源条款；Rokoko 263 免费动捕资源总页声明可用于商业项目，非 CC0；导入前复核单项条款",
+      "clip_count": 10,
+      "official_page": "https://www.rokoko.com/resources/motion-library-10-free-fight-and-weapon-animations",
+      "download_page": "https://media.rokoko.com/MotionLibrary_Weapons.zip",
+      "notes": "10 段战斗与武器操作动捕。官方页面提供直接 ZIP 入口；页面未列出骨架、帧率及 ZIP 内文件格式，待下载后核验。当前网络环境无法取回 ZIP，未入库。"
+    },
+    {
+      "id": "rokoko-motion-library-walkcycles-10",
+      "name": "Rokoko Motion Library · 10 Walk Cycle Motions",
+      "creator": "Rokoko Motion Library",
+      "status": "official_link_only",
+      "license": "Rokoko 免费资源条款；Rokoko 263 免费动捕资源总页声明可用于商业项目，非 CC0；导入前复核单项条款",
+      "clip_count": 10,
+      "official_page": "https://www.rokoko.com/resources/motion-library-10-free-walk-cycle-motion-assets",
+      "download_page": "https://media.rokoko.com/MotionLibrary_WalkCycles.zip",
+      "notes": "10 段步态循环，官方介绍强调专业表演者与动捕人员优化；页面未列出骨架、帧率及 ZIP 内文件格式，待下载后核验。当前网络环境无法取回 ZIP，未入库。"
+    },
+    {
+      "id": "rokoko-motion-library-eric-jacobus-10",
+      "name": "Rokoko Motion Library · Eric Jacobus 10 Motion Assets",
+      "creator": "Rokoko / Eric Jacobus",
+      "status": "official_link_only",
+      "license": "Rokoko 免费资源条款；Rokoko 263 免费动捕资源总页声明可用于商业项目，非 CC0；导入前复核单项条款",
+      "clip_count": 10,
+      "official_page": "https://www.rokoko.com/resources/motion-library-10-free-motion-assets-from-eric-jacobus-god-of-war",
+      "download_page": "https://media.rokoko.com/MotionLibrary_EricJacobus.zip",
+      "notes": "10 段由动作捕捉演员 Eric Jacobus 录制的动作资源，适合优先评估近战/动作游戏用途；页面未列出骨架、帧率及 ZIP 内文件格式，待下载后核验。当前网络环境无法取回 ZIP，未入库。"
+    },
+    {
+      "id": "rokoko-tv-themed",
+      "name": "Rokoko Free TV-Themed Mocap Animations",
+      "creator": "Rokoko / Sam Lazarus",
+      "status": "official_link_only",
+      "license": "Rokoko 免费资源条款；官方页面明确允许商业项目使用，非 CC0",
+      "format": [
+        "FBX"
+      ],
+      "skeletons": [
+        "Mixamo",
+        "Unreal Engine",
+        "Human IK"
+      ],
+      "fps": 30,
+      "official_page": "https://www.rokoko.com/resources/rokoko-mocap-free-tv-themed-animations",
+      "download_page": "https://drive.google.com/drive/folders/10Ep0g6yKrKq2dt3UU_I4UCT3_CPlMXvk",
+      "notes": "TV 真人秀、法庭、纪录片等表演型动作；FBX，Mixamo/Unreal/Human IK 骨架，30 FPS。官方页面明确允许商业使用；官方页面未公布动作总数，暂不填 clip_count。尚未下载镜像。"
     }
   ]
 }
