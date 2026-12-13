@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-13",
+  "method": "Official EvonX procedural animation definitions evaluated with Three.js r160 and exported through GLTFExporter; all 12 exported GLBs reloaded with the asset-museum GLTFLoader and played using AnimationMixer for 0.37 seconds.",
+  "rig_bones": 24,
+  "fps": 30,
+  "clip_count": 12,
+  "clip_runtime_pass": 12,
+  "clip_runtime_fail": 0,
+  "combined_bundle_animation_count": 12,
+  "all_tracks_bound": true,
+  "all_pose_changes_detected": true,
+  "visual_webgl": "not_verified"
+}

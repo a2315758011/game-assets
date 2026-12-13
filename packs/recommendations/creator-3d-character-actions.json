@@ -298,7 +298,7 @@
       "id": "evonx-free-3d-animations-12",
       "name": "EvonX Free 3D Animations",
       "creator": "EvonX Team",
-      "status": "official_link_only",
+      "status": "imported",
       "license": "CC0 1.0 Universal",
       "clip_count": 12,
       "format": [
@@ -308,7 +308,17 @@
       "fps": 30,
       "official_page": "https://evonx.ai/tools/free-animations",
       "download_page": "https://evonx.ai/tools/free-animations",
-      "notes": "12 段程序化关键帧动作：Idle、Walk、Run、Jump、Wave、Dance、Punch、Kick、Crouch Idle、Victory、Zombie Walk、Fall Down。GLB 内含蒙皮人形、24 骨骼与动画；原生适配 EvonX auto-rigger 骨架，其他人形需重定向。CC0，可商用；不是动捕资源。尚未下载镜像入库。"
+      "notes": "已从官方 EvonX 工具内置程序化动作定义导出12个独立GLB、1个静态参考人形和1个12动作合并GLB。每段均为24骨骼、30 FPS名义采样，12/12通过博物馆GLTFLoader与AnimationMixer播放测试。7个动作名与已入库Quaternius动作精确重名，去重不计新动作；新增精确动作名5个。另标注5个语义相近项。程序化关键帧，不是动捕；CC0 1.0。",
+      "warehouse_path": "packs/evonx-free-3d-animations-12",
+      "warehouse_formats": [
+        "GLB"
+      ],
+      "imported_animation_instances": 12,
+      "unique_new_animation_count": 5,
+      "exact_duplicate_count": 7,
+      "reference_model_file": "models/EvonX_Blank_Character.glb",
+      "bundle_file": "bundles/EvonX_All_12_Animations.glb",
+      "source_archive_sha256": "9cd4e159655edfb5afe9d3715560d1eb21023e0c12011cf688068a0676422a6b"
     },
     {
       "id": "kinemiq-mocap-285",

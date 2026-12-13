@@ -1,6 +1,6 @@
 {
   "说明": "素材编号总表：编号一旦分配永不复用、永不改号，新素材追加最大号；游戏侧按编号或 asset_id 取件。",
-  "count": 3834,
+  "count": 3847,
   "items": [
     {
       "asset_id": "001",
@@ -26066,6 +26066,110 @@
       "pack_dir": "polyyai-3d-zombies-pack",
       "file": "packs/polyyai-3d-zombies-pack/models/zombie_yellow_hoodie.glb",
       "kind": "3D角色模型（含骨骼动画）"
+    },
+    {
+      "asset_id": "3835",
+      "name": "待机",
+      "pack": "EvonX Free 3D Animations",
+      "pack_dir": "evonx-free-3d-animations-12",
+      "file": "packs/evonx-free-3d-animations-12/animations/idle.glb",
+      "kind": "3D角色动作（含24骨骼参考人形）"
+    },
+    {
+      "asset_id": "3836",
+      "name": "行走",
+      "pack": "EvonX Free 3D Animations",
+      "pack_dir": "evonx-free-3d-animations-12",
+      "file": "packs/evonx-free-3d-animations-12/animations/walk.glb",
+      "kind": "3D角色动作（含24骨骼参考人形）"
+    },
+    {
+      "asset_id": "3837",
+      "name": "奔跑",
+      "pack": "EvonX Free 3D Animations",
+      "pack_dir": "evonx-free-3d-animations-12",
+      "file": "packs/evonx-free-3d-animations-12/animations/run.glb",
+      "kind": "3D角色动作（含24骨骼参考人形）"
+    },
+    {
+      "asset_id": "3838",
+      "name": "跳跃",
+      "pack": "EvonX Free 3D Animations",
+      "pack_dir": "evonx-free-3d-animations-12",
+      "file": "packs/evonx-free-3d-animations-12/animations/jump.glb",
+      "kind": "3D角色动作（含24骨骼参考人形）"
+    },
+    {
+      "asset_id": "3839",
+      "name": "挥手",
+      "pack": "EvonX Free 3D Animations",
+      "pack_dir": "evonx-free-3d-animations-12",
+      "file": "packs/evonx-free-3d-animations-12/animations/wave.glb",
+      "kind": "3D角色动作（含24骨骼参考人形）"
+    },
+    {
+      "asset_id": "3840",
+      "name": "舞蹈",
+      "pack": "EvonX Free 3D Animations",
+      "pack_dir": "evonx-free-3d-animations-12",
+      "file": "packs/evonx-free-3d-animations-12/animations/dance.glb",
+      "kind": "3D角色动作（含24骨骼参考人形）"
+    },
+    {
+      "asset_id": "3841",
+      "name": "出拳",
+      "pack": "EvonX Free 3D Animations",
+      "pack_dir": "evonx-free-3d-animations-12",
+      "file": "packs/evonx-free-3d-animations-12/animations/punch.glb",
+      "kind": "3D角色动作（含24骨骼参考人形）"
+    },
+    {
+      "asset_id": "3842",
+      "name": "踢腿",
+      "pack": "EvonX Free 3D Animations",
+      "pack_dir": "evonx-free-3d-animations-12",
+      "file": "packs/evonx-free-3d-animations-12/animations/kick.glb",
+      "kind": "3D角色动作（含24骨骼参考人形）"
+    },
+    {
+      "asset_id": "3843",
+      "name": "蹲姿待机",
+      "pack": "EvonX Free 3D Animations",
+      "pack_dir": "evonx-free-3d-animations-12",
+      "file": "packs/evonx-free-3d-animations-12/animations/crouch.glb",
+      "kind": "3D角色动作（含24骨骼参考人形）"
+    },
+    {
+      "asset_id": "3844",
+      "name": "胜利动作",
+      "pack": "EvonX Free 3D Animations",
+      "pack_dir": "evonx-free-3d-animations-12",
+      "file": "packs/evonx-free-3d-animations-12/animations/victory.glb",
+      "kind": "3D角色动作（含24骨骼参考人形）"
+    },
+    {
+      "asset_id": "3845",
+      "name": "僵尸行走",
+      "pack": "EvonX Free 3D Animations",
+      "pack_dir": "evonx-free-3d-animations-12",
+      "file": "packs/evonx-free-3d-animations-12/animations/zombie.glb",
+      "kind": "3D角色动作（含24骨骼参考人形）"
+    },
+    {
+      "asset_id": "3846",
+      "name": "倒地",
+      "pack": "EvonX Free 3D Animations",
+      "pack_dir": "evonx-free-3d-animations-12",
+      "file": "packs/evonx-free-3d-animations-12/animations/death.glb",
+      "kind": "3D角色动作（含24骨骼参考人形）"
+    },
+    {
+      "asset_id": "3847",
+      "name": "EvonX 空白人形参考模型",
+      "pack": "EvonX Free 3D Animations",
+      "pack_dir": "evonx-free-3d-animations-12",
+      "file": "packs/evonx-free-3d-animations-12/models/EvonX_Blank_Character.glb",
+      "kind": "3D骨架参考模型"
     }
   ]
 }

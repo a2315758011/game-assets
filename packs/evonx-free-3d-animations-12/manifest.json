@@ -1,0 +1,549 @@
+{
+  "name": "EvonX Free 3D Animations（12段程序化动作）",
+  "id": "evonx-free-3d-animations-12",
+  "source": "EvonX",
+  "officialPage": "https://evonx.ai/tools/free-animations",
+  "exportMethod": "Official EvonX page animation definitions exported through Three.js GLTFExporter using the default blank humanoid preset.",
+  "license": "CC0 1.0 Universal",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fps": 30,
+  "skeleton": "24-bone EvonX humanoid",
+  "procedural": true,
+  "motionCapture": false,
+  "animationCount": 12,
+  "animationInstances": 12,
+  "uniqueNewAnimationCount": 5,
+  "exactDuplicateCount": 7,
+  "deduplicationPolicy": "Exact normalized-name duplicates are linked to existing warehouse clips; semantically similar but differently named clips are retained and flagged as variants.",
+  "semanticOverlapCandidates": {
+    "Dance": {
+      "pack": "quaternius-universal-animation-library",
+      "animation": "Dance_Loop"
+    },
+    "Kick": {
+      "pack": "kaykit-character-animations",
+      "animation": "Melee_Unarmed_Kick"
+    },
+    "Crouch idle": {
+      "pack": "quaternius-universal-animation-library",
+      "animation": "Crouch_Idle_Loop"
+    },
+    "Zombie walk": {
+      "pack": "quaternius-universal-animation-library-2",
+      "animation": "Zombie_Walk_Fwd_Loop"
+    },
+    "Fall down": {
+      "note": "Possible semantic overlap with existing death/fall clips; no exact normalized-name match."
+    }
+  },
+  "loopingAnimations": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Jump",
+    "Wave",
+    "Dance",
+    "Punch",
+    "Kick",
+    "Crouch idle",
+    "Victory",
+    "Zombie walk"
+  ],
+  "oneShotAnimations": [
+    "Fall down"
+  ],
+  "bundleFile": "bundles/EvonX_All_12_Animations.glb",
+  "bundleFileSize": 661424,
+  "bundleSha256": "4bb95a71690f8614712a8f40151e09f03ab9fa2d5d78352d3170f839d51a709d",
+  "bundleAnimationCount": 12,
+  "bundleObservedFps": [
+    30.0,
+    30.3
+  ],
+  "referenceModelFile": "models/EvonX_Blank_Character.glb",
+  "ingestArchive": {
+    "file": "EvonX_Free_3D_Animations.zip",
+    "size": 500810,
+    "sha256": "9cd4e159655edfb5afe9d3715560d1eb21023e0c12011cf688068a0676422a6b"
+  },
+  "items": [
+    {
+      "asset_id": "3835",
+      "name": "待机",
+      "english_name": "Idle",
+      "kind": "3D角色动作（含24骨骼参考人形）",
+      "category": "人形动作",
+      "sourceUrl": "https://evonx.ai/tools/free-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 504948,
+      "anims": [
+        "Idle"
+      ],
+      "sourcePack": "EvonX Free 3D Animations",
+      "sourcePlatform": "EvonX",
+      "attributionRequired": false,
+      "file": "animations/idle.glb",
+      "sha256": "3a4751cae284eaa1ca13a2b06af4ae4f008d166a2199c517f80a5bf50e060593",
+      "fps": 30,
+      "observedFps": [
+        30.0
+      ],
+      "skeleton": "24-bone EvonX humanoid",
+      "boneCount": 24,
+      "meshCount": 1,
+      "triangleCount": 0,
+      "procedural": true,
+      "motionCapture": false,
+      "loopingAnims": [
+        "Idle"
+      ],
+      "oneShotAnims": [],
+      "uniqueNewAction": false,
+      "duplicate_of": {
+        "pack": "quaternius-ultimate-animated-characters",
+        "animation": "Idle"
+      }
+    },
+    {
+      "asset_id": "3836",
+      "name": "行走",
+      "english_name": "Walk",
+      "kind": "3D角色动作（含24骨骼参考人形）",
+      "category": "人形动作",
+      "sourceUrl": "https://evonx.ai/tools/free-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 503276,
+      "anims": [
+        "Walk"
+      ],
+      "sourcePack": "EvonX Free 3D Animations",
+      "sourcePlatform": "EvonX",
+      "attributionRequired": false,
+      "file": "animations/walk.glb",
+      "sha256": "0bdc1c655bf0eaec0494778d54f0a33100a8ed81eadf31339bf36746d70c2bbe",
+      "fps": 30,
+      "observedFps": [
+        30.0
+      ],
+      "skeleton": "24-bone EvonX humanoid",
+      "boneCount": 24,
+      "meshCount": 1,
+      "triangleCount": 0,
+      "procedural": true,
+      "motionCapture": false,
+      "loopingAnims": [
+        "Walk"
+      ],
+      "oneShotAnims": [],
+      "uniqueNewAction": false,
+      "duplicate_of": {
+        "pack": "quaternius-ultimate-animated-characters",
+        "animation": "Walk"
+      }
+    },
+    {
+      "asset_id": "3837",
+      "name": "奔跑",
+      "english_name": "Run",
+      "kind": "3D角色动作（含24骨骼参考人形）",
+      "category": "人形动作",
+      "sourceUrl": "https://evonx.ai/tools/free-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 500908,
+      "anims": [
+        "Run"
+      ],
+      "sourcePack": "EvonX Free 3D Animations",
+      "sourcePlatform": "EvonX",
+      "attributionRequired": false,
+      "file": "animations/run.glb",
+      "sha256": "0b1ae05156293ce87d15342824f48f9705e3d2d74038404b6b5b0baa5f0359fc",
+      "fps": 30,
+      "observedFps": [
+        30.3
+      ],
+      "skeleton": "24-bone EvonX humanoid",
+      "boneCount": 24,
+      "meshCount": 1,
+      "triangleCount": 0,
+      "procedural": true,
+      "motionCapture": false,
+      "loopingAnims": [
+        "Run"
+      ],
+      "oneShotAnims": [],
+      "uniqueNewAction": false,
+      "duplicate_of": {
+        "pack": "quaternius-ultimate-animated-characters",
+        "animation": "Run"
+      }
+    },
+    {
+      "asset_id": "3838",
+      "name": "跳跃",
+      "english_name": "Jump",
+      "kind": "3D角色动作（含24骨骼参考人形）",
+      "category": "人形动作",
+      "sourceUrl": "https://evonx.ai/tools/free-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 501300,
+      "anims": [
+        "Jump"
+      ],
+      "sourcePack": "EvonX Free 3D Animations",
+      "sourcePlatform": "EvonX",
+      "attributionRequired": false,
+      "file": "animations/jump.glb",
+      "sha256": "f41f8cf47c6d8b5d3e7779a875691b42e33562580e8df8b2e6c01c71d0012149",
+      "fps": 30,
+      "observedFps": [
+        30.0
+      ],
+      "skeleton": "24-bone EvonX humanoid",
+      "boneCount": 24,
+      "meshCount": 1,
+      "triangleCount": 0,
+      "procedural": true,
+      "motionCapture": false,
+      "loopingAnims": [
+        "Jump"
+      ],
+      "oneShotAnims": [],
+      "uniqueNewAction": false,
+      "duplicate_of": {
+        "pack": "quaternius-ultimate-animated-characters",
+        "animation": "Jump"
+      }
+    },
+    {
+      "asset_id": "3839",
+      "name": "挥手",
+      "english_name": "Wave",
+      "kind": "3D角色动作（含24骨骼参考人形）",
+      "category": "人形动作",
+      "sourceUrl": "https://evonx.ai/tools/free-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 499228,
+      "anims": [
+        "Wave"
+      ],
+      "sourcePack": "EvonX Free 3D Animations",
+      "sourcePlatform": "EvonX",
+      "attributionRequired": false,
+      "file": "animations/wave.glb",
+      "sha256": "0cf74a8939a7f6a6def6f30de5ea177ec048fa38fa2753c90520bcb7b3371534",
+      "fps": 30,
+      "observedFps": [
+        30.0
+      ],
+      "skeleton": "24-bone EvonX humanoid",
+      "boneCount": 24,
+      "meshCount": 1,
+      "triangleCount": 0,
+      "procedural": true,
+      "motionCapture": false,
+      "loopingAnims": [
+        "Wave"
+      ],
+      "oneShotAnims": [],
+      "uniqueNewAction": false,
+      "duplicate_of": {
+        "pack": "quaternius-zombie-apocalypse-kit",
+        "animation": "Wave"
+      }
+    },
+    {
+      "asset_id": "3840",
+      "name": "舞蹈",
+      "english_name": "Dance",
+      "kind": "3D角色动作（含24骨骼参考人形）",
+      "category": "人形动作",
+      "sourceUrl": "https://evonx.ai/tools/free-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 509060,
+      "anims": [
+        "Dance"
+      ],
+      "sourcePack": "EvonX Free 3D Animations",
+      "sourcePlatform": "EvonX",
+      "attributionRequired": false,
+      "file": "animations/dance.glb",
+      "sha256": "e523cf4efcf165b2e82424c6163ee122cd4190e5d1ad3e37874d1d77e824c9a4",
+      "fps": 30,
+      "observedFps": [
+        30.0
+      ],
+      "skeleton": "24-bone EvonX humanoid",
+      "boneCount": 24,
+      "meshCount": 1,
+      "triangleCount": 0,
+      "procedural": true,
+      "motionCapture": false,
+      "loopingAnims": [
+        "Dance"
+      ],
+      "oneShotAnims": [],
+      "uniqueNewAction": true,
+      "semanticOverlapCandidate": {
+        "pack": "quaternius-universal-animation-library",
+        "animation": "Dance_Loop"
+      }
+    },
+    {
+      "asset_id": "3841",
+      "name": "出拳",
+      "english_name": "Punch",
+      "kind": "3D角色动作（含24骨骼参考人形）",
+      "category": "人形动作",
+      "sourceUrl": "https://evonx.ai/tools/free-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 499628,
+      "anims": [
+        "Punch"
+      ],
+      "sourcePack": "EvonX Free 3D Animations",
+      "sourcePlatform": "EvonX",
+      "attributionRequired": false,
+      "file": "animations/punch.glb",
+      "sha256": "8b2790d5f41f55e8d9ee4b054d56e0d3cdfedf4cf689fb19d11884385896f33d",
+      "fps": 30,
+      "observedFps": [
+        30.0
+      ],
+      "skeleton": "24-bone EvonX humanoid",
+      "boneCount": 24,
+      "meshCount": 1,
+      "triangleCount": 0,
+      "procedural": true,
+      "motionCapture": false,
+      "loopingAnims": [
+        "Punch"
+      ],
+      "oneShotAnims": [],
+      "uniqueNewAction": false,
+      "duplicate_of": {
+        "pack": "quaternius-zombie-apocalypse-kit",
+        "animation": "Punch"
+      }
+    },
+    {
+      "asset_id": "3842",
+      "name": "踢腿",
+      "english_name": "Kick",
+      "kind": "3D角色动作（含24骨骼参考人形）",
+      "category": "人形动作",
+      "sourceUrl": "https://evonx.ai/tools/free-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 499548,
+      "anims": [
+        "Kick"
+      ],
+      "sourcePack": "EvonX Free 3D Animations",
+      "sourcePlatform": "EvonX",
+      "attributionRequired": false,
+      "file": "animations/kick.glb",
+      "sha256": "87878fff3b4c5537c163f5b1453cae567d27c8120453a1824796d38a27813e7d",
+      "fps": 30,
+      "observedFps": [
+        30.0
+      ],
+      "skeleton": "24-bone EvonX humanoid",
+      "boneCount": 24,
+      "meshCount": 1,
+      "triangleCount": 0,
+      "procedural": true,
+      "motionCapture": false,
+      "loopingAnims": [
+        "Kick"
+      ],
+      "oneShotAnims": [],
+      "uniqueNewAction": true,
+      "semanticOverlapCandidate": {
+        "pack": "kaykit-character-animations",
+        "animation": "Melee_Unarmed_Kick"
+      }
+    },
+    {
+      "asset_id": "3843",
+      "name": "蹲姿待机",
+      "english_name": "Crouch idle",
+      "kind": "3D角色动作（含24骨骼参考人形）",
+      "category": "人形动作",
+      "sourceUrl": "https://evonx.ai/tools/free-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 511084,
+      "anims": [
+        "Crouch idle"
+      ],
+      "sourcePack": "EvonX Free 3D Animations",
+      "sourcePlatform": "EvonX",
+      "attributionRequired": false,
+      "file": "animations/crouch.glb",
+      "sha256": "3f48c3aa0e7a617e73f917178792ab7099d627794fb35afdc873981a46965c4e",
+      "fps": 30,
+      "observedFps": [
+        30.0
+      ],
+      "skeleton": "24-bone EvonX humanoid",
+      "boneCount": 24,
+      "meshCount": 1,
+      "triangleCount": 0,
+      "procedural": true,
+      "motionCapture": false,
+      "loopingAnims": [
+        "Crouch idle"
+      ],
+      "oneShotAnims": [],
+      "uniqueNewAction": true,
+      "semanticOverlapCandidate": {
+        "pack": "quaternius-universal-animation-library",
+        "animation": "Crouch_Idle_Loop"
+      }
+    },
+    {
+      "asset_id": "3844",
+      "name": "胜利动作",
+      "english_name": "Victory",
+      "kind": "3D角色动作（含24骨骼参考人形）",
+      "category": "人形动作",
+      "sourceUrl": "https://evonx.ai/tools/free-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 502280,
+      "anims": [
+        "Victory"
+      ],
+      "sourcePack": "EvonX Free 3D Animations",
+      "sourcePlatform": "EvonX",
+      "attributionRequired": false,
+      "file": "animations/victory.glb",
+      "sha256": "6f956b1265d5e95b7599c6edfaede331062f76d1c6a7379ab9bcfd08618dc3e2",
+      "fps": 30,
+      "observedFps": [
+        30.0
+      ],
+      "skeleton": "24-bone EvonX humanoid",
+      "boneCount": 24,
+      "meshCount": 1,
+      "triangleCount": 0,
+      "procedural": true,
+      "motionCapture": false,
+      "loopingAnims": [
+        "Victory"
+      ],
+      "oneShotAnims": [],
+      "uniqueNewAction": false,
+      "duplicate_of": {
+        "pack": "quaternius-ultimate-animated-characters",
+        "animation": "Victory"
+      }
+    },
+    {
+      "asset_id": "3845",
+      "name": "僵尸行走",
+      "english_name": "Zombie walk",
+      "kind": "3D角色动作（含24骨骼参考人形）",
+      "category": "人形动作",
+      "sourceUrl": "https://evonx.ai/tools/free-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 511288,
+      "anims": [
+        "Zombie walk"
+      ],
+      "sourcePack": "EvonX Free 3D Animations",
+      "sourcePlatform": "EvonX",
+      "attributionRequired": false,
+      "file": "animations/zombie.glb",
+      "sha256": "d796bd092ba2e9c9e9a1363cbe7785a241ce9b0bf4effb40fa75042c6c57c491",
+      "fps": 30,
+      "observedFps": [
+        30.0
+      ],
+      "skeleton": "24-bone EvonX humanoid",
+      "boneCount": 24,
+      "meshCount": 1,
+      "triangleCount": 0,
+      "procedural": true,
+      "motionCapture": false,
+      "loopingAnims": [
+        "Zombie walk"
+      ],
+      "oneShotAnims": [],
+      "uniqueNewAction": true,
+      "semanticOverlapCandidate": {
+        "pack": "quaternius-universal-animation-library-2",
+        "animation": "Zombie_Walk_Fwd_Loop"
+      }
+    },
+    {
+      "asset_id": "3846",
+      "name": "倒地",
+      "english_name": "Fall down",
+      "kind": "3D角色动作（含24骨骼参考人形）",
+      "category": "人形动作",
+      "sourceUrl": "https://evonx.ai/tools/free-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 500612,
+      "anims": [
+        "Fall down"
+      ],
+      "sourcePack": "EvonX Free 3D Animations",
+      "sourcePlatform": "EvonX",
+      "attributionRequired": false,
+      "file": "animations/death.glb",
+      "sha256": "939e156ffcedf405e0bdebe8ee8637c1516e91b08b4f3e39e77e22181aa99f6d",
+      "fps": 30,
+      "observedFps": [
+        30.0
+      ],
+      "skeleton": "24-bone EvonX humanoid",
+      "boneCount": 24,
+      "meshCount": 1,
+      "triangleCount": 0,
+      "procedural": true,
+      "motionCapture": false,
+      "loopingAnims": [],
+      "oneShotAnims": [
+        "Fall down"
+      ],
+      "uniqueNewAction": true,
+      "semanticOverlapCandidate": {
+        "note": "Possible semantic overlap with existing death/fall clips; no exact normalized-name match."
+      }
+    },
+    {
+      "asset_id": "3847",
+      "name": "EvonX 空白人形参考模型",
+      "english_name": "EvonX_Blank_Character",
+      "kind": "3D骨架参考模型",
+      "category": "人形骨架",
+      "sourceUrl": "https://evonx.ai/tools/free-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 489776,
+      "anims": [],
+      "sourcePack": "EvonX Free 3D Animations",
+      "sourcePlatform": "EvonX",
+      "attributionRequired": false,
+      "file": "models/EvonX_Blank_Character.glb",
+      "sha256": "195aa31e305554c36833fa809df7220be8b20b7799174b9cdf45c77b9a965dff",
+      "fps": 30,
+      "skeleton": "24-bone EvonX humanoid",
+      "boneCount": 24,
+      "meshCount": 1,
+      "triangleCount": 0,
+      "referenceOnly": true
+    }
+  ]
+}
