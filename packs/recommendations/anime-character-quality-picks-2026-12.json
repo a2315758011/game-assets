@@ -12,6 +12,30 @@
   ],
   "candidates": [
     {
+      "id": "neon-nova-enhanced-anime-character",
+      "name": "Neon Nova Enhanced – Expressive Animated Anime Character",
+      "source": "Fab",
+      "url": "https://www.fab.com/listings/2dfc68fe-458c-41b0-bb3a-79b6dab16c91",
+      "acquisitionStatus": "重点外部候选；未购买、未下载、未导入",
+      "license": "Fab 商品许可档位与价格尚未从当前页面独立确认；购买前核对当前商品许可、商业使用范围与源文件再分发限制",
+      "formats": [
+        "FBX",
+        "GLB",
+        "BLEND（页面描述称包含 Blender 动作库，需核对实际交付）"
+      ],
+      "technicalNotes": "商品页面搜索摘要声明：103 骨骼角色骨架、32 根专用面部骨骼、52 个 ARKit 命名 BlendShape、15 个口型 Viseme、28 组面部表情预设、117 个 FBX/GLB 动画（Blender 动作库 118 个）、4 档 LOD、头发后束与服装带子次级动态烘焙、2K PBR 贴图，并包含 Root Motion 与原地移动两种动作版本。",
+      "visualStatus": "商品预览尚未完成逐图验收；不能认定达到原神级。",
+      "evaluation": "目前发现的技术规格最完整候选之一，特别适合检查动作库、面部系统和 LOD 是否真实可用。需警惕动作数量不等于动作质量，且烘焙的头发/服装动态未必能满足 Cocos 实时物理需求。",
+      "nextChecks": [
+        "取得完整预览并检查脸部、发束、服装层级和整体造型",
+        "购买前核对 117 个动画是否为独立可重定向 Clip，是否有 Root Motion 元数据",
+        "核对 4 档 LOD 的面数与材质槽变化",
+        "确认 BlendShape 在 GLB/FBX 导出后完整保留",
+        "验证头发/服装动态是否为骨骼动画还是烘焙效果",
+        "核对商品许可与最终交付格式"
+      ]
+    },
+    {
       "id": "amara-stylized-female-625-blendshapes",
       "name": "Amara – Stylized Female Game Character",
       "source": "Fab / Shahzaib Ahmed",
@@ -96,6 +120,27 @@
         "向作者确认三角面、贴图分辨率、文件格式与动画内容",
         "确认商业许可适用范围",
         "验证面部变形导出"
+      ]
+    },
+    {
+      "id": "anime-warrior-girl-rpg-rigged-character",
+      "name": "Anime Warrior Girl – RPG Rigged Character",
+      "source": "ArtStation Marketplace / LessaB3D",
+      "url": "https://www.artstation.com/marketplace/p/0yDz7/anime-warrior-girl-rpg-rigged-character",
+      "acquisitionStatus": "付费外部候选；未购买、未下载、未导入",
+      "license": "Standard Use License；页面显示 USD 29.99，限个人使用及一个商业项目，最多 2,000 次销售或 20,000 次观看；以购买时条款为准",
+      "formats": [
+        "ZIP（页面显示约 160 MB，含 Anime Girl - Warrior - v001.zip）"
+      ],
+      "technicalNotes": "页面/模型信息声明约 194.2K triangles、98.3K vertices；身体与面部 Rig、表情和口型 BlendShape，含盔甲、披风、靴子与风格化材质；页面明确标注无 Shader，目标平台为 Unity/Unreal。",
+      "visualStatus": "尚未完成模型多视图和细节图视觉验收；不能认定达到原神级。",
+      "evaluation": "比基础人形更接近可玩 RPG 角色的结构候选，但无专用 Shader，且面数较高；Cocos 需重新适配材质、LOD 与角色渲染。",
+      "nextChecks": [
+        "检查角色面部、盔甲、披风与配色是否达到目标风格",
+        "核验 194.2K triangles 对应完整角色还是最高细分版本",
+        "检查实际 BlendShape、Rig 和动作内容",
+        "确认贴图分辨率、材质数量与源文件",
+        "评估 160 MB 下载包是否包含可编辑源文件和许可说明"
       ]
     }
   ],
