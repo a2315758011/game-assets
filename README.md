@@ -62,9 +62,20 @@ textures/                散装贴图
 | packs/kenney-road-kit | 302 块自包含 glTF 路面模块（直道/弯道/路口/匝道/坡道/斑马线等，可拼装公路高速系统） | CC0 1.0 | Kenney 3D Road Pack（ETdoFresh/kenney.nl 镜像） |
 | packs/kenney-food-kit | 200 件食品与厨房道具 GLB（罐头/汽水罐/酱料瓶/纸袋/外卖盒/面包/果蔬/餐具炊具，可作搜刮物资） | CC0 1.0 | Kenney Food Kit 1.2（ETdoFresh/kenney.nl 镜像） |
 | packs/kenney-nature-kit | 329 件自然环境 GLB（松树/橡树/棕榈树/岩石/草丛/灌木/树桩/木箱/栅栏/池塘，含秋季深色变体） | CC0 1.0 | Kenney Nature Kit 2.1（ETdoFresh/kenney.nl 镜像） |
+| packs/3dassets-dev-mega-weapons | 169 件大型武器库 GLB（机枪/步枪/狙击枪/霰弹枪/手枪/火箭筒/榴弹发射器/地雷/近战武器/瞄具握把配件，121 MB） | CC0 1.0 | 3DAssets.dev 大型武器库 |
+| packs/3dassets-dev-armoured-column | 74 件装甲纵队与野战营地 GLB（坦克/装甲车/卡车/野战帐篷/掩体/油料补给） | CC0 1.0 | 3DAssets.dev 装甲纵队 |
+| packs/3dassets-dev-battle-royale-town | 82 件大逃杀小镇与机场 GLB（街区建筑/加油站/跑道/飞机/空投补给/操作员动作场景） | CC0 1.0 | 3DAssets.dev 大逃杀小镇 |
+| packs/3dassets-dev-missile-silo | 54 件冷战导弹发射井与指挥掩体 GLB（发射井剖切/导弹/电机/天线/指挥设备） | CC0 1.0 | 3DAssets.dev 导弹发射井 |
+| packs/3dassets-dev-trench-line | 97 件 1917 战壕线 GLB（战壕段/射击位/铁丝网/掩蔽壕/帐篷/火炮前车/哑弹） | CC0 1.0 | 3DAssets.dev WW1 Trench Line 1917 |
+| packs/3dassets-dev-mech-hangar | 112 件机甲机库与战斗框架 GLB（机库建筑/维护设备/停机坪/简报室/弹坑沙袋） | CC0 1.0 | 3DAssets.dev 机甲机库 |
+| packs/quaternius-animated-tanks | 4 辆动画坦克（带炮塔旋转/开火动画） | CC0 1.0 | Quaternius Animated Tanks |
+| packs/quaternius-animated-mechs | 4 台动画机甲（Line/Scout/Hopper 等，带行走动画，可换装躯干/腿/臂部件） | CC0 1.0 | Quaternius Animated Mech |
+| packs/quaternius-survival-gear | 53 件生存装备 GLB（急救包/油桶/丙烷罐/篝火/木柴/火把/船桨等） | CC0 1.0 | Quaternius Survival Gear |
+| packs/quaternius-scifi-guns | 35 件科幻枪械组装件（突击步枪/弩整机 + 枪托等可换装零件） | CC0 1.0 | Quaternius Sci-Fi Guns |
 | audio/kenney-impact-sounds | 130 条撞击类音效 OGG（碰撞/碎裂/金属/木质/脚步） | CC0 1.0 | Kenney Impact Sounds（ETdoFresh/kenney.nl 镜像） |
 | audio/kenney-interface-sounds | 100 条 UI 音效 OGG（确认/取消/悬停/开关/错误） | CC0 1.0 | Kenney Interface Sounds（ETdoFresh/kenney.nl 镜像） |
 | audio/kenney-music-jingles | 85 段胜利/失败/提示 jingle OGG（8-bit/打击乐/拨弦/萨克斯/钢弦） | CC0 1.0 | Kenney Music Jingles（ETdoFresh/kenney.nl 镜像） |
+| audio/war-combat-sounds | 152 条战争战斗音效 OGG（射击 84/爆炸 40/载具 28，枪械/炮击/爆炸/坦克引擎等） | CC0 1.0 | free-sfx-library（GitHub 公开镜像） |
 
 ## 3D VFX 特效
 | 目录 | 内容 | 许可 | 来源 |
@@ -76,6 +87,7 @@ textures/                散装贴图
 | vfx/glow-wings-effects | 19 件光效翻页图集：8 色光翼（QQ飞车风发光翅膀）、天使圣盾 20 帧、火焰之怒 5 式、大地冲击 5 式 | CC0 1.0 | cethiel（OpenGameArt） |
 | vfx/combat-skill-effects | 35 件战斗技能特效图集：4 色×5 式武器斩击 20 件、法术 GIF 转图集 10 件（火球/闪电球/黑爆等）、独立光效 5 件（编号 834-868） | CC0 1.0 | Cethiel / mikodrak / rubberduck（OpenGameArt） |
 | vfx/class-combat-effects | 50 件职业战斗特效图集：枪口火焰 10 件（火/离子×5 型）、刀光单帧 12 件、像素法术弹 14 件、能量投射物 5 组、蓄力魔弹 3 件、烟雾隐身+传送光柱、投掷爆炸 4 色（编号 869-918） | CC0 1.0 | Reactorcore / devwizard / Cethiel / mamble / beast / rubberduck / Idylwild（OpenGameArt） |
+| vfx/reactorcore-muzzle-flash | 142 件枪口火焰特效 PNG（多口径枪口焰/火花/烟尘序列帧，像素风，与馆内平滑粒子风格不同，已单独成包） | CC0 1.0 | Reactorcore（OpenGameArt） |
 
 - [Holokat 3D World Effects 使用说明](vfx/holokat-3d-world-effects/README.md)
 - [Blender 25 式特效图集清单](vfx/blender-25-effects/manifest.json)
