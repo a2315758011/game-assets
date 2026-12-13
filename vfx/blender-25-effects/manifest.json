@@ -23,7 +23,8 @@
  "counts": {
   "flipbookAtlases": 40,
   "framesPerAtlas": 30,
-  "grid": "6x5"
+  "grid": "6x5",
+  "note": "网格按实际图幅修正：宽512为4列、768为6列、1024为8列，均5行，帧数=列×行"
  },
  "usage": "每张图集为 6 列 x 5 行共 30 帧；按帧序播放即成爆炸/火焰/冲击波动画。适合做 3D 场景中的广告牌特效。",
  "files": [
@@ -507,8 +508,8 @@
    "name": "preset_ring_blueish",
    "file": "textures/preset_ring_blueish.png",
    "type": "flipbook图集",
-   "grid": "6x5",
-   "frames": 30,
+   "grid": "8x5",
+   "frames": 40,
    "frameSize": [
     128,
     126
@@ -525,8 +526,8 @@
    "name": "preset_ring_fire",
    "file": "textures/preset_ring_fire.png",
    "type": "flipbook图集",
-   "grid": "6x5",
-   "frames": 30,
+   "grid": "8x5",
+   "frames": 40,
    "frameSize": [
     128,
     126
@@ -543,8 +544,8 @@
    "name": "preset_ring_smoke",
    "file": "textures/preset_ring_smoke.png",
    "type": "flipbook图集",
-   "grid": "6x5",
-   "frames": 30,
+   "grid": "8x5",
+   "frames": 40,
    "frameSize": [
     128,
     126
@@ -561,8 +562,8 @@
    "name": "preset_shockwave_blueish",
    "file": "textures/preset_shockwave_blueish.png",
    "type": "flipbook图集",
-   "grid": "6x5",
-   "frames": 30,
+   "grid": "4x5",
+   "frames": 20,
    "frameSize": [
     128,
     126
@@ -579,8 +580,8 @@
    "name": "preset_shockwave_fire",
    "file": "textures/preset_shockwave_fire.png",
    "type": "flipbook图集",
-   "grid": "6x5",
-   "frames": 30,
+   "grid": "4x5",
+   "frames": 20,
    "frameSize": [
     128,
     126
@@ -597,8 +598,8 @@
    "name": "preset_shockwave_smoke",
    "file": "textures/preset_shockwave_smoke.png",
    "type": "flipbook图集",
-   "grid": "6x5",
-   "frames": 30,
+   "grid": "4x5",
+   "frames": 20,
    "frameSize": [
     128,
     126
@@ -615,8 +616,8 @@
    "name": "ring_blueish_flame",
    "file": "textures/ring_blueish_flame.png",
    "type": "flipbook图集",
-   "grid": "6x5",
-   "frames": 30,
+   "grid": "8x5",
+   "frames": 40,
    "frameSize": [
     128,
     126
@@ -633,8 +634,8 @@
    "name": "ring_blueish_smoke",
    "file": "textures/ring_blueish_smoke.png",
    "type": "flipbook图集",
-   "grid": "6x5",
-   "frames": 30,
+   "grid": "8x5",
+   "frames": 40,
    "frameSize": [
     128,
     126
@@ -651,8 +652,8 @@
    "name": "ring_fire",
    "file": "textures/ring_fire.png",
    "type": "flipbook图集",
-   "grid": "6x5",
-   "frames": 30,
+   "grid": "8x5",
+   "frames": 40,
    "frameSize": [
     128,
     126
@@ -669,8 +670,8 @@
    "name": "ring_fire_smoke",
    "file": "textures/ring_fire_smoke.png",
    "type": "flipbook图集",
-   "grid": "6x5",
-   "frames": 30,
+   "grid": "8x5",
+   "frames": 40,
    "frameSize": [
     128,
     126
@@ -687,8 +688,8 @@
    "name": "ring_magic",
    "file": "textures/ring_magic.png",
    "type": "flipbook图集",
-   "grid": "6x5",
-   "frames": 30,
+   "grid": "8x5",
+   "frames": 40,
    "frameSize": [
     128,
     126
@@ -705,8 +706,8 @@
    "name": "shockwave_blueish_flame",
    "file": "textures/shockwave_blueish_flame.png",
    "type": "flipbook图集",
-   "grid": "6x5",
-   "frames": 30,
+   "grid": "4x5",
+   "frames": 20,
    "frameSize": [
     128,
     126
@@ -723,8 +724,8 @@
    "name": "shockwave_blueish_smoke",
    "file": "textures/shockwave_blueish_smoke.png",
    "type": "flipbook图集",
-   "grid": "6x5",
-   "frames": 30,
+   "grid": "4x5",
+   "frames": 20,
    "frameSize": [
     128,
     126
@@ -741,8 +742,8 @@
    "name": "shockwave_fire",
    "file": "textures/shockwave_fire.png",
    "type": "flipbook图集",
-   "grid": "6x5",
-   "frames": 30,
+   "grid": "4x5",
+   "frames": 20,
    "frameSize": [
     128,
     126
@@ -759,8 +760,8 @@
    "name": "shockwave_fire_smoke",
    "file": "textures/shockwave_fire_smoke.png",
    "type": "flipbook图集",
-   "grid": "6x5",
-   "frames": 30,
+   "grid": "4x5",
+   "frames": 20,
    "frameSize": [
     128,
     126
@@ -777,8 +778,8 @@
    "name": "shockwave_magic",
    "file": "textures/shockwave_magic.png",
    "type": "flipbook图集",
-   "grid": "6x5",
-   "frames": 30,
+   "grid": "4x5",
+   "frames": 20,
    "frameSize": [
     128,
     126
