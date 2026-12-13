@@ -47,6 +47,7 @@ textures/                散装贴图
 | packs/3dassets-dev-buildings | 30 栋环球建筑 GLB（奇幻城镇、中世纪村落、日式城下町、中式宫殿园林、韩屋、希腊海岛、运河小镇、维京、西部、丛林神庙、雪村、渔港、月球基地），二进制已镜像入库（17 MB） | CC0 1.0 | 3DAssets.dev buildings 分类 |
 | packs/3dassets-dev-wings-picks | 25 件翅膀主题 GLB（巨龙/飞龙多姿态、猛禽、天鹅、渡鸦、翼龙、蝙蝠、帝王蝶、天马、天使、炽天使、狮鹫、鲼类），二进制已镜像入库（5.16 MB） | CC0 1.0 | 3DAssets.dev 翅膀主题精选 |
 | packs/3dassets-dev-xianxia-picks | 85 件修仙主题 GLB（宗门建筑、炼丹丹药、飞剑兵器、法宝器物、法阵、灵兽仙禽、仙景竹林荷塘云台、修士人物带动画、修炼器物），逐件预览图审美审查，二进制已镜像入库（6.44 MB） | CC0 1.0 | 3DAssets.dev 修仙主题精选 |
+| packs/3dassets-dev-xianxia-picks-2 | 24 件修仙补遗 GLB（灵兽坐骑：妖狼/野猪/灵猴/灵蛇/双马/双鹰；宗门建筑：瞭望塔/石造山门/石砌塔门/石祭坛/蟠蛇石雕/羽蛇石柱；坊市：摊位×3/独轮车；灯彩：绢纱宫灯/荷花水灯/纸灯笼×3/钟架铜钟），逐件预览图审美审查，二进制已镜像入库（6.1 MB） | CC0 1.0 | 3DAssets.dev 修仙补遗精选 |
 | packs/quaternius-monster-pack-2 | 13 只怪物（蝙蝠、龙、骷髅、史莱姆、蛙、鼠、蛇×2、蜘蛛、黄蜂、哥布林、僵尸×2，均带攻击/死亡/移动动画，Draco 压缩） | CC0 1.0 | Quaternius Patreon 免费包（beep2bleep 镜像） |
 | packs/quaternius-dinosaur-pack | 6 只史前巨兽（霸王龙、迅猛龙、三角龙、剑龙、雷龙、副栉龙，均带动画，Draco 压缩） | CC0 1.0 | Quaternius Patreon 免费包（beep2bleep 镜像） |
 | packs/quaternius-animal-pets | 17 只动物宠物（猫/狗/哈巴狗/赤狐/狼/鸟/小鸡/老鹰/猪/绵羊/奶牛/马/羊驼/斑马/鱼/食人鱼/鲸，均带骨骼动画，FBX 转 GLB） | CC0 1.0 | Quaternius Patreon 免费包（beep2bleep 镜像） |
