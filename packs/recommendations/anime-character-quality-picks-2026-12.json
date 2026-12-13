@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "title": "高品质二次元角色候选与 Cocos 渲染技术路线",
+  "reviewedAt": "2026-12-13",
+  "purpose": "面向接近商业级二次元动作 RPG 的角色资产筛选。此文件是外部候选与技术参考清单，不代表已购买、下载或进入二进制库存。",
+  "acceptancePolicy": [
+    "必须检查正侧背视图、脸部/眼睛/发型/服装近景与实际光照下的画面；商品标题、面数或卖家 AAA 宣称不能单独作为通过依据。",
+    "必须核验身体骨骼、权重、面部骨骼或 BlendShape、头发/衣物动态、动作片段和导出格式。",
+    "必须核验原始授权、商业使用范围、修改权、源文件再分发限制；付费资产只登记官方入口，不得未经购买复制入库。",
+    "必须在 Cocos Creator 目标版本导入验证材质、骨骼、面部变形、动画、贴图和移动端性能后，才能标记 production-ready。",
+    "原神级视觉不是单一模型面数：角色模型、专用 Toon/NPR Shader、脸部 SDF 阴影、Ramp、眼睛高光、头发阴影、Rim Light、轮廓和动画表现共同决定。"
+  ],
+  "candidates": [
+    {
+      "id": "amara-stylized-female-625-blendshapes",
+      "name": "Amara – Stylized Female Game Character",
+      "source": "Fab / Shahzaib Ahmed",
+      "url": "https://www.fab.com/listings/a3720221-63e0-4b7c-a2ac-5f2a6a68c6c9",
+      "acquisitionStatus": "外部候选；未购买、未下载、未导入",
+      "license": "Fab 页面未显示可直接核验的具体许可档位；购买前必须核对当前 Fab 标准许可及该商品条款",
+      "formats": [
+        "FBX",
+        "BLEND（页面描述提及）",
+        "PNG 贴图"
+      ],
+      "technicalNotes": "页面声明 101,474 triangles / 79,087 vertices；101 骨骼人形骨架；8 个网格共 625 个 BlendShape/Morph 通道，含眨眼、口型与情绪；72 张 2K/1K/512 PBR PNG 贴图。页面标注非 AI 生成，但允许 AI 使用。无评分，页面未公开可读价格。",
+      "visualStatus": "未完成多视图与细节图视觉验收；不能认定达到原神级。",
+      "evaluation": "当前最值得优先索取/购买评估的技术候选：面部系统完整、拓扑与骨骼规格明确。主要风险是页面规格较强但缺少独立评价，且默认 PBR 资产不等于 Cocos 二次元角色渲染成品。",
+      "nextChecks": [
+        "检查脸部比例、眼睛结构、发束层次、服装细节和材质质感",
+        "检查 FBX 是否完整保留 625 通道及骨骼权重",
+        "确认 FBX 外的 Blender 源文件是否实际包含在下载包",
+        "确认授权与贴图/源文件使用限制",
+        "转换 GLB/FBX 到 Cocos 后验证 BlendShape 和性能"
+      ]
+    },
+    {
+      "id": "doe-3d-anime-style-character",
+      "name": "Doe – 3D Anime Style Character",
+      "source": "Unity Asset Store / A Antro",
+      "url": "https://assetstore.unity.com/packages/3d/characters/humanoids/doe-3d-anime-style-character-364018",
+      "acquisitionStatus": "付费外部候选；未购买、未下载、未导入",
+      "license": "Unity Asset Store Standard EULA；页面显示 Single Entity，购买前确认项目/团队适用范围",
+      "price": "页面显示 USD 20（另有商店依赖包 Magica Cloth 2 标价 USD 35，需核实是否必需及依赖成本）",
+      "formats": [
+        "Unity Package（页面原生交付）"
+      ],
+      "technicalNotes": "页面声明 189.5K polygons、98.3K vertices、2K–4K 贴图、10 个材质、Humanoid Rig、面部 BlendShape、Lil Toon Shader，并提供 Magica Cloth 2 动态布料设置。支持 Unity Built-in/URP/HDRP；未声明 Cocos 原生支持。",
+      "visualStatus": "未完成多视图与细节图视觉验收；不能认定达到原神级。",
+      "evaluation": "有完整角色表现与布料方案的付费候选。技术栈偏 Unity，迁移 Cocos 需要重新制作/适配材质和布料方案；商店页面当前信息与依赖包成本应在购买前复核。",
+      "nextChecks": [
+        "逐张检查商店 7 张预览，重点看面部、发丝、服装结构",
+        "核验 BlendShape 数量与实际控制方式",
+        "核验 Magica Cloth 2 是否硬依赖",
+        "评估 10 个材质的 Cocos Draw Call 成本",
+        "测试 FBX/贴图提取与授权允许的项目内转换方式"
+      ]
+    },
+    {
+      "id": "fab-3-anime-base-mesh-pack",
+      "name": "3 Anime Base Mesh Pack",
+      "source": "Fab / Kasuga",
+      "url": "https://www.fab.com/listings/3eaa9435-1c19-415f-8b6d-731820550a7a",
+      "acquisitionStatus": "外部候选；未购买、未下载、未导入",
+      "license": "页面声明允许个人与商业使用；源文件再销售/再分发规则需阅读 FAQ 和当前许可条款",
+      "formats": [
+        "GLB",
+        "Unity",
+        "Blender"
+      ],
+      "technicalNotes": "3 个基础角色网格，每个约 18.4K–20.3K faces；身体、头发、服装 Rig；24+ 面部 Shape Keys；附 Blender/Unity Anime Toon Shader。",
+      "visualStatus": "未完成多视图与细节图视觉验收；页面带 Lowpoly 标签，暂不列为最终角色候选。",
+      "evaluation": "更适合作为基础人形/面部控制与 Toon Shader 流程测试素材，不符合当前最终角色的高细节优先级；不应因 3 个角色的数量而提高评级。",
+      "nextChecks": [
+        "核验模型实际视觉精度与预览视频",
+        "检查 GLB 是否保留 Shape Keys 和骨骼动画",
+        "检查 Shader 是否仅限 Blender/Unity，是否可合法转换",
+        "只在基础流程测试中考虑，不作为原神级最终角色"
+      ]
+    },
+    {
+      "id": "cubebrush-anime-male-facial-blendshapes",
+      "name": "Anime Style Male Boy Character Fully Rigged with Facial Blendshapes",
+      "source": "Cubebrush / Gojo Satoru",
+      "url": "https://cubebrush.co/1241682322/products/nmamew/marketplace?exclude_category=Game+ready&resource=3D+assets",
+      "acquisitionStatus": "付费外部候选；未购买、未下载、未导入",
+      "license": "页面 Basic USD 30 / Commercial USD 45；具体销售数量与项目范围以结账时许可为准",
+      "formats": [
+        "页面需购买后确认"
+      ],
+      "technicalNotes": "页面描述全身 Rig、面部 BlendShape/表情和口型同步；页面将其归类为高质量 Anime Style 角色，但需下载后核对拓扑、面数、贴图、骨骼与实际文件格式。",
+      "visualStatus": "未完成多视图与细节图视觉验收；不能认定达到原神级。",
+      "evaluation": "可以作为男性角色备选，但当前公开技术规格不如 Amara 充分，暂列次级候选。",
+      "nextChecks": [
+        "查看全部预览并核验服装/头发细节",
+        "向作者确认三角面、贴图分辨率、文件格式与动画内容",
+        "确认商业许可适用范围",
+        "验证面部变形导出"
+      ]
+    }
+  ],
+  "renderingReferences": [
+    {
+      "id": "cocos-creator-3.8-builtin-toon",
+      "name": "Cocos Creator 3.8 官方 Toon Shading",
+      "url": "https://docs.cocos.com/creator/3.8/manual/zh/shader/effect-builtin-toon.html",
+      "license": "官方技术文档",
+      "status": "可作为 Cocos 原生 Toon 基线，不等于原神级完整 Shader",
+      "notes": "内置 builtin-toon.effect 包含轮廓 Pass、三阶明暗、Shade Map、Specular/Emission 等基础能力。"
+    },
+    {
+      "id": "cocos-creator-3.8-custom-effect",
+      "name": "Cocos Creator 3.8 Custom Effect",
+      "url": "https://docs.cocos.com/creator/3.8/manual/en/shader/write-effect-overview.html",
+      "license": "官方技术文档",
+      "status": "Cocos 原生自定义 Shader 实现依据",
+      "notes": "基于 YAML + GLSL 编写 .effect；可在内置 Toon 基础上扩展角色专用材质。"
+    },
+    {
+      "id": "unity-genshin-toon-shader-reference",
+      "name": "UnityGenshinToonShader",
+      "source": "kaze-mio",
+      "url": "https://github.com/kaze-mio/UnityGenshinToonShader",
+      "license": "MIT",
+      "status": "仅作为技术研究参考；Unity URP 实现不可直接当作 Cocos Shader 使用",
+      "notes": "包含 Shadow Ramp、SDF Face Shadow、Face Blush、Normal Map、金属/非金属高光、Rim Light、Backface Outline；可用于建立 Cocos 功能对照表。"
+    }
+  ],
+  "targetCocosShaderFeatures": [
+    "角色专用 NPR/Toon 光照，不与环境 PBR 共用单一材质逻辑",
+    "Ramp 阴影与可调明暗过渡",
+    "面部 SDF 阴影，按头部朝向和主光方向稳定控制",
+    "头发分区阴影与高光，避免普通 PBR 塑料感",
+    "眼睛独立高光层、虹膜/瞳孔分层与视线控制",
+    "Rim Light/Fresnel 与描边，支持角色近远距离稳定性",
+    "Light Map/Material Mask 分区控制皮肤、头发、布料、金属和透明部件",
+    "移动端材质合批、贴图压缩、LOD 与骨骼/BlendShape 性能预算"
+  ],
+  "productionGate": "候选购买后必须实际取得文件、检查模型和贴图、导入 Cocos Creator 项目、验证角色转身/面部表情/至少一组完整动作，并在目标移动设备或等效性能配置上测试；通过后才能从候选清单迁入真实二进制库存与 registry。"
+}
