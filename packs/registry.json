@@ -1,6 +1,6 @@
 {
  "说明": "素材编号总表：编号一旦分配永不复用、永不改号，新素材追加最大号；游戏侧按编号或 asset_id 取件。",
- "count": 833,
+ "count": 868,
  "items": [
   {
    "asset_id": "001",
@@ -6665,6 +6665,321 @@
    "pack_dir": "vfx/glow-wings-effects",
    "file": "textures/earth_impact_5.png",
    "kind": "光效魔法"
+  },
+  {
+   "asset_id": "834",
+   "name": "斩击·金弯月斩",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/834_斩击·金弯月斩.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/weapon-slash-effect"
+  },
+  {
+   "asset_id": "835",
+   "name": "斩击·金旋风斩",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/835_斩击·金旋风斩.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/weapon-slash-effect"
+  },
+  {
+   "asset_id": "836",
+   "name": "斩击·金上挑斩",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/836_斩击·金上挑斩.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/weapon-slash-effect"
+  },
+  {
+   "asset_id": "837",
+   "name": "斩击·金突刺斩",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/837_斩击·金突刺斩.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/weapon-slash-effect"
+  },
+  {
+   "asset_id": "838",
+   "name": "斩击·金光束斩",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/838_斩击·金光束斩.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/weapon-slash-effect"
+  },
+  {
+   "asset_id": "839",
+   "name": "斩击·紫弯月斩",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/839_斩击·紫弯月斩.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/weapon-slash-effect"
+  },
+  {
+   "asset_id": "840",
+   "name": "斩击·紫旋风斩",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/840_斩击·紫旋风斩.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/weapon-slash-effect"
+  },
+  {
+   "asset_id": "841",
+   "name": "斩击·紫上挑斩",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/841_斩击·紫上挑斩.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/weapon-slash-effect"
+  },
+  {
+   "asset_id": "842",
+   "name": "斩击·紫突刺斩",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/842_斩击·紫突刺斩.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/weapon-slash-effect"
+  },
+  {
+   "asset_id": "843",
+   "name": "斩击·紫光束斩",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/843_斩击·紫光束斩.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/weapon-slash-effect"
+  },
+  {
+   "asset_id": "844",
+   "name": "斩击·蓝弯月斩",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/844_斩击·蓝弯月斩.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/weapon-slash-effect"
+  },
+  {
+   "asset_id": "845",
+   "name": "斩击·蓝旋风斩",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/845_斩击·蓝旋风斩.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/weapon-slash-effect"
+  },
+  {
+   "asset_id": "846",
+   "name": "斩击·蓝上挑斩",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/846_斩击·蓝上挑斩.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/weapon-slash-effect"
+  },
+  {
+   "asset_id": "847",
+   "name": "斩击·蓝突刺斩",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/847_斩击·蓝突刺斩.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/weapon-slash-effect"
+  },
+  {
+   "asset_id": "848",
+   "name": "斩击·蓝光束斩",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/848_斩击·蓝光束斩.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/weapon-slash-effect"
+  },
+  {
+   "asset_id": "849",
+   "name": "斩击·橙弯月斩",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/849_斩击·橙弯月斩.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/weapon-slash-effect"
+  },
+  {
+   "asset_id": "850",
+   "name": "斩击·橙旋风斩",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/850_斩击·橙旋风斩.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/weapon-slash-effect"
+  },
+  {
+   "asset_id": "851",
+   "name": "斩击·橙上挑斩",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/851_斩击·橙上挑斩.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/weapon-slash-effect"
+  },
+  {
+   "asset_id": "852",
+   "name": "斩击·橙突刺斩",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/852_斩击·橙突刺斩.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/weapon-slash-effect"
+  },
+  {
+   "asset_id": "853",
+   "name": "斩击·橙光束斩",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/853_斩击·橙光束斩.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/weapon-slash-effect"
+  },
+  {
+   "asset_id": "854",
+   "name": "法术·蓝焰喷涌",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/854_法术·蓝焰喷涌.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/2d-spell-effects"
+  },
+  {
+   "asset_id": "855",
+   "name": "法术·剑刃烈焰",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/855_法术·剑刃烈焰.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/2d-spell-effects"
+  },
+  {
+   "asset_id": "856",
+   "name": "法术·烈焰火球",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/856_法术·烈焰火球.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/2d-spell-effects"
+  },
+  {
+   "asset_id": "857",
+   "name": "法术·火焰印记",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/857_法术·火焰印记.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/2d-spell-effects"
+  },
+  {
+   "asset_id": "858",
+   "name": "法术·炎之剪",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/858_法术·炎之剪.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/2d-spell-effects"
+  },
+  {
+   "asset_id": "859",
+   "name": "法术·噬火",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/859_法术·噬火.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/2d-spell-effects"
+  },
+  {
+   "asset_id": "860",
+   "name": "法术·能量球",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/860_法术·能量球.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/2d-spell-effects"
+  },
+  {
+   "asset_id": "861",
+   "name": "法术·闪电球",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/861_法术·闪电球.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/2d-spell-effects"
+  },
+  {
+   "asset_id": "862",
+   "name": "法术·地面雨落",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/862_法术·地面雨落.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/2d-spell-effects"
+  },
+  {
+   "asset_id": "863",
+   "name": "法术·黑爆",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/863_法术·黑爆.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/2d-spell-effects"
+  },
+  {
+   "asset_id": "864",
+   "name": "特效·绿光脉冲",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/864_特效·绿光脉冲.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/5x-special-effects-2d"
+  },
+  {
+   "asset_id": "865",
+   "name": "特效·光辉晕",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/865_特效·光辉晕.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/5x-special-effects-2d"
+  },
+  {
+   "asset_id": "866",
+   "name": "特效·魔法微光",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/866_特效·魔法微光.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/5x-special-effects-2d"
+  },
+  {
+   "asset_id": "867",
+   "name": "特效·魔法涟漪",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/867_特效·魔法涟漪.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/5x-special-effects-2d"
+  },
+  {
+   "asset_id": "868",
+   "name": "特效·火花迸溅",
+   "pack": "combat-skill-effects",
+   "file": "vfx/combat-skill-effects/868_特效·火花迸溅.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/5x-special-effects-2d"
   }
  ]
 }
