@@ -324,7 +324,7 @@
       ],
       "warehouse_path": "packs/quaternius-ultimate-animated-characters",
       "official_page": "https://quaternius.com/packs/ultimatedanimatedcharacter",
-      "notes": "已在中央仓库镜像 10 个蒙皮人形 GLB；manifest 记录每只 17 个动画实例（合计 170），但每只目前只列出 9 个动画名称，完整 clip 名称需再从 GLB 二进制解析。不同角色共享动作类别，170 是角色×动作实例数，不是 170 个独立动作。原始官方页面标注 CC0，并明确允许个人及商业项目使用；当前镜像来源为 Cinevva CC0 目录。"
+      "notes": "已解析 BlueSoldier_Female.glb 的 GLB JSON chunk，确认实际 17 段动画名称：Death、Defeat、Idle、Jump、PickUp、Punch、RecieveHit、Roll、Run、Run_Carry、Shoot_OneHanded、SitDown、StandUp、SwordSlash、Victory、Walk、Walk_Carry。manifest 原 anims 只列 9 项，需继续补全其余角色条目。角色间共享动作，170 为实例数。"
     },
     {
       "id": "quaternius-zombie-apocalypse-kit",
@@ -339,7 +339,7 @@
       ],
       "warehouse_path": "packs/quaternius-zombie-apocalypse-kit",
       "official_page": "https://quaternius.com/packs/zombieapocalypsekit.html",
-      "notes": "中央仓库已镜像并在当前 Git 树核对 60/60 个清单文件及大小；其中 10 个带动画角色模型共 157 个 manifest clip 实例，包含幸存者、僵尸及两种犬类。manifest 对部分模型只列出 8 个动画名称，少于 clip_count，完整名称清单需后续从 GLB 解析。不同角色复用动作不按独立动作重复计数。官方页面标注 CC0，允许个人及商业项目使用。"
+      "notes": "已解析德国牧羊犬、幸存者 Lis、基础僵尸、肥胖僵尸 4 个 GLB，实际动画数分别为 11、20、16、16；核实部分 manifest anims 列表此前不完整。当前 157 是 10 个动画模型的角色动作实例总数，不是独立动作数。全部文件存在且大小与 manifest 一致。"
     },
     {
       "id": "kaykit-adventurers",
@@ -354,7 +354,7 @@
       ],
       "warehouse_path": "packs/kaykit-adventurers",
       "official_page": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0",
-      "notes": "中央仓库已镜像 5 个自包含 GLB，当前 Git 树逐项核对 5/5 文件存在且大小与 manifest 一致；每个角色 manifest 记录 76 个 clip 条目（共 380 个角色实例），其中包含 T-Pose 参考姿势。动作命名清单为 76 项；角色之间共享动作，不按 380 个独立动作统计。CC0 1.0。"
+      "notes": "已解析 Barbarian.glb 的 GLB JSON chunk，确认实际 76 段动画名称与 manifest 逐项一致（其中含 T-Pose 参考姿势）。5 个角色文件均存在且大小与 manifest 一致；380 为角色×动画实例数。"
     },
     {
       "id": "kaykit-skeletons",
@@ -369,7 +369,7 @@
       ],
       "warehouse_path": "packs/kaykit-skeletons",
       "official_page": "https://kaylousberg.itch.io/kaykit-skeletons",
-      "notes": "中央仓库已镜像 4 个骷髅角色 GLB，当前 Git 树逐项核对 4/4 文件存在且大小与 manifest 一致；每个角色 manifest 记录 95 个 clip 实例（共 380 个角色实例），但 manifest 当前仅列出 8 个动画名称，完整名称与实际可播放片段数需后续从 GLB 解析。动作在角色间复用，不按 380 个独立动作统计。CC0 1.0。"
+      "notes": "已解析 Skeleton_Mage.glb 的 GLB JSON chunk，确认实际 95 段动画名称；manifest 原 anims 只列 8 项，属于元数据不完整，不能据此判断只有 8 段。4 个角色文件均存在且大小与 manifest 一致；380 为角色×动画实例数。"
     }
   ]
 }
