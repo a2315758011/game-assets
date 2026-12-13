@@ -60,7 +60,7 @@ jobs:
           csrf2_match = re.search(r'<meta[^>]*name="csrf_token"[^>]*value="([^"]+)', download_page)
           if not csrf2_match:
               csrf2_match = re.search(r'<meta[^>]*value="([^"]+)"[^>]*name="csrf_token"', download_page)
-          upload_match = re.search(r'data-upload_id=["\\'](\\d+)', download_page)
+          upload_match = re.search(r'data-upload_id="(\\d+)', download_page)
           if not csrf2_match or not upload_match:
               raise RuntimeError("Cannot read download-page CSRF or upload ID.")
           csrf2, upload_id = csrf2_match.group(1), upload_match.group(1)
