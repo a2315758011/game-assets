@@ -33,6 +33,16 @@
       "name": "EvonX Free 3D Animations",
       "url": "https://evonx.ai/tools/free-animations",
       "note": "12 段基础人形动作，单动作或整包 GLB 下载；24 骨骼自有骨架；CC0；含待机、走跑跳、挥拳踢腿、潜行、胜利、僵尸行走和倒地。需重定向到项目骨架。"
+    },
+    {
+      "name": "Quaternius 官方 CC0 动画角色包",
+      "url": "https://quaternius.com/packs/ultimatedanimatedcharacter",
+      "note": "Ultimate Animated Character Pack 与 Zombie Apocalypse Kit；官方页面标注 CC0、允许商业使用。"
+    },
+    {
+      "name": "KayKit 官方角色动画包",
+      "url": "https://kaylousberg.itch.io/kaykit-character-animations",
+      "note": "Character Animations、Adventurers、Skeletons；各包按 CC0 及对应官方来源登记。"
     }
   ],
   "resources": [
@@ -300,6 +310,66 @@
       "download_page": "https://kinemiq.app/free-game-animations/",
       "source_credits": "https://kinemiq.app/sources",
       "notes": "补充动作捕捉来源，区别于同一库中 175 段 Quaternius CC0 手制动作（与本仓库 UAL 有重叠）。285 段可用于商业游戏，但必须按对应 CC BY 4.0 / CC BY 3.0 条款署名；官方说明导出文件会携带署名信息。需在网页 Studio 逐段选择导出，首次导出无需账户，后续免费账户有每月导出额度。未批量下载，未入库。"
+    },
+    {
+      "id": "quaternius-ultimate-animated-characters",
+      "name": "Quaternius Ultimate Animated Character Pack",
+      "creator": "Quaternius",
+      "status": "imported",
+      "license": "CC0 1.0 Universal",
+      "character_count": 10,
+      "clip_count": 170,
+      "format": [
+        "GLB"
+      ],
+      "warehouse_path": "packs/quaternius-ultimate-animated-characters",
+      "official_page": "https://quaternius.com/packs/ultimatedanimatedcharacter",
+      "notes": "已在中央仓库镜像 10 个蒙皮人形 GLB；manifest 记录每只 17 个动画实例（合计 170），但每只目前只列出 9 个动画名称，完整 clip 名称需再从 GLB 二进制解析。不同角色共享动作类别，170 是角色×动作实例数，不是 170 个独立动作。原始官方页面标注 CC0，并明确允许个人及商业项目使用；当前镜像来源为 Cinevva CC0 目录。"
+    },
+    {
+      "id": "quaternius-zombie-apocalypse-kit",
+      "name": "Quaternius Zombie Apocalypse Kit（动画角色部分）",
+      "creator": "Quaternius",
+      "status": "imported",
+      "license": "CC0 1.0 Universal",
+      "character_count": 10,
+      "clip_count": 157,
+      "format": [
+        "GLB"
+      ],
+      "warehouse_path": "packs/quaternius-zombie-apocalypse-kit",
+      "official_page": "https://quaternius.com/packs/zombieapocalypsekit.html",
+      "notes": "中央仓库已镜像并在当前 Git 树核对 60/60 个清单文件及大小；其中 10 个带动画角色模型共 157 个 manifest clip 实例，包含幸存者、僵尸及两种犬类。manifest 对部分模型只列出 8 个动画名称，少于 clip_count，完整名称清单需后续从 GLB 解析。不同角色复用动作不按独立动作重复计数。官方页面标注 CC0，允许个人及商业项目使用。"
+    },
+    {
+      "id": "kaykit-adventurers",
+      "name": "KayKit Character Pack: Adventurers",
+      "creator": "Kay Lousberg (KayKit)",
+      "status": "imported",
+      "license": "CC0 1.0 Universal",
+      "character_count": 5,
+      "clip_count": 380,
+      "format": [
+        "GLB"
+      ],
+      "warehouse_path": "packs/kaykit-adventurers",
+      "official_page": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0",
+      "notes": "中央仓库已镜像 5 个自包含 GLB，当前 Git 树逐项核对 5/5 文件存在且大小与 manifest 一致；每个角色 manifest 记录 76 个 clip 条目（共 380 个角色实例），其中包含 T-Pose 参考姿势。动作命名清单为 76 项；角色之间共享动作，不按 380 个独立动作统计。CC0 1.0。"
+    },
+    {
+      "id": "kaykit-skeletons",
+      "name": "KayKit Character Pack: Skeletons",
+      "creator": "Kay Lousberg (KayKit)",
+      "status": "imported",
+      "license": "CC0 1.0 Universal",
+      "character_count": 4,
+      "clip_count": 380,
+      "format": [
+        "GLB"
+      ],
+      "warehouse_path": "packs/kaykit-skeletons",
+      "official_page": "https://kaylousberg.itch.io/kaykit-skeletons",
+      "notes": "中央仓库已镜像 4 个骷髅角色 GLB，当前 Git 树逐项核对 4/4 文件存在且大小与 manifest 一致；每个角色 manifest 记录 95 个 clip 实例（共 380 个角色实例），但 manifest 当前仅列出 8 个动画名称，完整名称与实际可播放片段数需后续从 GLB 解析。动作在角色间复用，不按 380 个独立动作统计。CC0 1.0。"
     }
   ]
 }
