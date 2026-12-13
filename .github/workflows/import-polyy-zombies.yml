@@ -1,0 +1,240 @@
+name: Temporary Polyy Zombies Ingest
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/import-polyy-zombies.yml"
+permissions:
+  contents: write
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Download, validate and import official CC0 pack
+        shell: bash
+        run: |
+          python - <<'PY'
+          import os, re, json, hashlib, urllib.request, urllib.parse, http.cookiejar, zipfile, struct, statistics
+          from pathlib import Path
+
+          BASE = "https://polyyai.itch.io"
+          SLUG = "/3d-zombies-pack"
+          PACK = "polyyai-3d-zombies-pack"
+          EXPECTED_ZIP_SIZE = 79674946
+          EXPECTED_ZIP_SHA256 = "5695ead533d6590d69ae9b80b59172da61eb242adb6cb8133f2490edb8d054e5"
+          ROOT = Path("packs") / PACK
+          if ROOT.exists():
+              raise SystemExit("Pack directory already exists; refusing to overwrite.")
+
+          jar = http.cookiejar.CookieJar()
+          opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
+          headers = {"User-Agent": "Mozilla/5.0 (compatible; game-assets-ingest/1.0)"}
+
+          def get(url, referer=None):
+              h = dict(headers)
+              if referer: h["Referer"] = referer
+              return opener.open(urllib.request.Request(url, headers=h), timeout=90)
+
+          def post(url, data, referer):
+              h = dict(headers)
+              h.update({"X-Requested-With": "XMLHttpRequest", "Referer": referer,
+                        "Content-Type": "application/x-www-form-urlencoded"})
+              req = urllib.request.Request(url, data=urllib.parse.urlencode(data).encode(),
+                                           headers=h, method="POST")
+              return opener.open(req, timeout=90)
+
+          purchase_url = BASE + SLUG + "/purchase"
+          purchase_html = get(purchase_url).read().decode("utf-8", "replace")
+          csrf_match = re.search(r'<meta[^>]*name=["\\']csrf_token["\\'][^>]*value=["\\']([^"\\']+)', purchase_html)
+          if not csrf_match:
+              csrf_match = re.search(r'<meta[^>]*value=["\\']([^"\\']+)["\\'][^>]*name=["\\']csrf_token', purchase_html)
+          if not csrf_match: raise RuntimeError("Cannot read itch.io CSRF token.")
+          csrf = csrf_match.group(1)
+
+          response = post(BASE + SLUG + "/download_url", {"csrf_token": csrf}, purchase_url)
+          download_url = json.loads(response.read().decode())["url"]
+          download_page = get(download_url, purchase_url).read().decode("utf-8", "replace")
+          csrf2_match = re.search(r'<meta[^>]*name=["\\']csrf_token["\\'][^>]*value=["\\']([^"\\']+)', download_page)
+          if not csrf2_match:
+              csrf2_match = re.search(r'<meta[^>]*value=["\\']([^"\\']+)["\\'][^>]*name=["\\']csrf_token', download_page)
+          upload_match = re.search(r'data-upload_id=["\\'](\\d+)', download_page)
+          if not csrf2_match or not upload_match:
+              raise RuntimeError("Cannot read download-page CSRF or upload ID.")
+          csrf2, upload_id = csrf2_match.group(1), upload_match.group(1)
+          file_url = BASE + SLUG + "/file/" + upload_id + "?" + urllib.parse.urlencode({"source":"view_game","as_props":"1"})
+          file_json = json.loads(post(file_url, {"csrf_token":csrf2}, download_url).read().decode())
+          signed_url = file_json["url"]
+
+          archive_path = Path("/tmp/3D_Zombies_Pack.zip")
+          h = hashlib.sha256()
+          size = 0
+          with get(signed_url, download_url) as resp, archive_path.open("wb") as out:
+              while True:
+                  chunk = resp.read(1024 * 1024)
+                  if not chunk: break
+                  out.write(chunk); h.update(chunk); size += len(chunk)
+          if size != EXPECTED_ZIP_SIZE or h.hexdigest() != EXPECTED_ZIP_SHA256:
+              raise RuntimeError(f"Source archive mismatch: {size} bytes, {h.hexdigest()}")
+
+          ROOT.mkdir(parents=True)
+          (ROOT / "models").mkdir()
+          (ROOT / "previews").mkdir()
+          with zipfile.ZipFile(archive_path) as z:
+              for info in z.infolist():
+                  name = info.filename
+                  prefix = "3D Zombies Pack/"
+                  if not name.startswith(prefix): continue
+                  rel = name[len(prefix):]
+                  if rel.startswith("rigged/") and rel.endswith(".glb"):
+                      (ROOT / "models" / Path(rel).name).write_bytes(z.read(info))
+                  elif rel.startswith("previews/") and rel.endswith(".gif"):
+                      (ROOT / "previews" / Path(rel).name).write_bytes(z.read(info))
+                  elif rel in ("README.txt", "LICENSE.txt"):
+                      (ROOT / rel).write_bytes(z.read(info))
+
+          names = {
+            "zombie_bathrobe":"浴袍僵尸", "zombie_bloater":"肥胖僵尸",
+            "zombie_brute":"暴徒僵尸", "zombie_butcher":"屠夫僵尸",
+            "zombie_chef":"厨师僵尸", "zombie_cop":"警察僵尸",
+            "zombie_green_sweater":"绿毛衣僵尸", "zombie_grocer":"杂货店员僵尸",
+            "zombie_office_clerk":"办公室职员僵尸", "zombie_overalls":"工装僵尸",
+            "zombie_ragged":"破衣僵尸", "zombie_red_dress":"红裙僵尸",
+            "zombie_red_hoodie":"红帽衫僵尸", "zombie_rotten_suit":"腐烂西装僵尸",
+            "zombie_runner":"奔跑者僵尸", "zombie_yellow_hoodie":"黄帽衫僵尸"
+          }
+          animation_names = ["Zombie Idle", "Zombie Shamble", "Zombie Drag", "Zombie Reach", "Zombie Attack"]
+          models = sorted((ROOT / "models").glob("*.glb"))
+          previews = sorted((ROOT / "previews").glob("*.gif"))
+          if len(models) != 16 or len(previews) != 16:
+              raise RuntimeError(f"Expected 16 GLBs + 16 GIFs; got {len(models)} + {len(previews)}")
+
+          def parse_glb(path):
+              b = path.read_bytes()
+              if len(b) < 20 or b[:4] != b"glTF": raise RuntimeError(f"Invalid GLB: {path}")
+              version, total = struct.unpack_from("<II", b, 4)
+              if version != 2 or total != len(b): raise RuntimeError(f"GLB header mismatch: {path}")
+              json_len = struct.unpack_from("<I", b, 12)[0]
+              doc = json.loads(b[20:20+json_len].decode("utf-8").rstrip(" \\0"))
+              bin_start = 20 + json_len + 8
+              fps = set()
+              for anim in doc.get("animations", []):
+                  for sampler in anim.get("samplers", []):
+                      acc = doc["accessors"][sampler["input"]]
+                      view = doc["bufferViews"][acc["bufferView"]]
+                      off = bin_start + view.get("byteOffset", 0) + acc.get("byteOffset", 0)
+                      stride = view.get("byteStride", 4)
+                      vals = [struct.unpack_from("<f", b, off+i*stride)[0] for i in range(acc["count"])]
+                      if len(vals) > 1 and max(vals) > min(vals):
+                          fps.add(round((len(vals)-1)/(max(vals)-min(vals)), 2))
+              tris = 0
+              for mesh in doc.get("meshes", []):
+                  for prim in mesh.get("primitives", []):
+                      if "indices" in prim: tris += doc["accessors"][prim["indices"]]["count"] // 3
+              return b, doc, sorted(fps), tris
+
+          items = []
+          registry = json.loads(Path("packs/registry.json").read_text(encoding="utf-8"))
+          index = json.loads(Path("packs/index.json").read_text(encoding="utf-8"))
+          if registry["count"] != len(registry["items"]): raise RuntimeError("Registry count mismatch.")
+          if PACK in index: raise RuntimeError("Pack already indexed.")
+          next_id = max(int(x["asset_id"]) for x in registry["items"]) + 1
+          registry_add = []
+
+          for i, path in enumerate(models):
+              stem = path.stem
+              if stem not in names: raise RuntimeError("Unexpected model name: " + stem)
+              b, doc, fps, tris = parse_glb(path)
+              anims = [x.get("name", "") for x in doc.get("animations", [])]
+              joints = [len(x.get("joints", [])) for x in doc.get("skins", [])]
+              if len(anims) != 5 or set(anims) != set(animation_names):
+                  raise RuntimeError(f"Animation mismatch in {path.name}: {anims}")
+              if joints != [52] or len(doc.get("meshes", [])) != 1 or fps != [30.0]:
+                  raise RuntimeError(f"Rig/FPS/mesh validation failed in {path.name}: {joints}, {fps}")
+              preview = stem + ".gif"
+              if not (ROOT / "previews" / preview).exists(): raise RuntimeError("Missing preview " + preview)
+              asset_id = str(next_id + i)
+              digest = hashlib.sha256(b).hexdigest()
+              items.append({
+                "asset_id": asset_id, "name": names[stem], "english_name": stem,
+                "kind": "3D角色模型（含骨骼动画）", "category": "僵尸角色",
+                "sourceUrl": "https://polyyai.itch.io/3d-zombies-pack",
+                "license": "CC0 1.0 Universal",
+                "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+                "fileSize": len(b), "anims": anims, "sourcePack": "Polyy.AI 3D Zombies Pack",
+                "sourcePlatform": "itch.io", "attributionRequired": False,
+                "file": "models/" + path.name, "sha256": digest, "fps": 30,
+                "skeleton": "52-bone Mixamo-named humanoid", "boneCount": 52,
+                "meshCount": 1, "triangleCount": tris, "preview": "previews/" + preview,
+                "animationInstances": 5, "uniqueAnimationTypes": 5,
+                "animationPlayback": "in-place"
+              })
+              registry_add.append({"asset_id":asset_id,"name":names[stem],"pack":"Polyy.AI 3D Zombies Pack","pack_dir":PACK,"file":f"packs/{PACK}/models/{path.name}","kind":"3D角色模型（含骨骼动画）"})
+
+          if len({tuple(x["anims"]) for x in items}) != 1:
+              raise RuntimeError("Animation name sets differ across characters.")
+          manifest = {
+            "name":"Polyy.AI 3D Zombies Pack（16角色·80动作实例）",
+            "id":PACK, "source":"Polyy.AI",
+            "officialPage":"https://polyyai.itch.io/3d-zombies-pack",
+            "downloadPage":"https://polyyai.itch.io/3d-zombies-pack",
+            "sourceArchive":{"file":"3D_Zombies_Pack.zip","size":size,"sha256":h.hexdigest()},
+            "license":"CC0 1.0 Universal",
+            "licenseUrl":"https://creativecommons.org/publicdomain/zero/1.0/",
+            "fps":30, "skeleton":"52-bone humanoid with Mixamo bone names",
+            "characterCount":16, "animationTypes":animation_names,
+            "animationInstances":80, "uniqueAnimationTypes":5,
+            "loopingAnimations":["Zombie Idle","Zombie Shamble","Zombie Drag","Zombie Reach"],
+            "oneShotAnimations":["Zombie Attack"],
+            "playback":"All five animations are in-place; move characters through game logic.",
+            "items":items
+          }
+          (ROOT / "manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+          readme = """# Polyy.AI 3D Zombies Pack
+
+          - 16 rigged zombie characters, each in an independent GLB.
+          - 5 animations per character: Zombie Idle, Zombie Shamble, Zombie Drag, Zombie Reach, Zombie Attack.
+          - 80 character-animation instances, 5 unique animation types (not 80 unique actions).
+          - 52-bone humanoid skeleton with Mixamo bone names; 30 FPS.
+          - One skinned mesh and one PBR material per character; approximately 7.3k–19.8k triangles.
+          - 16 animated GIF previews (256×256, 81 frames each).
+          - All five animations are in-place; character movement is controlled by the game state machine.
+          - License: CC0 1.0 Universal; commercial use allowed; no attribution required.
+          - Source archive SHA-256: """ + h.hexdigest() + """
+          - Original creator README.txt and LICENSE.txt are preserved beside this file.
+          """
+          (ROOT / "README.md").write_text(readme,encoding="utf-8")
+
+          index.append(PACK)
+          registry["items"].extend(registry_add)
+          registry["count"] = len(registry["items"])
+          Path("packs/index.json").write_text(json.dumps(index,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+          Path("packs/registry.json").write_text(json.dumps(registry,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+
+          rec_path = Path("packs/recommendations/creator-3d-character-actions.json")
+          rec = json.loads(rec_path.read_text(encoding="utf-8"))
+          entry = next((x for x in rec["resources"] if x["id"] == "polyyai-3d-zombies-animations"), None)
+          if entry is None: raise RuntimeError("Polyy.AI recommendation entry missing.")
+          entry.update({
+            "status":"imported", "warehouse_path":"packs/"+PACK, "warehouse_formats":["GLB"],
+            "character_count":16, "imported_animation_instances":80, "unique_animation_types":5,
+            "preview_count":16, "fps":30, "source_archive_sha256":h.hexdigest(),
+            "notes":"已镜像16个真实GLB角色与16个动画GIF预览。逐个解析通过：每个角色5段动画、52骨骼、30 FPS、1个蒙皮网格；动作名称一致。80为角色-动作实例，独立动作类型为5，不按80计数。五段动作均为原地播放；四段循环、一段单次攻击。CC0 1.0，可商用，无需署名。"
+          })
+          rec["updated_at"] = "2026-12-13"
+          rec_path.write_text(json.dumps(rec,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+
+          print(json.dumps({"models":len(models),"previews":len(previews),"animationInstances":80,
+                            "uniqueAnimationTypes":5,"fps":30,"bones":52,
+                            "registryCount":registry["count"],"newIds":[registry_add[0]["asset_id"],registry_add[-1]["asset_id"]],
+                            "zipSha256":h.hexdigest()},ensure_ascii=False))
+          PY
+      - name: Commit imported assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add packs/polyyai-3d-zombies-pack packs/index.json packs/registry.json packs/recommendations/creator-3d-character-actions.json
+          git commit -m "assets(polyy): import 16 CC0 zombie characters and 80 animation instances"
+          git push
