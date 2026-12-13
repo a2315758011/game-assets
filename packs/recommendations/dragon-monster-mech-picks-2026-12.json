@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "title": "怪物、龙族与机甲 · 新一批 3D 游戏资产精选",
+  "reviewedAt": "2026-12-13",
+  "curatorType": "创作者官方作品页与免费模型目录精选（非博主推荐合集）",
+  "policy": "本清单以具体作品页/目录页为依据，区分免费可下载与付费档位、CC0 与 CC BY、单体作品与聚合目录。网页标注参数未等于本地导入实测。未实际下载的条目不计入 game-assets 二进制资产库存。AI 辅助制作已明确标注。",
+  "assets": [
+    {
+      "id": "noobozkurt-dragons-cc0-2026",
+      "name": "Dragons · 7 款 CC0 龙族模型",
+      "source": "noobozkurt / Stuffin3D",
+      "description": "7 款可商用 CC0 龙类模型的 GLB 资源包，含战士龙、熔岩龙、凤凰、狮鹫等奇幻生物。官方说明包含骨骼与动画；其中 Warrior Dragon 单体约 193,883 triangles、6 张 PBR 贴图（最高 2K），整包约 143MB。AI 辅助图像转 3D 后经 Blender 清理处理。高细节展示/大型 Boss 候选，必须先做拓扑、权重、贴图与移动端 LOD 检查，不可直接视为手机优化资产。",
+      "url": "https://noobozkurt.itch.io/free-dragon-3d-models",
+      "downloadUrl": "https://noobozkurt.itch.io/free-dragon-3d-models",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "formats": [
+        "GLB",
+        "PBR贴图",
+        "骨骼",
+        "动画"
+      ],
+      "tags": [
+        "3D模型",
+        "3D怪物",
+        "龙",
+        "Boss",
+        "奇幻题材",
+        "骨骼动画",
+        "PBR贴图",
+        "CC0",
+        "高模",
+        "AI辅助制作",
+        "可商用"
+      ],
+      "acquisitionStatus": "官方免费资源包入口已核验；尚未下载入库",
+      "technicalNotes": "Warrior Dragon 单体 193,883 三角面；GLB 内嵌 PBR 贴图与骨骼动画；整包约 143MB。需要实际下载后检查其余 6 个模型的面数、骨骼和动画。",
+      "evidence": "itch.io 作品页明确列出 7 个 CC0 模型、GLB 格式、下载包大小及 AI 辅助制作说明；技术细节以作品页为准。",
+      "evidenceUrl": "https://noobozkurt.itch.io/free-dragon-3d-models"
+    },
+    {
+      "id": "leftitrunning-animated-monsters-cc0",
+      "name": "Low-Poly Animated Monsters · 12 款动画怪物",
+      "source": "Left It Running",
+      "description": "同一美术风格的 12 款怪物系列，包含狼、史莱姆、宝箱怪及后续龙、蛇、甲虫、黄蜂等。免费 starter 提供 Wolf、Slime、Mimic（Idle + Walk）；完整 12 款、7 类动画与 3 套调色需按 itch.io 页面付费档位获取。CC0，作者说明模型、骨骼、动画和调色由 Blender Python 程序生成，未使用图像/纹理/3D 模型生成器。",
+      "url": "https://leftitrunning.itch.io/animated-monsters",
+      "downloadUrl": "https://leftitrunning.itch.io/animated-monsters",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "formats": [
+        "3D模型",
+        "FBX",
+        "骨骼动画",
+        "Idle",
+        "Walk",
+        "Attack",
+        "Roar",
+        "Hit",
+        "Death"
+      ],
+      "tags": [
+        "3D模型",
+        "3D怪物",
+        "怪物敌人",
+        "Boss候选",
+        "骨骼动画",
+        "CC0",
+        "低多边形",
+        "史莱姆",
+        "龙",
+        "可商用"
+      ],
+      "acquisitionStatus": "免费 starter 可获取；完整 12 款为付费档；尚未下载入库",
+      "technicalNotes": "作者页面列明免费包 3 款（421KB，Idle+Walk），完整包 12 款（3.7MB，7 clips，3 palette swaps）；未完成本地导入与动画播放测试。",
+      "evidence": "itch.io 页面明确区分免费 starter 与付费完整包、CC0 授权及制作方式。",
+      "evidenceUrl": "https://leftitrunning.itch.io/animated-monsters"
+    },
+    {
+      "id": "sketchfab-organic-monster-ra_zi_el",
+      "name": "Organic Monster · Game Ready with Animations",
+      "source": "Ra_zi_el（Sketchfab）",
+      "description": "偏写实有机恐怖怪物，页面标注 18,472 triangles、约 9.2k vertices，含骨骼、Mixamo 动画与贴图；提供 T/A Pose 基础模型和 6 个 FBX 动作。CC BY，商用/非商用使用需按署名许可给作者署名。适合恐怖游戏敌人原型与展馆展示，下载后仍需核查贴图完整性、动作命名和骨骼比例。",
+      "url": "https://sketchfab.com/3d-models/organic-monster-game-ready-with-animations-50c4d5274b5a40c984e7b311bedb4b12",
+      "downloadUrl": "https://sketchfab.com/3d-models/organic-monster-game-ready-with-animations-50c4d5274b5a40c984e7b311bedb4b12",
+      "license": "CC BY 4.0（按模型页面标注；使用时保留作者署名及许可链接）",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "formats": [
+        "FBX",
+        "贴图",
+        "骨骼动画",
+        "6个动画片段"
+      ],
+      "tags": [
+        "3D模型",
+        "3D怪物",
+        "恐怖题材",
+        "敌人",
+        "骨骼动画",
+        "FBX",
+        "Mixamo",
+        "CC BY",
+        "中模"
+      ],
+      "acquisitionStatus": "模型页提供下载入口；尚未下载入库",
+      "technicalNotes": "18,472 triangles；页面称含 T/A Pose、6 个 FBX 动作与高质量贴图。需下载实测动画数量与贴图文件。",
+      "evidence": "Sketchfab 模型页列出面数、Rigged/Mixamo、FBX 动作与 CC Attribution 授权。",
+      "evidenceUrl": "https://sketchfab.com/3d-models/organic-monster-game-ready-with-animations-50c4d5274b5a40c984e7b311bedb4b12"
+    },
+    {
+      "id": "mint-cc0-robot-mech-library",
+      "name": "Mint · 101 款 CC0 机器人与机甲 GLB",
+      "source": "Mint",
+      "description": "机器人/机甲免费模型目录，页面列出 101 款，含写实、风格化与低多边形类别；单体约 870–20,000 triangles，GLB 内嵌 PBR，可直接下载。页面声明 CC0 1.0、允许商业使用、无需署名。属于模型目录集合，具体选用前仍需逐个检查模型细节、骨骼/动画（目录不承诺有骨骼动画）及来源元数据。",
+      "url": "https://mint.gg/free-3d-models/collection/robots-and-mechs",
+      "downloadUrl": "https://mint.gg/free-3d-models/collection/robots-and-mechs",
+      "license": "CC0 1.0 Universal（以 Mint 各模型详情页声明为准）",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "formats": [
+        "GLB",
+        "PBR贴图"
+      ],
+      "tags": [
+        "3D模型",
+        "机器人",
+        "机甲",
+        "科幻题材",
+        "敌人",
+        "GLB",
+        "PBR贴图",
+        "CC0",
+        "可商用"
+      ],
+      "acquisitionStatus": "免费 GLB 目录已核验；尚未逐个下载入库",
+      "technicalNotes": "页面列出 101 款，约 870–20,000 triangles；机器人、战斗机甲、机械蜘蛛等；未声明统一骨骼动画，作为静态模型/可拆件改造候选。",
+      "evidence": "Mint 目录页列出模型数量、三角面范围、GLB 格式与 CC0 许可声明。",
+      "evidenceUrl": "https://mint.gg/free-3d-models/collection/robots-and-mechs"
+    },
+    {
+      "id": "mint-cc0-mech-13-library",
+      "name": "Mint · 13 款战斗机甲与外骨骼模型",
+      "source": "Mint",
+      "description": "专门筛选的 13 款机甲/外骨骼模型，包括 Armored Samurai Mech、Bipedal Mech Walker、Heavy Combat Mech、Spider Tank Mech、Powered Exosuit 等。GLB 可直接下载，单体约 18,790–19,908 triangles，CC0。更适合科幻敌人、机甲单位或展馆展示；页面没有统一承诺可动骨骼，机械关节如需动画需自行拆件/绑定。",
+      "url": "https://mint.gg/free-3d-models/collection/mechs",
+      "downloadUrl": "https://mint.gg/free-3d-models/collection/mechs",
+      "license": "CC0 1.0 Universal（以 Mint 各模型详情页声明为准）",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "formats": [
+        "GLB",
+        "PBR贴图"
+      ],
+      "tags": [
+        "3D模型",
+        "机甲",
+        "机器人",
+        "战斗单位",
+        "科幻题材",
+        "GLB",
+        "CC0",
+        "可商用",
+        "外骨骼"
+      ],
+      "acquisitionStatus": "免费 GLB 目录已核验；尚未逐个下载入库",
+      "technicalNotes": "13 款；18,790–19,908 triangles；包括武士机甲、双足机甲、重型战斗机甲、蜘蛛坦克与外骨骼；骨骼/动画未声明。",
+      "evidence": "Mint 机甲目录页逐项列出 13 款机甲名称、三角面范围、GLB 与 CC0 授权说明。",
+      "evidenceUrl": "https://mint.gg/free-3d-models/collection/mechs"
+    }
+  ]
+}
