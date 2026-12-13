@@ -1,6 +1,6 @@
 {
  "说明": "素材编号总表：编号一旦分配永不复用、永不改号，新素材追加最大号；游戏侧按编号或 asset_id 取件。",
- "count": 814,
+ "count": 833,
  "items": [
   {
    "asset_id": "001",
@@ -6513,6 +6513,158 @@
    "pack_dir": "vfx/public-domain-alphas",
    "file": "textures/PDAlpha_181.png",
    "kind": "3D特效"
+  },
+  {
+   "asset_id": "815",
+   "name": "光翼·白",
+   "pack": "光效翅膀与魔法特效（19 件翻页图集）",
+   "pack_dir": "vfx/glow-wings-effects",
+   "file": "textures/wings_white.png",
+   "kind": "光效翅膀"
+  },
+  {
+   "asset_id": "816",
+   "name": "光翼·金",
+   "pack": "光效翅膀与魔法特效（19 件翻页图集）",
+   "pack_dir": "vfx/glow-wings-effects",
+   "file": "textures/wings_gold.png",
+   "kind": "光效翅膀"
+  },
+  {
+   "asset_id": "817",
+   "name": "光翼·绿",
+   "pack": "光效翅膀与魔法特效（19 件翻页图集）",
+   "pack_dir": "vfx/glow-wings-effects",
+   "file": "textures/wings_green.png",
+   "kind": "光效翅膀"
+  },
+  {
+   "asset_id": "818",
+   "name": "光翼·青",
+   "pack": "光效翅膀与魔法特效（19 件翻页图集）",
+   "pack_dir": "vfx/glow-wings-effects",
+   "file": "textures/wings_cyan.png",
+   "kind": "光效翅膀"
+  },
+  {
+   "asset_id": "819",
+   "name": "光翼·蓝",
+   "pack": "光效翅膀与魔法特效（19 件翻页图集）",
+   "pack_dir": "vfx/glow-wings-effects",
+   "file": "textures/wings_blue.png",
+   "kind": "光效翅膀"
+  },
+  {
+   "asset_id": "820",
+   "name": "光翼·红",
+   "pack": "光效翅膀与魔法特效（19 件翻页图集）",
+   "pack_dir": "vfx/glow-wings-effects",
+   "file": "textures/wings_red.png",
+   "kind": "光效翅膀"
+  },
+  {
+   "asset_id": "821",
+   "name": "光翼·粉",
+   "pack": "光效翅膀与魔法特效（19 件翻页图集）",
+   "pack_dir": "vfx/glow-wings-effects",
+   "file": "textures/wings_pink.png",
+   "kind": "光效翅膀"
+  },
+  {
+   "asset_id": "822",
+   "name": "光翼·紫",
+   "pack": "光效翅膀与魔法特效（19 件翻页图集）",
+   "pack_dir": "vfx/glow-wings-effects",
+   "file": "textures/wings_purple.png",
+   "kind": "光效翅膀"
+  },
+  {
+   "asset_id": "823",
+   "name": "天使圣盾",
+   "pack": "光效翅膀与魔法特效（19 件翻页图集）",
+   "pack_dir": "vfx/glow-wings-effects",
+   "file": "textures/angel_shield.png",
+   "kind": "光效护盾"
+  },
+  {
+   "asset_id": "824",
+   "name": "火焰之怒·1号",
+   "pack": "光效翅膀与魔法特效（19 件翻页图集）",
+   "pack_dir": "vfx/glow-wings-effects",
+   "file": "textures/fire_wrath_1.png",
+   "kind": "光效魔法"
+  },
+  {
+   "asset_id": "825",
+   "name": "火焰之怒·2号",
+   "pack": "光效翅膀与魔法特效（19 件翻页图集）",
+   "pack_dir": "vfx/glow-wings-effects",
+   "file": "textures/fire_wrath_2.png",
+   "kind": "光效魔法"
+  },
+  {
+   "asset_id": "826",
+   "name": "火焰之怒·3号",
+   "pack": "光效翅膀与魔法特效（19 件翻页图集）",
+   "pack_dir": "vfx/glow-wings-effects",
+   "file": "textures/fire_wrath_3.png",
+   "kind": "光效魔法"
+  },
+  {
+   "asset_id": "827",
+   "name": "火焰之怒·4号",
+   "pack": "光效翅膀与魔法特效（19 件翻页图集）",
+   "pack_dir": "vfx/glow-wings-effects",
+   "file": "textures/fire_wrath_4.png",
+   "kind": "光效魔法"
+  },
+  {
+   "asset_id": "828",
+   "name": "火焰之怒·5号",
+   "pack": "光效翅膀与魔法特效（19 件翻页图集）",
+   "pack_dir": "vfx/glow-wings-effects",
+   "file": "textures/fire_wrath_5.png",
+   "kind": "光效魔法"
+  },
+  {
+   "asset_id": "829",
+   "name": "大地冲击·1号",
+   "pack": "光效翅膀与魔法特效（19 件翻页图集）",
+   "pack_dir": "vfx/glow-wings-effects",
+   "file": "textures/earth_impact_1.png",
+   "kind": "光效魔法"
+  },
+  {
+   "asset_id": "830",
+   "name": "大地冲击·2号",
+   "pack": "光效翅膀与魔法特效（19 件翻页图集）",
+   "pack_dir": "vfx/glow-wings-effects",
+   "file": "textures/earth_impact_2.png",
+   "kind": "光效魔法"
+  },
+  {
+   "asset_id": "831",
+   "name": "大地冲击·3号",
+   "pack": "光效翅膀与魔法特效（19 件翻页图集）",
+   "pack_dir": "vfx/glow-wings-effects",
+   "file": "textures/earth_impact_3.png",
+   "kind": "光效魔法"
+  },
+  {
+   "asset_id": "832",
+   "name": "大地冲击·4号",
+   "pack": "光效翅膀与魔法特效（19 件翻页图集）",
+   "pack_dir": "vfx/glow-wings-effects",
+   "file": "textures/earth_impact_4.png",
+   "kind": "光效魔法"
+  },
+  {
+   "asset_id": "833",
+   "name": "大地冲击·5号",
+   "pack": "光效翅膀与魔法特效（19 件翻页图集）",
+   "pack_dir": "vfx/glow-wings-effects",
+   "file": "textures/earth_impact_5.png",
+   "kind": "光效魔法"
   }
  ]
 }

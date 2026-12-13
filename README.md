@@ -65,6 +65,7 @@ textures/                散装贴图
 | vfx/blender-25-effects | 40 张 Blender 预渲染翻页图集（爆炸/火焰/光环/冲击波/平面光效 × 火/蓝焰/魔法/烟雾变体，6×5 网格 30 帧） | CC0 1.0 | flamming（OpenGameArt） |
 | vfx/kenney-particle-pack | 96 张粒子贴图（烟雾/火焰/火花/泥土/光斑/枪口焰等，用于 3D 粒子广告牌） | CC0 1.0 | Kenney（kenney.nl，Calinou 镜像） |
 | vfx/public-domain-alphas | 181 张特效 Alpha 贴图（光斑/烟雾/魔法纹样遮罩，2048px 原图入库时降至 768px 灰度） | CC0 1.0 | OwlishMedia（OpenGameArt） |
+| vfx/glow-wings-effects | 19 件光效翻页图集：8 色光翼（QQ飞车风发光翅膀）、天使圣盾 20 帧、火焰之怒 5 式、大地冲击 5 式 | CC0 1.0 | cethiel（OpenGameArt） |
 
 - [Holokat 3D World Effects 使用说明](vfx/holokat-3d-world-effects/README.md)
 - [Blender 25 式特效图集清单](vfx/blender-25-effects/manifest.json)

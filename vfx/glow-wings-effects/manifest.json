@@ -1,0 +1,411 @@
+{
+ "id": "glow-wings-effects",
+ "name": "光效翅膀与魔法特效（19 件翻页图集）",
+ "creator": "cethiel",
+ "source": "https://opengameart.org/content/angel-wings-effect",
+ "license": "CC0 1.0",
+ "type": "2D Flipbook 贴图（发光广告牌/立式展示）",
+ "engine": "引擎中立；PNG 翻页图集",
+ "axis": "Y-up",
+ "units": "metres",
+ "tags": [
+  "光效翅膀",
+  "发光",
+  "粒子光效",
+  "翅膀",
+  "魔法",
+  "CC0",
+  "可商用"
+ ],
+ "counts": {
+  "flipbookAtlases": 19,
+  "framesPerAtlas": "翅膀/火焰/地裂 5 帧，圣盾 20 帧",
+  "grid": "5x1 或 5x4"
+ },
+ "usage": "每张图集为 5 列翻页；翅膀类立式展示（orient=upright），靠近播放展开动画，也可作技能释放。",
+ "files": [
+  "manifest.json",
+  "textures/wings_white.png",
+  "textures/wings_gold.png",
+  "textures/wings_green.png",
+  "textures/wings_cyan.png",
+  "textures/wings_blue.png",
+  "textures/wings_red.png",
+  "textures/wings_pink.png",
+  "textures/wings_purple.png",
+  "textures/angel_shield.png",
+  "textures/fire_wrath_1.png",
+  "textures/fire_wrath_2.png",
+  "textures/fire_wrath_3.png",
+  "textures/fire_wrath_4.png",
+  "textures/fire_wrath_5.png",
+  "textures/earth_impact_1.png",
+  "textures/earth_impact_2.png",
+  "textures/earth_impact_3.png",
+  "textures/earth_impact_4.png",
+  "textures/earth_impact_5.png"
+ ],
+ "items": [
+  {
+   "id": "wings_white",
+   "name": "光翼·白",
+   "file": "textures/wings_white.png",
+   "type": "flipbook图集",
+   "grid": "5x1",
+   "frames": 5,
+   "frameSize": [
+    188,
+    75
+   ],
+   "size": [
+    940,
+    75
+   ],
+   "category": "光效翅膀",
+   "asset_id": "815",
+   "orient": "upright"
+  },
+  {
+   "id": "wings_gold",
+   "name": "光翼·金",
+   "file": "textures/wings_gold.png",
+   "type": "flipbook图集",
+   "grid": "5x1",
+   "frames": 5,
+   "frameSize": [
+    188,
+    75
+   ],
+   "size": [
+    940,
+    75
+   ],
+   "category": "光效翅膀",
+   "asset_id": "816",
+   "orient": "upright"
+  },
+  {
+   "id": "wings_green",
+   "name": "光翼·绿",
+   "file": "textures/wings_green.png",
+   "type": "flipbook图集",
+   "grid": "5x1",
+   "frames": 5,
+   "frameSize": [
+    188,
+    75
+   ],
+   "size": [
+    940,
+    75
+   ],
+   "category": "光效翅膀",
+   "asset_id": "817",
+   "orient": "upright"
+  },
+  {
+   "id": "wings_cyan",
+   "name": "光翼·青",
+   "file": "textures/wings_cyan.png",
+   "type": "flipbook图集",
+   "grid": "5x1",
+   "frames": 5,
+   "frameSize": [
+    188,
+    75
+   ],
+   "size": [
+    940,
+    75
+   ],
+   "category": "光效翅膀",
+   "asset_id": "818",
+   "orient": "upright"
+  },
+  {
+   "id": "wings_blue",
+   "name": "光翼·蓝",
+   "file": "textures/wings_blue.png",
+   "type": "flipbook图集",
+   "grid": "5x1",
+   "frames": 5,
+   "frameSize": [
+    188,
+    75
+   ],
+   "size": [
+    940,
+    75
+   ],
+   "category": "光效翅膀",
+   "asset_id": "819",
+   "orient": "upright"
+  },
+  {
+   "id": "wings_red",
+   "name": "光翼·红",
+   "file": "textures/wings_red.png",
+   "type": "flipbook图集",
+   "grid": "5x1",
+   "frames": 5,
+   "frameSize": [
+    188,
+    75
+   ],
+   "size": [
+    940,
+    75
+   ],
+   "category": "光效翅膀",
+   "asset_id": "820",
+   "orient": "upright"
+  },
+  {
+   "id": "wings_pink",
+   "name": "光翼·粉",
+   "file": "textures/wings_pink.png",
+   "type": "flipbook图集",
+   "grid": "5x1",
+   "frames": 5,
+   "frameSize": [
+    188,
+    75
+   ],
+   "size": [
+    940,
+    75
+   ],
+   "category": "光效翅膀",
+   "asset_id": "821",
+   "orient": "upright"
+  },
+  {
+   "id": "wings_purple",
+   "name": "光翼·紫",
+   "file": "textures/wings_purple.png",
+   "type": "flipbook图集",
+   "grid": "5x1",
+   "frames": 5,
+   "frameSize": [
+    188,
+    75
+   ],
+   "size": [
+    940,
+    75
+   ],
+   "category": "光效翅膀",
+   "asset_id": "822",
+   "orient": "upright"
+  },
+  {
+   "id": "angel_shield",
+   "name": "天使圣盾",
+   "file": "textures/angel_shield.png",
+   "type": "flipbook图集",
+   "grid": "5x4",
+   "frames": 20,
+   "frameSize": [
+    250,
+    200
+   ],
+   "size": [
+    1250,
+    800
+   ],
+   "category": "光效护盾",
+   "asset_id": "823",
+   "orient": "upright"
+  },
+  {
+   "id": "fire_wrath_1",
+   "name": "火焰之怒·1号",
+   "file": "textures/fire_wrath_1.png",
+   "type": "flipbook图集",
+   "grid": "5x1",
+   "frames": 5,
+   "frameSize": [
+    200,
+    200
+   ],
+   "size": [
+    1000,
+    200
+   ],
+   "category": "光效魔法",
+   "asset_id": "824",
+   "orient": "upright"
+  },
+  {
+   "id": "fire_wrath_2",
+   "name": "火焰之怒·2号",
+   "file": "textures/fire_wrath_2.png",
+   "type": "flipbook图集",
+   "grid": "5x1",
+   "frames": 5,
+   "frameSize": [
+    200,
+    200
+   ],
+   "size": [
+    1000,
+    200
+   ],
+   "category": "光效魔法",
+   "asset_id": "825",
+   "orient": "upright"
+  },
+  {
+   "id": "fire_wrath_3",
+   "name": "火焰之怒·3号",
+   "file": "textures/fire_wrath_3.png",
+   "type": "flipbook图集",
+   "grid": "5x1",
+   "frames": 5,
+   "frameSize": [
+    200,
+    200
+   ],
+   "size": [
+    1000,
+    200
+   ],
+   "category": "光效魔法",
+   "asset_id": "826",
+   "orient": "upright"
+  },
+  {
+   "id": "fire_wrath_4",
+   "name": "火焰之怒·4号",
+   "file": "textures/fire_wrath_4.png",
+   "type": "flipbook图集",
+   "grid": "5x1",
+   "frames": 5,
+   "frameSize": [
+    200,
+    200
+   ],
+   "size": [
+    1000,
+    200
+   ],
+   "category": "光效魔法",
+   "asset_id": "827",
+   "orient": "upright"
+  },
+  {
+   "id": "fire_wrath_5",
+   "name": "火焰之怒·5号",
+   "file": "textures/fire_wrath_5.png",
+   "type": "flipbook图集",
+   "grid": "5x1",
+   "frames": 5,
+   "frameSize": [
+    200,
+    200
+   ],
+   "size": [
+    1000,
+    200
+   ],
+   "category": "光效魔法",
+   "asset_id": "828",
+   "orient": "upright"
+  },
+  {
+   "id": "earth_impact_1",
+   "name": "大地冲击·1号",
+   "file": "textures/earth_impact_1.png",
+   "type": "flipbook图集",
+   "grid": "5x1",
+   "frames": 5,
+   "frameSize": [
+    150,
+    150
+   ],
+   "size": [
+    750,
+    150
+   ],
+   "category": "光效魔法",
+   "asset_id": "829",
+   "orient": "upright"
+  },
+  {
+   "id": "earth_impact_2",
+   "name": "大地冲击·2号",
+   "file": "textures/earth_impact_2.png",
+   "type": "flipbook图集",
+   "grid": "5x1",
+   "frames": 5,
+   "frameSize": [
+    150,
+    150
+   ],
+   "size": [
+    750,
+    150
+   ],
+   "category": "光效魔法",
+   "asset_id": "830",
+   "orient": "upright"
+  },
+  {
+   "id": "earth_impact_3",
+   "name": "大地冲击·3号",
+   "file": "textures/earth_impact_3.png",
+   "type": "flipbook图集",
+   "grid": "5x1",
+   "frames": 5,
+   "frameSize": [
+    150,
+    150
+   ],
+   "size": [
+    750,
+    150
+   ],
+   "category": "光效魔法",
+   "asset_id": "831",
+   "orient": "upright"
+  },
+  {
+   "id": "earth_impact_4",
+   "name": "大地冲击·4号",
+   "file": "textures/earth_impact_4.png",
+   "type": "flipbook图集",
+   "grid": "5x1",
+   "frames": 5,
+   "frameSize": [
+    150,
+    150
+   ],
+   "size": [
+    750,
+    150
+   ],
+   "category": "光效魔法",
+   "asset_id": "832",
+   "orient": "upright"
+  },
+  {
+   "id": "earth_impact_5",
+   "name": "大地冲击·5号",
+   "file": "textures/earth_impact_5.png",
+   "type": "flipbook图集",
+   "grid": "5x1",
+   "frames": 5,
+   "frameSize": [
+    150,
+    150
+   ],
+   "size": [
+    750,
+    150
+   ],
+   "category": "光效魔法",
+   "asset_id": "833",
+   "orient": "upright"
+  }
+ ]
+}
