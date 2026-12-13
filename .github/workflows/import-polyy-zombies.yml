@@ -28,6 +28,7 @@ jobs:
           ROOT = Path("packs") / PACK
           if ROOT.exists():
               raise SystemExit("Pack directory already exists; refusing to overwrite.")
+          headers = {"User-Agent": "Mozilla/5.0 (compatible; game-assets-ingest/1.0)"}
 
           source_url = "https://trystocare.com/6uep2y5jq5"
           archive_path = Path("/tmp/3D_Zombies_Pack.zip")
@@ -42,6 +43,9 @@ jobs:
           if size != EXPECTED_ZIP_SIZE or h.hexdigest() != EXPECTED_ZIP_SHA256:
               raise RuntimeError(f"Source archive mismatch: {size} bytes, {h.hexdigest()}")
 
+          ROOT.mkdir(parents=True)
+          (ROOT / "models").mkdir()
+          (ROOT / "previews").mkdir()
           with zipfile.ZipFile(archive_path) as z:
               for info in z.infolist():
                   name = info.filename
