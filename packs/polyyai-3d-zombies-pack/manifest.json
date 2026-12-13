@@ -64,7 +64,17 @@
       "preview": "previews/zombie_bathrobe.gif",
       "animationInstances": 5,
       "uniqueAnimationTypes": 5,
-      "animationPlayback": "in-place"
+      "animationPlayback": "in-place",
+      "loopingAnims": [
+        "Zombie Idle",
+        "Zombie Shamble",
+        "Zombie Drag",
+        "Zombie Reach"
+      ],
+      "oneShotAnims": [
+        "Zombie Attack"
+      ],
+      "animationCount": 5
     },
     {
       "asset_id": "3820",
@@ -96,7 +106,17 @@
       "preview": "previews/zombie_bloater.gif",
       "animationInstances": 5,
       "uniqueAnimationTypes": 5,
-      "animationPlayback": "in-place"
+      "animationPlayback": "in-place",
+      "loopingAnims": [
+        "Zombie Idle",
+        "Zombie Shamble",
+        "Zombie Drag",
+        "Zombie Reach"
+      ],
+      "oneShotAnims": [
+        "Zombie Attack"
+      ],
+      "animationCount": 5
     },
     {
       "asset_id": "3821",
@@ -128,7 +148,17 @@
       "preview": "previews/zombie_brute.gif",
       "animationInstances": 5,
       "uniqueAnimationTypes": 5,
-      "animationPlayback": "in-place"
+      "animationPlayback": "in-place",
+      "loopingAnims": [
+        "Zombie Idle",
+        "Zombie Shamble",
+        "Zombie Drag",
+        "Zombie Reach"
+      ],
+      "oneShotAnims": [
+        "Zombie Attack"
+      ],
+      "animationCount": 5
     },
     {
       "asset_id": "3822",
@@ -160,7 +190,17 @@
       "preview": "previews/zombie_butcher.gif",
       "animationInstances": 5,
       "uniqueAnimationTypes": 5,
-      "animationPlayback": "in-place"
+      "animationPlayback": "in-place",
+      "loopingAnims": [
+        "Zombie Idle",
+        "Zombie Shamble",
+        "Zombie Drag",
+        "Zombie Reach"
+      ],
+      "oneShotAnims": [
+        "Zombie Attack"
+      ],
+      "animationCount": 5
     },
     {
       "asset_id": "3823",
@@ -192,7 +232,17 @@
       "preview": "previews/zombie_chef.gif",
       "animationInstances": 5,
       "uniqueAnimationTypes": 5,
-      "animationPlayback": "in-place"
+      "animationPlayback": "in-place",
+      "loopingAnims": [
+        "Zombie Idle",
+        "Zombie Shamble",
+        "Zombie Drag",
+        "Zombie Reach"
+      ],
+      "oneShotAnims": [
+        "Zombie Attack"
+      ],
+      "animationCount": 5
     },
     {
       "asset_id": "3824",
@@ -224,7 +274,17 @@
       "preview": "previews/zombie_cop.gif",
       "animationInstances": 5,
       "uniqueAnimationTypes": 5,
-      "animationPlayback": "in-place"
+      "animationPlayback": "in-place",
+      "loopingAnims": [
+        "Zombie Idle",
+        "Zombie Shamble",
+        "Zombie Drag",
+        "Zombie Reach"
+      ],
+      "oneShotAnims": [
+        "Zombie Attack"
+      ],
+      "animationCount": 5
     },
     {
       "asset_id": "3825",
@@ -256,7 +316,17 @@
       "preview": "previews/zombie_green_sweater.gif",
       "animationInstances": 5,
       "uniqueAnimationTypes": 5,
-      "animationPlayback": "in-place"
+      "animationPlayback": "in-place",
+      "loopingAnims": [
+        "Zombie Idle",
+        "Zombie Shamble",
+        "Zombie Drag",
+        "Zombie Reach"
+      ],
+      "oneShotAnims": [
+        "Zombie Attack"
+      ],
+      "animationCount": 5
     },
     {
       "asset_id": "3826",
@@ -288,7 +358,17 @@
       "preview": "previews/zombie_grocer.gif",
       "animationInstances": 5,
       "uniqueAnimationTypes": 5,
-      "animationPlayback": "in-place"
+      "animationPlayback": "in-place",
+      "loopingAnims": [
+        "Zombie Idle",
+        "Zombie Shamble",
+        "Zombie Drag",
+        "Zombie Reach"
+      ],
+      "oneShotAnims": [
+        "Zombie Attack"
+      ],
+      "animationCount": 5
     },
     {
       "asset_id": "3827",
@@ -320,7 +400,17 @@
       "preview": "previews/zombie_office_clerk.gif",
       "animationInstances": 5,
       "uniqueAnimationTypes": 5,
-      "animationPlayback": "in-place"
+      "animationPlayback": "in-place",
+      "loopingAnims": [
+        "Zombie Idle",
+        "Zombie Shamble",
+        "Zombie Drag",
+        "Zombie Reach"
+      ],
+      "oneShotAnims": [
+        "Zombie Attack"
+      ],
+      "animationCount": 5
     },
     {
       "asset_id": "3828",
@@ -352,7 +442,17 @@
       "preview": "previews/zombie_overalls.gif",
       "animationInstances": 5,
       "uniqueAnimationTypes": 5,
-      "animationPlayback": "in-place"
+      "animationPlayback": "in-place",
+      "loopingAnims": [
+        "Zombie Idle",
+        "Zombie Shamble",
+        "Zombie Drag",
+        "Zombie Reach"
+      ],
+      "oneShotAnims": [
+        "Zombie Attack"
+      ],
+      "animationCount": 5
     },
     {
       "asset_id": "3829",
@@ -384,7 +484,17 @@
       "preview": "previews/zombie_ragged.gif",
       "animationInstances": 5,
       "uniqueAnimationTypes": 5,
-      "animationPlayback": "in-place"
+      "animationPlayback": "in-place",
+      "loopingAnims": [
+        "Zombie Idle",
+        "Zombie Shamble",
+        "Zombie Drag",
+        "Zombie Reach"
+      ],
+      "oneShotAnims": [
+        "Zombie Attack"
+      ],
+      "animationCount": 5
     },
     {
       "asset_id": "3830",
@@ -416,7 +526,17 @@
       "preview": "previews/zombie_red_dress.gif",
       "animationInstances": 5,
       "uniqueAnimationTypes": 5,
-      "animationPlayback": "in-place"
+      "animationPlayback": "in-place",
+      "loopingAnims": [
+        "Zombie Idle",
+        "Zombie Shamble",
+        "Zombie Drag",
+        "Zombie Reach"
+      ],
+      "oneShotAnims": [
+        "Zombie Attack"
+      ],
+      "animationCount": 5
     },
     {
       "asset_id": "3831",
@@ -448,7 +568,17 @@
       "preview": "previews/zombie_red_hoodie.gif",
       "animationInstances": 5,
       "uniqueAnimationTypes": 5,
-      "animationPlayback": "in-place"
+      "animationPlayback": "in-place",
+      "loopingAnims": [
+        "Zombie Idle",
+        "Zombie Shamble",
+        "Zombie Drag",
+        "Zombie Reach"
+      ],
+      "oneShotAnims": [
+        "Zombie Attack"
+      ],
+      "animationCount": 5
     },
     {
       "asset_id": "3832",
@@ -480,7 +610,17 @@
       "preview": "previews/zombie_rotten_suit.gif",
       "animationInstances": 5,
       "uniqueAnimationTypes": 5,
-      "animationPlayback": "in-place"
+      "animationPlayback": "in-place",
+      "loopingAnims": [
+        "Zombie Idle",
+        "Zombie Shamble",
+        "Zombie Drag",
+        "Zombie Reach"
+      ],
+      "oneShotAnims": [
+        "Zombie Attack"
+      ],
+      "animationCount": 5
     },
     {
       "asset_id": "3833",
@@ -512,7 +652,17 @@
       "preview": "previews/zombie_runner.gif",
       "animationInstances": 5,
       "uniqueAnimationTypes": 5,
-      "animationPlayback": "in-place"
+      "animationPlayback": "in-place",
+      "loopingAnims": [
+        "Zombie Idle",
+        "Zombie Shamble",
+        "Zombie Drag",
+        "Zombie Reach"
+      ],
+      "oneShotAnims": [
+        "Zombie Attack"
+      ],
+      "animationCount": 5
     },
     {
       "asset_id": "3834",
@@ -544,7 +694,17 @@
       "preview": "previews/zombie_yellow_hoodie.gif",
       "animationInstances": 5,
       "uniqueAnimationTypes": 5,
-      "animationPlayback": "in-place"
+      "animationPlayback": "in-place",
+      "loopingAnims": [
+        "Zombie Idle",
+        "Zombie Shamble",
+        "Zombie Drag",
+        "Zombie Reach"
+      ],
+      "oneShotAnims": [
+        "Zombie Attack"
+      ],
+      "animationCount": 5
     }
   ]
 }
