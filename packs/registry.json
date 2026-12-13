@@ -1,6 +1,6 @@
 {
  "说明": "素材编号总表：编号一旦分配永不复用、永不改号，新素材追加最大号；游戏侧按编号或 asset_id 取件。",
- "count": 868,
+ "count": 918,
  "items": [
   {
    "asset_id": "001",
@@ -6980,6 +6980,456 @@
    "type": "vfx",
    "license": "CC0 1.0",
    "source": "opengameart.org/content/5x-special-effects-2d"
+  },
+  {
+   "asset_id": "869",
+   "name": "枪手·火把式火枪焰",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/869_枪手·火把式火枪焰.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/gun-muzzle-flash-effects-fire-and-ion-and-melee"
+  },
+  {
+   "asset_id": "870",
+   "name": "枪手·巨型式火枪焰",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/870_枪手·巨型式火枪焰.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/gun-muzzle-flash-effects-fire-and-ion-and-melee"
+  },
+  {
+   "asset_id": "871",
+   "name": "枪手·大型式火枪焰",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/871_枪手·大型式火枪焰.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/gun-muzzle-flash-effects-fire-and-ion-and-melee"
+  },
+  {
+   "asset_id": "872",
+   "name": "枪手·特大型式火枪焰",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/872_枪手·特大型式火枪焰.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/gun-muzzle-flash-effects-fire-and-ion-and-melee"
+  },
+  {
+   "asset_id": "873",
+   "name": "枪手·巨炮式火枪焰",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/873_枪手·巨炮式火枪焰.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/gun-muzzle-flash-effects-fire-and-ion-and-melee"
+  },
+  {
+   "asset_id": "874",
+   "name": "枪手·火把式离子枪焰",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/874_枪手·火把式离子枪焰.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/gun-muzzle-flash-effects-fire-and-ion-and-melee"
+  },
+  {
+   "asset_id": "875",
+   "name": "枪手·巨型式离子枪焰",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/875_枪手·巨型式离子枪焰.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/gun-muzzle-flash-effects-fire-and-ion-and-melee"
+  },
+  {
+   "asset_id": "876",
+   "name": "枪手·大型式离子枪焰",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/876_枪手·大型式离子枪焰.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/gun-muzzle-flash-effects-fire-and-ion-and-melee"
+  },
+  {
+   "asset_id": "877",
+   "name": "枪手·特大型式离子枪焰",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/877_枪手·特大型式离子枪焰.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/gun-muzzle-flash-effects-fire-and-ion-and-melee"
+  },
+  {
+   "asset_id": "878",
+   "name": "枪手·巨炮式离子枪焰",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/878_枪手·巨炮式离子枪焰.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/gun-muzzle-flash-effects-fire-and-ion-and-melee"
+  },
+  {
+   "asset_id": "879",
+   "name": "近战·绿刃光·01",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/879_近战·绿刃光·01.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/gun-muzzle-flash-effects-fire-and-ion-and-melee"
+  },
+  {
+   "asset_id": "880",
+   "name": "近战·绿刃光·09",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/880_近战·绿刃光·09.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/gun-muzzle-flash-effects-fire-and-ion-and-melee"
+  },
+  {
+   "asset_id": "881",
+   "name": "近战·绿刃光·17",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/881_近战·绿刃光·17.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/gun-muzzle-flash-effects-fire-and-ion-and-melee"
+  },
+  {
+   "asset_id": "882",
+   "name": "近战·绿刃光·25",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/882_近战·绿刃光·25.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/gun-muzzle-flash-effects-fire-and-ion-and-melee"
+  },
+  {
+   "asset_id": "883",
+   "name": "近战·绿刃光·33",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/883_近战·绿刃光·33.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/gun-muzzle-flash-effects-fire-and-ion-and-melee"
+  },
+  {
+   "asset_id": "884",
+   "name": "近战·绿刃光·41",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/884_近战·绿刃光·41.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/gun-muzzle-flash-effects-fire-and-ion-and-melee"
+  },
+  {
+   "asset_id": "885",
+   "name": "近战·红刃光·01",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/885_近战·红刃光·01.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/gun-muzzle-flash-effects-fire-and-ion-and-melee"
+  },
+  {
+   "asset_id": "886",
+   "name": "近战·红刃光·09",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/886_近战·红刃光·09.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/gun-muzzle-flash-effects-fire-and-ion-and-melee"
+  },
+  {
+   "asset_id": "887",
+   "name": "近战·红刃光·17",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/887_近战·红刃光·17.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/gun-muzzle-flash-effects-fire-and-ion-and-melee"
+  },
+  {
+   "asset_id": "888",
+   "name": "近战·红刃光·25",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/888_近战·红刃光·25.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/gun-muzzle-flash-effects-fire-and-ion-and-melee"
+  },
+  {
+   "asset_id": "889",
+   "name": "近战·红刃光·33",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/889_近战·红刃光·33.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/gun-muzzle-flash-effects-fire-and-ion-and-melee"
+  },
+  {
+   "asset_id": "890",
+   "name": "近战·红刃光·41",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/890_近战·红刃光·41.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/gun-muzzle-flash-effects-fire-and-ion-and-melee"
+  },
+  {
+   "asset_id": "891",
+   "name": "法术·火球术",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/891_法术·火球术.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/pixel-art-spells"
+  },
+  {
+   "asset_id": "892",
+   "name": "法术·紫魔珠",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/892_法术·紫魔珠.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/pixel-art-spells"
+  },
+  {
+   "asset_id": "893",
+   "name": "法术·白弧斩",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/893_法术·白弧斩.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/pixel-art-spells"
+  },
+  {
+   "asset_id": "894",
+   "name": "法术·紫月轮",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/894_法术·紫月轮.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/pixel-art-spells"
+  },
+  {
+   "asset_id": "895",
+   "name": "法术·星尘",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/895_法术·星尘.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/pixel-art-spells"
+  },
+  {
+   "asset_id": "896",
+   "name": "法术·绿毒珠",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/896_法术·绿毒珠.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/pixel-art-spells"
+  },
+  {
+   "asset_id": "897",
+   "name": "法术·圣光星",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/897_法术·圣光星.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/pixel-art-spells"
+  },
+  {
+   "asset_id": "898",
+   "name": "法术·蓝波涛",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/898_法术·蓝波涛.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/pixel-art-spells"
+  },
+  {
+   "asset_id": "899",
+   "name": "法术·冰弧斩",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/899_法术·冰弧斩.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/pixel-art-spells"
+  },
+  {
+   "asset_id": "900",
+   "name": "法术·粉光束",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/900_法术·粉光束.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/pixel-art-spells"
+  },
+  {
+   "asset_id": "901",
+   "name": "法术·暗影球",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/901_法术·暗影球.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/pixel-art-spells"
+  },
+  {
+   "asset_id": "902",
+   "name": "法术·烈焰弹",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/902_法术·烈焰弹.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/pixel-art-spells"
+  },
+  {
+   "asset_id": "903",
+   "name": "法术·青羽箭",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/903_法术·青羽箭.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/pixel-art-spells"
+  },
+  {
+   "asset_id": "904",
+   "name": "法术·蓝魔珠",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/904_法术·蓝魔珠.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/pixel-art-spells"
+  },
+  {
+   "asset_id": "905",
+   "name": "法术·华丽魔弹",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/905_法术·华丽魔弹.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/pure-projectile-magic-effect"
+  },
+  {
+   "asset_id": "906",
+   "name": "法术·烈焰弹·纯白",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/906_法术·烈焰弹·纯白.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/pure-projectile-magic-effect"
+  },
+  {
+   "asset_id": "907",
+   "name": "法术·冰晶弹",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/907_法术·冰晶弹.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/pure-projectile-magic-effect"
+  },
+  {
+   "asset_id": "908",
+   "name": "弓手·扇形多箭",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/908_弓手·扇形多箭.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/pure-projectile-magic-effect"
+  },
+  {
+   "asset_id": "909",
+   "name": "法术·星芒爆发",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/909_法术·星芒爆发.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/pure-projectile-magic-effect"
+  },
+  {
+   "asset_id": "910",
+   "name": "蓄力·蓝色魔弹",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/910_蓄力·蓝色魔弹.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/charge-shots"
+  },
+  {
+   "asset_id": "911",
+   "name": "蓄力·绿色魔弹",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/911_蓄力·绿色魔弹.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/charge-shots"
+  },
+  {
+   "asset_id": "912",
+   "name": "蓄力·紫色魔弹",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/912_蓄力·紫色魔弹.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/charge-shots"
+  },
+  {
+   "asset_id": "913",
+   "name": "刺客·烟雾隐身",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/913_刺客·烟雾隐身.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/smoke-aura"
+  },
+  {
+   "asset_id": "914",
+   "name": "刺客·传送光柱",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/914_刺客·传送光柱.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/teleporter-effect"
+  },
+  {
+   "asset_id": "915",
+   "name": "投掷·爆炸·金",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/915_投掷·爆炸·金.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/idylwilds-aerial-arsenal"
+  },
+  {
+   "asset_id": "916",
+   "name": "投掷·爆炸·绿",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/916_投掷·爆炸·绿.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/idylwilds-aerial-arsenal"
+  },
+  {
+   "asset_id": "917",
+   "name": "投掷·爆炸·橙",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/917_投掷·爆炸·橙.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/idylwilds-aerial-arsenal"
+  },
+  {
+   "asset_id": "918",
+   "name": "投掷·爆炸·蓝",
+   "pack": "class-combat-effects",
+   "file": "vfx/class-combat-effects/918_投掷·爆炸·蓝.png",
+   "type": "vfx",
+   "license": "CC0 1.0",
+   "source": "opengameart.org/content/idylwilds-aerial-arsenal"
   }
  ]
 }
