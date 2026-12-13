@@ -1,912 +1,992 @@
 {
-  "id": "kenney-particle-pack",
-  "name": "Kenney Particle Pack（96 张粒子贴图）",
-  "creator": "Kenney Vleugels (Kenney.nl)",
-  "source": "https://kenney.nl/assets/particle-pack",
-  "mirror": "https://github.com/Calinou/kenney-particle-pack",
-  "license": "CC0 1.0",
-  "licenseFile": "LICENSE.txt",
-  "type": "2D 粒子贴图（用于 3D 粒子系统的广告牌/精灵）",
-  "engine": "引擎中立；PNG 粒子贴图",
-  "tags": [
-    "3D特效",
-    "粒子贴图",
-    "烟雾",
-    "火焰",
-    "火花",
-    "泥土",
-    "光斑",
-    "CC0",
-    "可商用"
-  ],
-  "counts": {
-    "particleTextures": 80
+ "id": "kenney-particle-pack",
+ "name": "Kenney Particle Pack（96 张粒子贴图）",
+ "creator": "Kenney Vleugels (Kenney.nl)",
+ "source": "https://kenney.nl/assets/particle-pack",
+ "mirror": "https://github.com/Calinou/kenney-particle-pack",
+ "license": "CC0 1.0",
+ "licenseFile": "LICENSE.txt",
+ "type": "2D 粒子贴图（用于 3D 粒子系统的广告牌/精灵）",
+ "engine": "引擎中立；PNG 粒子贴图",
+ "tags": [
+  "3D特效",
+  "粒子贴图",
+  "烟雾",
+  "火焰",
+  "火花",
+  "泥土",
+  "光斑",
+  "CC0",
+  "可商用"
+ ],
+ "counts": {
+  "particleTextures": 80
+ },
+ "usage": "配合任意 3D 粒子系统（如 three.js Points/Sprite）做烟雾、火焰、火花等粒子效果。",
+ "files": [
+  "manifest.json",
+  "LICENSE.txt",
+  "textures/circle_01.png",
+  "textures/circle_02.png",
+  "textures/circle_03.png",
+  "textures/circle_04.png",
+  "textures/circle_05.png",
+  "textures/dirt_01.png",
+  "textures/dirt_02.png",
+  "textures/dirt_03.png",
+  "textures/fire_01.png",
+  "textures/fire_02.png",
+  "textures/flame_01.png",
+  "textures/flame_02.png",
+  "textures/flame_03.png",
+  "textures/flame_04.png",
+  "textures/flame_05.png",
+  "textures/flame_06.png",
+  "textures/flare_01.png",
+  "textures/light_01.png",
+  "textures/light_02.png",
+  "textures/light_03.png",
+  "textures/magic_01.png",
+  "textures/magic_02.png",
+  "textures/magic_03.png",
+  "textures/magic_04.png",
+  "textures/magic_05.png",
+  "textures/muzzle_01.png",
+  "textures/muzzle_02.png",
+  "textures/muzzle_03.png",
+  "textures/muzzle_04.png",
+  "textures/muzzle_05.png",
+  "textures/scorch_01.png",
+  "textures/scorch_02.png",
+  "textures/scorch_03.png",
+  "textures/scratch_01.png",
+  "textures/slash_01.png",
+  "textures/slash_02.png",
+  "textures/slash_03.png",
+  "textures/slash_04.png",
+  "textures/smoke_01.png",
+  "textures/smoke_02.png",
+  "textures/smoke_03.png",
+  "textures/smoke_04.png",
+  "textures/smoke_05.png",
+  "textures/smoke_06.png",
+  "textures/smoke_07.png",
+  "textures/smoke_08.png",
+  "textures/smoke_09.png",
+  "textures/smoke_10.png",
+  "textures/spark_01.png",
+  "textures/spark_02.png",
+  "textures/spark_03.png",
+  "textures/spark_04.png",
+  "textures/spark_05.png",
+  "textures/spark_06.png",
+  "textures/spark_07.png",
+  "textures/star_01.png",
+  "textures/star_02.png",
+  "textures/star_03.png",
+  "textures/star_04.png",
+  "textures/star_05.png",
+  "textures/star_06.png",
+  "textures/star_07.png",
+  "textures/star_08.png",
+  "textures/star_09.png",
+  "textures/symbol_01.png",
+  "textures/symbol_02.png",
+  "textures/trace_01.png",
+  "textures/trace_02.png",
+  "textures/trace_03.png",
+  "textures/trace_04.png",
+  "textures/trace_05.png",
+  "textures/trace_06.png",
+  "textures/trace_07.png",
+  "textures/twirl_01.png",
+  "textures/twirl_02.png",
+  "textures/twirl_03.png",
+  "textures/window_01.png",
+  "textures/window_02.png",
+  "textures/window_03.png",
+  "textures/window_04.png"
+ ],
+ "items": [
+  {
+   "id": "circle_01",
+   "name": "circle_01",
+   "file": "textures/circle_01.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "554"
   },
-  "usage": "配合任意 3D 粒子系统（如 three.js Points/Sprite）做烟雾、火焰、火花等粒子效果。",
-  "files": [
-    "manifest.json",
-    "LICENSE.txt",
-    "textures/circle_01.png",
-    "textures/circle_02.png",
-    "textures/circle_03.png",
-    "textures/circle_04.png",
-    "textures/circle_05.png",
-    "textures/dirt_01.png",
-    "textures/dirt_02.png",
-    "textures/dirt_03.png",
-    "textures/fire_01.png",
-    "textures/fire_02.png",
-    "textures/flame_01.png",
-    "textures/flame_02.png",
-    "textures/flame_03.png",
-    "textures/flame_04.png",
-    "textures/flame_05.png",
-    "textures/flame_06.png",
-    "textures/flare_01.png",
-    "textures/light_01.png",
-    "textures/light_02.png",
-    "textures/light_03.png",
-    "textures/magic_01.png",
-    "textures/magic_02.png",
-    "textures/magic_03.png",
-    "textures/magic_04.png",
-    "textures/magic_05.png",
-    "textures/muzzle_01.png",
-    "textures/muzzle_02.png",
-    "textures/muzzle_03.png",
-    "textures/muzzle_04.png",
-    "textures/muzzle_05.png",
-    "textures/scorch_01.png",
-    "textures/scorch_02.png",
-    "textures/scorch_03.png",
-    "textures/scratch_01.png",
-    "textures/slash_01.png",
-    "textures/slash_02.png",
-    "textures/slash_03.png",
-    "textures/slash_04.png",
-    "textures/smoke_01.png",
-    "textures/smoke_02.png",
-    "textures/smoke_03.png",
-    "textures/smoke_04.png",
-    "textures/smoke_05.png",
-    "textures/smoke_06.png",
-    "textures/smoke_07.png",
-    "textures/smoke_08.png",
-    "textures/smoke_09.png",
-    "textures/smoke_10.png",
-    "textures/spark_01.png",
-    "textures/spark_02.png",
-    "textures/spark_03.png",
-    "textures/spark_04.png",
-    "textures/spark_05.png",
-    "textures/spark_06.png",
-    "textures/spark_07.png",
-    "textures/star_01.png",
-    "textures/star_02.png",
-    "textures/star_03.png",
-    "textures/star_04.png",
-    "textures/star_05.png",
-    "textures/star_06.png",
-    "textures/star_07.png",
-    "textures/star_08.png",
-    "textures/star_09.png",
-    "textures/symbol_01.png",
-    "textures/symbol_02.png",
-    "textures/trace_01.png",
-    "textures/trace_02.png",
-    "textures/trace_03.png",
-    "textures/trace_04.png",
-    "textures/trace_05.png",
-    "textures/trace_06.png",
-    "textures/trace_07.png",
-    "textures/twirl_01.png",
-    "textures/twirl_02.png",
-    "textures/twirl_03.png",
-    "textures/window_01.png",
-    "textures/window_02.png",
-    "textures/window_03.png",
-    "textures/window_04.png"
-  ],
-  "items": [
-    {
-      "id": "circle_01",
-      "name": "circle_01",
-      "file": "textures/circle_01.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "circle_02",
-      "name": "circle_02",
-      "file": "textures/circle_02.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "circle_03",
-      "name": "circle_03",
-      "file": "textures/circle_03.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "circle_04",
-      "name": "circle_04",
-      "file": "textures/circle_04.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "circle_05",
-      "name": "circle_05",
-      "file": "textures/circle_05.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "dirt_01",
-      "name": "dirt_01",
-      "file": "textures/dirt_01.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "dirt_02",
-      "name": "dirt_02",
-      "file": "textures/dirt_02.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "dirt_03",
-      "name": "dirt_03",
-      "file": "textures/dirt_03.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "fire_01",
-      "name": "fire_01",
-      "file": "textures/fire_01.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "fire_02",
-      "name": "fire_02",
-      "file": "textures/fire_02.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "flame_01",
-      "name": "flame_01",
-      "file": "textures/flame_01.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "flame_02",
-      "name": "flame_02",
-      "file": "textures/flame_02.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "flame_03",
-      "name": "flame_03",
-      "file": "textures/flame_03.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "flame_04",
-      "name": "flame_04",
-      "file": "textures/flame_04.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "flame_05",
-      "name": "flame_05",
-      "file": "textures/flame_05.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "flame_06",
-      "name": "flame_06",
-      "file": "textures/flame_06.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "flare_01",
-      "name": "flare_01",
-      "file": "textures/flare_01.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "light_01",
-      "name": "light_01",
-      "file": "textures/light_01.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "light_02",
-      "name": "light_02",
-      "file": "textures/light_02.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "light_03",
-      "name": "light_03",
-      "file": "textures/light_03.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "magic_01",
-      "name": "magic_01",
-      "file": "textures/magic_01.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "magic_02",
-      "name": "magic_02",
-      "file": "textures/magic_02.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "magic_03",
-      "name": "magic_03",
-      "file": "textures/magic_03.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "magic_04",
-      "name": "magic_04",
-      "file": "textures/magic_04.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "magic_05",
-      "name": "magic_05",
-      "file": "textures/magic_05.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "muzzle_01",
-      "name": "muzzle_01",
-      "file": "textures/muzzle_01.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "muzzle_02",
-      "name": "muzzle_02",
-      "file": "textures/muzzle_02.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "muzzle_03",
-      "name": "muzzle_03",
-      "file": "textures/muzzle_03.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "muzzle_04",
-      "name": "muzzle_04",
-      "file": "textures/muzzle_04.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "muzzle_05",
-      "name": "muzzle_05",
-      "file": "textures/muzzle_05.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "scorch_01",
-      "name": "scorch_01",
-      "file": "textures/scorch_01.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "scorch_02",
-      "name": "scorch_02",
-      "file": "textures/scorch_02.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "scorch_03",
-      "name": "scorch_03",
-      "file": "textures/scorch_03.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "scratch_01",
-      "name": "scratch_01",
-      "file": "textures/scratch_01.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "slash_01",
-      "name": "slash_01",
-      "file": "textures/slash_01.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "slash_02",
-      "name": "slash_02",
-      "file": "textures/slash_02.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "slash_03",
-      "name": "slash_03",
-      "file": "textures/slash_03.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "slash_04",
-      "name": "slash_04",
-      "file": "textures/slash_04.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "smoke_01",
-      "name": "smoke_01",
-      "file": "textures/smoke_01.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "smoke_02",
-      "name": "smoke_02",
-      "file": "textures/smoke_02.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "smoke_03",
-      "name": "smoke_03",
-      "file": "textures/smoke_03.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "smoke_04",
-      "name": "smoke_04",
-      "file": "textures/smoke_04.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "smoke_05",
-      "name": "smoke_05",
-      "file": "textures/smoke_05.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "smoke_06",
-      "name": "smoke_06",
-      "file": "textures/smoke_06.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "smoke_07",
-      "name": "smoke_07",
-      "file": "textures/smoke_07.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "smoke_08",
-      "name": "smoke_08",
-      "file": "textures/smoke_08.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "smoke_09",
-      "name": "smoke_09",
-      "file": "textures/smoke_09.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "smoke_10",
-      "name": "smoke_10",
-      "file": "textures/smoke_10.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "spark_01",
-      "name": "spark_01",
-      "file": "textures/spark_01.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "spark_02",
-      "name": "spark_02",
-      "file": "textures/spark_02.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "spark_03",
-      "name": "spark_03",
-      "file": "textures/spark_03.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "spark_04",
-      "name": "spark_04",
-      "file": "textures/spark_04.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "spark_05",
-      "name": "spark_05",
-      "file": "textures/spark_05.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "spark_06",
-      "name": "spark_06",
-      "file": "textures/spark_06.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "spark_07",
-      "name": "spark_07",
-      "file": "textures/spark_07.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "star_01",
-      "name": "star_01",
-      "file": "textures/star_01.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "star_02",
-      "name": "star_02",
-      "file": "textures/star_02.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "star_03",
-      "name": "star_03",
-      "file": "textures/star_03.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "star_04",
-      "name": "star_04",
-      "file": "textures/star_04.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "star_05",
-      "name": "star_05",
-      "file": "textures/star_05.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "star_06",
-      "name": "star_06",
-      "file": "textures/star_06.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "star_07",
-      "name": "star_07",
-      "file": "textures/star_07.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "star_08",
-      "name": "star_08",
-      "file": "textures/star_08.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "star_09",
-      "name": "star_09",
-      "file": "textures/star_09.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "symbol_01",
-      "name": "symbol_01",
-      "file": "textures/symbol_01.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "symbol_02",
-      "name": "symbol_02",
-      "file": "textures/symbol_02.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "trace_01",
-      "name": "trace_01",
-      "file": "textures/trace_01.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "trace_02",
-      "name": "trace_02",
-      "file": "textures/trace_02.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "trace_03",
-      "name": "trace_03",
-      "file": "textures/trace_03.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "trace_04",
-      "name": "trace_04",
-      "file": "textures/trace_04.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "trace_05",
-      "name": "trace_05",
-      "file": "textures/trace_05.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "trace_06",
-      "name": "trace_06",
-      "file": "textures/trace_06.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "trace_07",
-      "name": "trace_07",
-      "file": "textures/trace_07.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "twirl_01",
-      "name": "twirl_01",
-      "file": "textures/twirl_01.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "twirl_02",
-      "name": "twirl_02",
-      "file": "textures/twirl_02.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "twirl_03",
-      "name": "twirl_03",
-      "file": "textures/twirl_03.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "window_01",
-      "name": "window_01",
-      "file": "textures/window_01.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "window_02",
-      "name": "window_02",
-      "file": "textures/window_02.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "window_03",
-      "name": "window_03",
-      "file": "textures/window_03.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    },
-    {
-      "id": "window_04",
-      "name": "window_04",
-      "file": "textures/window_04.png",
-      "type": "粒子贴图",
-      "size": [
-        512,
-        512
-      ]
-    }
-  ]
+  {
+   "id": "circle_02",
+   "name": "circle_02",
+   "file": "textures/circle_02.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "555"
+  },
+  {
+   "id": "circle_03",
+   "name": "circle_03",
+   "file": "textures/circle_03.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "556"
+  },
+  {
+   "id": "circle_04",
+   "name": "circle_04",
+   "file": "textures/circle_04.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "557"
+  },
+  {
+   "id": "circle_05",
+   "name": "circle_05",
+   "file": "textures/circle_05.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "558"
+  },
+  {
+   "id": "dirt_01",
+   "name": "dirt_01",
+   "file": "textures/dirt_01.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "559"
+  },
+  {
+   "id": "dirt_02",
+   "name": "dirt_02",
+   "file": "textures/dirt_02.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "560"
+  },
+  {
+   "id": "dirt_03",
+   "name": "dirt_03",
+   "file": "textures/dirt_03.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "561"
+  },
+  {
+   "id": "fire_01",
+   "name": "fire_01",
+   "file": "textures/fire_01.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "562"
+  },
+  {
+   "id": "fire_02",
+   "name": "fire_02",
+   "file": "textures/fire_02.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "563"
+  },
+  {
+   "id": "flame_01",
+   "name": "flame_01",
+   "file": "textures/flame_01.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "564"
+  },
+  {
+   "id": "flame_02",
+   "name": "flame_02",
+   "file": "textures/flame_02.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "565"
+  },
+  {
+   "id": "flame_03",
+   "name": "flame_03",
+   "file": "textures/flame_03.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "566"
+  },
+  {
+   "id": "flame_04",
+   "name": "flame_04",
+   "file": "textures/flame_04.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "567"
+  },
+  {
+   "id": "flame_05",
+   "name": "flame_05",
+   "file": "textures/flame_05.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "568"
+  },
+  {
+   "id": "flame_06",
+   "name": "flame_06",
+   "file": "textures/flame_06.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "569"
+  },
+  {
+   "id": "flare_01",
+   "name": "flare_01",
+   "file": "textures/flare_01.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "570"
+  },
+  {
+   "id": "light_01",
+   "name": "light_01",
+   "file": "textures/light_01.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "571"
+  },
+  {
+   "id": "light_02",
+   "name": "light_02",
+   "file": "textures/light_02.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "572"
+  },
+  {
+   "id": "light_03",
+   "name": "light_03",
+   "file": "textures/light_03.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "573"
+  },
+  {
+   "id": "magic_01",
+   "name": "magic_01",
+   "file": "textures/magic_01.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "574"
+  },
+  {
+   "id": "magic_02",
+   "name": "magic_02",
+   "file": "textures/magic_02.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "575"
+  },
+  {
+   "id": "magic_03",
+   "name": "magic_03",
+   "file": "textures/magic_03.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "576"
+  },
+  {
+   "id": "magic_04",
+   "name": "magic_04",
+   "file": "textures/magic_04.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "577"
+  },
+  {
+   "id": "magic_05",
+   "name": "magic_05",
+   "file": "textures/magic_05.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "578"
+  },
+  {
+   "id": "muzzle_01",
+   "name": "muzzle_01",
+   "file": "textures/muzzle_01.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "579"
+  },
+  {
+   "id": "muzzle_02",
+   "name": "muzzle_02",
+   "file": "textures/muzzle_02.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "580"
+  },
+  {
+   "id": "muzzle_03",
+   "name": "muzzle_03",
+   "file": "textures/muzzle_03.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "581"
+  },
+  {
+   "id": "muzzle_04",
+   "name": "muzzle_04",
+   "file": "textures/muzzle_04.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "582"
+  },
+  {
+   "id": "muzzle_05",
+   "name": "muzzle_05",
+   "file": "textures/muzzle_05.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "583"
+  },
+  {
+   "id": "scorch_01",
+   "name": "scorch_01",
+   "file": "textures/scorch_01.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "584"
+  },
+  {
+   "id": "scorch_02",
+   "name": "scorch_02",
+   "file": "textures/scorch_02.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "585"
+  },
+  {
+   "id": "scorch_03",
+   "name": "scorch_03",
+   "file": "textures/scorch_03.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "586"
+  },
+  {
+   "id": "scratch_01",
+   "name": "scratch_01",
+   "file": "textures/scratch_01.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "587"
+  },
+  {
+   "id": "slash_01",
+   "name": "slash_01",
+   "file": "textures/slash_01.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "588"
+  },
+  {
+   "id": "slash_02",
+   "name": "slash_02",
+   "file": "textures/slash_02.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "589"
+  },
+  {
+   "id": "slash_03",
+   "name": "slash_03",
+   "file": "textures/slash_03.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "590"
+  },
+  {
+   "id": "slash_04",
+   "name": "slash_04",
+   "file": "textures/slash_04.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "591"
+  },
+  {
+   "id": "smoke_01",
+   "name": "smoke_01",
+   "file": "textures/smoke_01.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "592"
+  },
+  {
+   "id": "smoke_02",
+   "name": "smoke_02",
+   "file": "textures/smoke_02.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "593"
+  },
+  {
+   "id": "smoke_03",
+   "name": "smoke_03",
+   "file": "textures/smoke_03.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "594"
+  },
+  {
+   "id": "smoke_04",
+   "name": "smoke_04",
+   "file": "textures/smoke_04.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "595"
+  },
+  {
+   "id": "smoke_05",
+   "name": "smoke_05",
+   "file": "textures/smoke_05.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "596"
+  },
+  {
+   "id": "smoke_06",
+   "name": "smoke_06",
+   "file": "textures/smoke_06.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "597"
+  },
+  {
+   "id": "smoke_07",
+   "name": "smoke_07",
+   "file": "textures/smoke_07.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "598"
+  },
+  {
+   "id": "smoke_08",
+   "name": "smoke_08",
+   "file": "textures/smoke_08.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "599"
+  },
+  {
+   "id": "smoke_09",
+   "name": "smoke_09",
+   "file": "textures/smoke_09.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "600"
+  },
+  {
+   "id": "smoke_10",
+   "name": "smoke_10",
+   "file": "textures/smoke_10.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "601"
+  },
+  {
+   "id": "spark_01",
+   "name": "spark_01",
+   "file": "textures/spark_01.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "602"
+  },
+  {
+   "id": "spark_02",
+   "name": "spark_02",
+   "file": "textures/spark_02.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "603"
+  },
+  {
+   "id": "spark_03",
+   "name": "spark_03",
+   "file": "textures/spark_03.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "604"
+  },
+  {
+   "id": "spark_04",
+   "name": "spark_04",
+   "file": "textures/spark_04.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "605"
+  },
+  {
+   "id": "spark_05",
+   "name": "spark_05",
+   "file": "textures/spark_05.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "606"
+  },
+  {
+   "id": "spark_06",
+   "name": "spark_06",
+   "file": "textures/spark_06.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "607"
+  },
+  {
+   "id": "spark_07",
+   "name": "spark_07",
+   "file": "textures/spark_07.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "608"
+  },
+  {
+   "id": "star_01",
+   "name": "star_01",
+   "file": "textures/star_01.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "609"
+  },
+  {
+   "id": "star_02",
+   "name": "star_02",
+   "file": "textures/star_02.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "610"
+  },
+  {
+   "id": "star_03",
+   "name": "star_03",
+   "file": "textures/star_03.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "611"
+  },
+  {
+   "id": "star_04",
+   "name": "star_04",
+   "file": "textures/star_04.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "612"
+  },
+  {
+   "id": "star_05",
+   "name": "star_05",
+   "file": "textures/star_05.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "613"
+  },
+  {
+   "id": "star_06",
+   "name": "star_06",
+   "file": "textures/star_06.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "614"
+  },
+  {
+   "id": "star_07",
+   "name": "star_07",
+   "file": "textures/star_07.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "615"
+  },
+  {
+   "id": "star_08",
+   "name": "star_08",
+   "file": "textures/star_08.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "616"
+  },
+  {
+   "id": "star_09",
+   "name": "star_09",
+   "file": "textures/star_09.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "617"
+  },
+  {
+   "id": "symbol_01",
+   "name": "symbol_01",
+   "file": "textures/symbol_01.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "618"
+  },
+  {
+   "id": "symbol_02",
+   "name": "symbol_02",
+   "file": "textures/symbol_02.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "619"
+  },
+  {
+   "id": "trace_01",
+   "name": "trace_01",
+   "file": "textures/trace_01.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "620"
+  },
+  {
+   "id": "trace_02",
+   "name": "trace_02",
+   "file": "textures/trace_02.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "621"
+  },
+  {
+   "id": "trace_03",
+   "name": "trace_03",
+   "file": "textures/trace_03.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "622"
+  },
+  {
+   "id": "trace_04",
+   "name": "trace_04",
+   "file": "textures/trace_04.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "623"
+  },
+  {
+   "id": "trace_05",
+   "name": "trace_05",
+   "file": "textures/trace_05.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "624"
+  },
+  {
+   "id": "trace_06",
+   "name": "trace_06",
+   "file": "textures/trace_06.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "625"
+  },
+  {
+   "id": "trace_07",
+   "name": "trace_07",
+   "file": "textures/trace_07.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "626"
+  },
+  {
+   "id": "twirl_01",
+   "name": "twirl_01",
+   "file": "textures/twirl_01.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "627"
+  },
+  {
+   "id": "twirl_02",
+   "name": "twirl_02",
+   "file": "textures/twirl_02.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "628"
+  },
+  {
+   "id": "twirl_03",
+   "name": "twirl_03",
+   "file": "textures/twirl_03.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "629"
+  },
+  {
+   "id": "window_01",
+   "name": "window_01",
+   "file": "textures/window_01.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "630"
+  },
+  {
+   "id": "window_02",
+   "name": "window_02",
+   "file": "textures/window_02.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "631"
+  },
+  {
+   "id": "window_03",
+   "name": "window_03",
+   "file": "textures/window_03.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "632"
+  },
+  {
+   "id": "window_04",
+   "name": "window_04",
+   "file": "textures/window_04.png",
+   "type": "粒子贴图",
+   "size": [
+    512,
+    512
+   ],
+   "asset_id": "633"
+  }
+ ]
 }

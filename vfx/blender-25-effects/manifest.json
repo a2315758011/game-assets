@@ -1,754 +1,794 @@
 {
-  "id": "blender-25-effects",
-  "name": "Blender 渲染 25 式特效（40 张翻页图集）",
-  "creator": "flamming",
-  "source": "https://opengameart.org/content/25-special-effects-rendered-with-blender",
-  "license": "CC0 1.0",
-  "type": "2D Flipbook 贴图（用于 3D 广告牌粒子）",
-  "engine": "引擎中立；PNG 翻页图集",
-  "axis": "Y-up",
-  "units": "metres",
-  "tags": [
-    "3D特效",
-    "Flipbook",
-    "爆炸",
-    "火焰",
-    "光环",
-    "冲击波",
-    "魔法",
-    "烟雾",
-    "CC0",
-    "可商用"
-  ],
-  "counts": {
-    "flipbookAtlases": 40,
-    "framesPerAtlas": 30,
-    "grid": "6x5"
+ "id": "blender-25-effects",
+ "name": "Blender 渲染 25 式特效（40 张翻页图集）",
+ "creator": "flamming",
+ "source": "https://opengameart.org/content/25-special-effects-rendered-with-blender",
+ "license": "CC0 1.0",
+ "type": "2D Flipbook 贴图（用于 3D 广告牌粒子）",
+ "engine": "引擎中立；PNG 翻页图集",
+ "axis": "Y-up",
+ "units": "metres",
+ "tags": [
+  "3D特效",
+  "Flipbook",
+  "爆炸",
+  "火焰",
+  "光环",
+  "冲击波",
+  "魔法",
+  "烟雾",
+  "CC0",
+  "可商用"
+ ],
+ "counts": {
+  "flipbookAtlases": 40,
+  "framesPerAtlas": 30,
+  "grid": "6x5"
+ },
+ "usage": "每张图集为 6 列 x 5 行共 30 帧；按帧序播放即成爆炸/火焰/冲击波动画。适合做 3D 场景中的广告牌特效。",
+ "files": [
+  "manifest.json",
+  "textures/explosion_blueish_flame.png",
+  "textures/explosion_blueish_smoke.png",
+  "textures/explosion_fire.png",
+  "textures/explosion_fire_smoke.png",
+  "textures/explosion_magic.png",
+  "textures/flame_blueish_flame.png",
+  "textures/flame_blueish_smoke.png",
+  "textures/flame_fire.png",
+  "textures/flame_fire_smoke.png",
+  "textures/flame_magic.png",
+  "textures/flat_effect_blueish_flame.png",
+  "textures/flat_effect_blueish_smoke.png",
+  "textures/flat_effect_fire.png",
+  "textures/flat_effect_fire_smoke.png",
+  "textures/flat_effect_magic.png",
+  "textures/preset_explosion_blueish.png",
+  "textures/preset_explosion_fire.png",
+  "textures/preset_explosion_smoke.png",
+  "textures/preset_flame_blueish.png",
+  "textures/preset_flame_fire.png",
+  "textures/preset_flame_smoke.png",
+  "textures/preset_flat_blueish.png",
+  "textures/preset_flat_fire.png",
+  "textures/preset_flat_smoke.png",
+  "textures/preset_ring_blueish.png",
+  "textures/preset_ring_fire.png",
+  "textures/preset_ring_smoke.png",
+  "textures/preset_shockwave_blueish.png",
+  "textures/preset_shockwave_fire.png",
+  "textures/preset_shockwave_smoke.png",
+  "textures/ring_blueish_flame.png",
+  "textures/ring_blueish_smoke.png",
+  "textures/ring_fire.png",
+  "textures/ring_fire_smoke.png",
+  "textures/ring_magic.png",
+  "textures/shockwave_blueish_flame.png",
+  "textures/shockwave_blueish_smoke.png",
+  "textures/shockwave_fire.png",
+  "textures/shockwave_fire_smoke.png",
+  "textures/shockwave_magic.png"
+ ],
+ "items": [
+  {
+   "id": "explosion_blueish_flame",
+   "name": "explosion_blueish_flame",
+   "file": "textures/explosion_blueish_flame.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    768,
+    630
+   ],
+   "category": "爆炸",
+   "asset_id": "514"
   },
-  "usage": "每张图集为 6 列 x 5 行共 30 帧；按帧序播放即成爆炸/火焰/冲击波动画。适合做 3D 场景中的广告牌特效。",
-  "files": [
-    "manifest.json",
-    "textures/explosion_blueish_flame.png",
-    "textures/explosion_blueish_smoke.png",
-    "textures/explosion_fire.png",
-    "textures/explosion_fire_smoke.png",
-    "textures/explosion_magic.png",
-    "textures/flame_blueish_flame.png",
-    "textures/flame_blueish_smoke.png",
-    "textures/flame_fire.png",
-    "textures/flame_fire_smoke.png",
-    "textures/flame_magic.png",
-    "textures/flat_effect_blueish_flame.png",
-    "textures/flat_effect_blueish_smoke.png",
-    "textures/flat_effect_fire.png",
-    "textures/flat_effect_fire_smoke.png",
-    "textures/flat_effect_magic.png",
-    "textures/preset_explosion_blueish.png",
-    "textures/preset_explosion_fire.png",
-    "textures/preset_explosion_smoke.png",
-    "textures/preset_flame_blueish.png",
-    "textures/preset_flame_fire.png",
-    "textures/preset_flame_smoke.png",
-    "textures/preset_flat_blueish.png",
-    "textures/preset_flat_fire.png",
-    "textures/preset_flat_smoke.png",
-    "textures/preset_ring_blueish.png",
-    "textures/preset_ring_fire.png",
-    "textures/preset_ring_smoke.png",
-    "textures/preset_shockwave_blueish.png",
-    "textures/preset_shockwave_fire.png",
-    "textures/preset_shockwave_smoke.png",
-    "textures/ring_blueish_flame.png",
-    "textures/ring_blueish_smoke.png",
-    "textures/ring_fire.png",
-    "textures/ring_fire_smoke.png",
-    "textures/ring_magic.png",
-    "textures/shockwave_blueish_flame.png",
-    "textures/shockwave_blueish_smoke.png",
-    "textures/shockwave_fire.png",
-    "textures/shockwave_fire_smoke.png",
-    "textures/shockwave_magic.png"
-  ],
-  "items": [
-    {
-      "id": "explosion_blueish_flame",
-      "name": "explosion_blueish_flame",
-      "file": "textures/explosion_blueish_flame.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        768,
-        630
-      ],
-      "category": "爆炸"
-    },
-    {
-      "id": "explosion_blueish_smoke",
-      "name": "explosion_blueish_smoke",
-      "file": "textures/explosion_blueish_smoke.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        768,
-        630
-      ],
-      "category": "爆炸"
-    },
-    {
-      "id": "explosion_fire",
-      "name": "explosion_fire",
-      "file": "textures/explosion_fire.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        768,
-        630
-      ],
-      "category": "爆炸"
-    },
-    {
-      "id": "explosion_fire_smoke",
-      "name": "explosion_fire_smoke",
-      "file": "textures/explosion_fire_smoke.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        768,
-        630
-      ],
-      "category": "爆炸"
-    },
-    {
-      "id": "explosion_magic",
-      "name": "explosion_magic",
-      "file": "textures/explosion_magic.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        768,
-        630
-      ],
-      "category": "爆炸"
-    },
-    {
-      "id": "flame_blueish_flame",
-      "name": "flame_blueish_flame",
-      "file": "textures/flame_blueish_flame.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        768,
-        630
-      ],
-      "category": "火焰"
-    },
-    {
-      "id": "flame_blueish_smoke",
-      "name": "flame_blueish_smoke",
-      "file": "textures/flame_blueish_smoke.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        768,
-        630
-      ],
-      "category": "火焰"
-    },
-    {
-      "id": "flame_fire",
-      "name": "flame_fire",
-      "file": "textures/flame_fire.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        768,
-        630
-      ],
-      "category": "火焰"
-    },
-    {
-      "id": "flame_fire_smoke",
-      "name": "flame_fire_smoke",
-      "file": "textures/flame_fire_smoke.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        768,
-        630
-      ],
-      "category": "火焰"
-    },
-    {
-      "id": "flame_magic",
-      "name": "flame_magic",
-      "file": "textures/flame_magic.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        768,
-        630
-      ],
-      "category": "火焰"
-    },
-    {
-      "id": "flat_effect_blueish_flame",
-      "name": "flat_effect_blueish_flame",
-      "file": "textures/flat_effect_blueish_flame.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        768,
-        630
-      ],
-      "category": "平面光效"
-    },
-    {
-      "id": "flat_effect_blueish_smoke",
-      "name": "flat_effect_blueish_smoke",
-      "file": "textures/flat_effect_blueish_smoke.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        768,
-        630
-      ],
-      "category": "平面光效"
-    },
-    {
-      "id": "flat_effect_fire",
-      "name": "flat_effect_fire",
-      "file": "textures/flat_effect_fire.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        768,
-        630
-      ],
-      "category": "平面光效"
-    },
-    {
-      "id": "flat_effect_fire_smoke",
-      "name": "flat_effect_fire_smoke",
-      "file": "textures/flat_effect_fire_smoke.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        768,
-        630
-      ],
-      "category": "平面光效"
-    },
-    {
-      "id": "flat_effect_magic",
-      "name": "flat_effect_magic",
-      "file": "textures/flat_effect_magic.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        768,
-        630
-      ],
-      "category": "平面光效"
-    },
-    {
-      "id": "preset_explosion_blueish",
-      "name": "preset_explosion_blueish",
-      "file": "textures/preset_explosion_blueish.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        768,
-        630
-      ],
-      "category": "预设"
-    },
-    {
-      "id": "preset_explosion_fire",
-      "name": "preset_explosion_fire",
-      "file": "textures/preset_explosion_fire.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        768,
-        630
-      ],
-      "category": "预设"
-    },
-    {
-      "id": "preset_explosion_smoke",
-      "name": "preset_explosion_smoke",
-      "file": "textures/preset_explosion_smoke.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        768,
-        630
-      ],
-      "category": "预设"
-    },
-    {
-      "id": "preset_flame_blueish",
-      "name": "preset_flame_blueish",
-      "file": "textures/preset_flame_blueish.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        768,
-        630
-      ],
-      "category": "预设"
-    },
-    {
-      "id": "preset_flame_fire",
-      "name": "preset_flame_fire",
-      "file": "textures/preset_flame_fire.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        768,
-        630
-      ],
-      "category": "预设"
-    },
-    {
-      "id": "preset_flame_smoke",
-      "name": "preset_flame_smoke",
-      "file": "textures/preset_flame_smoke.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        768,
-        630
-      ],
-      "category": "预设"
-    },
-    {
-      "id": "preset_flat_blueish",
-      "name": "preset_flat_blueish",
-      "file": "textures/preset_flat_blueish.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        768,
-        630
-      ],
-      "category": "预设"
-    },
-    {
-      "id": "preset_flat_fire",
-      "name": "preset_flat_fire",
-      "file": "textures/preset_flat_fire.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        768,
-        630
-      ],
-      "category": "预设"
-    },
-    {
-      "id": "preset_flat_smoke",
-      "name": "preset_flat_smoke",
-      "file": "textures/preset_flat_smoke.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        768,
-        630
-      ],
-      "category": "预设"
-    },
-    {
-      "id": "preset_ring_blueish",
-      "name": "preset_ring_blueish",
-      "file": "textures/preset_ring_blueish.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        1024,
-        630
-      ],
-      "category": "预设"
-    },
-    {
-      "id": "preset_ring_fire",
-      "name": "preset_ring_fire",
-      "file": "textures/preset_ring_fire.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        1024,
-        630
-      ],
-      "category": "预设"
-    },
-    {
-      "id": "preset_ring_smoke",
-      "name": "preset_ring_smoke",
-      "file": "textures/preset_ring_smoke.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        1024,
-        630
-      ],
-      "category": "预设"
-    },
-    {
-      "id": "preset_shockwave_blueish",
-      "name": "preset_shockwave_blueish",
-      "file": "textures/preset_shockwave_blueish.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        512,
-        630
-      ],
-      "category": "预设"
-    },
-    {
-      "id": "preset_shockwave_fire",
-      "name": "preset_shockwave_fire",
-      "file": "textures/preset_shockwave_fire.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        512,
-        630
-      ],
-      "category": "预设"
-    },
-    {
-      "id": "preset_shockwave_smoke",
-      "name": "preset_shockwave_smoke",
-      "file": "textures/preset_shockwave_smoke.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        512,
-        630
-      ],
-      "category": "预设"
-    },
-    {
-      "id": "ring_blueish_flame",
-      "name": "ring_blueish_flame",
-      "file": "textures/ring_blueish_flame.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        1024,
-        630
-      ],
-      "category": "光环"
-    },
-    {
-      "id": "ring_blueish_smoke",
-      "name": "ring_blueish_smoke",
-      "file": "textures/ring_blueish_smoke.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        1024,
-        630
-      ],
-      "category": "光环"
-    },
-    {
-      "id": "ring_fire",
-      "name": "ring_fire",
-      "file": "textures/ring_fire.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        1024,
-        630
-      ],
-      "category": "光环"
-    },
-    {
-      "id": "ring_fire_smoke",
-      "name": "ring_fire_smoke",
-      "file": "textures/ring_fire_smoke.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        1024,
-        630
-      ],
-      "category": "光环"
-    },
-    {
-      "id": "ring_magic",
-      "name": "ring_magic",
-      "file": "textures/ring_magic.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        1024,
-        630
-      ],
-      "category": "光环"
-    },
-    {
-      "id": "shockwave_blueish_flame",
-      "name": "shockwave_blueish_flame",
-      "file": "textures/shockwave_blueish_flame.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        512,
-        630
-      ],
-      "category": "冲击波"
-    },
-    {
-      "id": "shockwave_blueish_smoke",
-      "name": "shockwave_blueish_smoke",
-      "file": "textures/shockwave_blueish_smoke.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        512,
-        630
-      ],
-      "category": "冲击波"
-    },
-    {
-      "id": "shockwave_fire",
-      "name": "shockwave_fire",
-      "file": "textures/shockwave_fire.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        512,
-        630
-      ],
-      "category": "冲击波"
-    },
-    {
-      "id": "shockwave_fire_smoke",
-      "name": "shockwave_fire_smoke",
-      "file": "textures/shockwave_fire_smoke.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        512,
-        630
-      ],
-      "category": "冲击波"
-    },
-    {
-      "id": "shockwave_magic",
-      "name": "shockwave_magic",
-      "file": "textures/shockwave_magic.png",
-      "type": "flipbook图集",
-      "grid": "6x5",
-      "frames": 30,
-      "frameSize": [
-        128,
-        126
-      ],
-      "size": [
-        512,
-        630
-      ],
-      "category": "冲击波"
-    }
-  ]
+  {
+   "id": "explosion_blueish_smoke",
+   "name": "explosion_blueish_smoke",
+   "file": "textures/explosion_blueish_smoke.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    768,
+    630
+   ],
+   "category": "爆炸",
+   "asset_id": "515"
+  },
+  {
+   "id": "explosion_fire",
+   "name": "explosion_fire",
+   "file": "textures/explosion_fire.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    768,
+    630
+   ],
+   "category": "爆炸",
+   "asset_id": "516"
+  },
+  {
+   "id": "explosion_fire_smoke",
+   "name": "explosion_fire_smoke",
+   "file": "textures/explosion_fire_smoke.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    768,
+    630
+   ],
+   "category": "爆炸",
+   "asset_id": "517"
+  },
+  {
+   "id": "explosion_magic",
+   "name": "explosion_magic",
+   "file": "textures/explosion_magic.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    768,
+    630
+   ],
+   "category": "爆炸",
+   "asset_id": "518"
+  },
+  {
+   "id": "flame_blueish_flame",
+   "name": "flame_blueish_flame",
+   "file": "textures/flame_blueish_flame.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    768,
+    630
+   ],
+   "category": "火焰",
+   "asset_id": "519"
+  },
+  {
+   "id": "flame_blueish_smoke",
+   "name": "flame_blueish_smoke",
+   "file": "textures/flame_blueish_smoke.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    768,
+    630
+   ],
+   "category": "火焰",
+   "asset_id": "520"
+  },
+  {
+   "id": "flame_fire",
+   "name": "flame_fire",
+   "file": "textures/flame_fire.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    768,
+    630
+   ],
+   "category": "火焰",
+   "asset_id": "521"
+  },
+  {
+   "id": "flame_fire_smoke",
+   "name": "flame_fire_smoke",
+   "file": "textures/flame_fire_smoke.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    768,
+    630
+   ],
+   "category": "火焰",
+   "asset_id": "522"
+  },
+  {
+   "id": "flame_magic",
+   "name": "flame_magic",
+   "file": "textures/flame_magic.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    768,
+    630
+   ],
+   "category": "火焰",
+   "asset_id": "523"
+  },
+  {
+   "id": "flat_effect_blueish_flame",
+   "name": "flat_effect_blueish_flame",
+   "file": "textures/flat_effect_blueish_flame.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    768,
+    630
+   ],
+   "category": "平面光效",
+   "asset_id": "524"
+  },
+  {
+   "id": "flat_effect_blueish_smoke",
+   "name": "flat_effect_blueish_smoke",
+   "file": "textures/flat_effect_blueish_smoke.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    768,
+    630
+   ],
+   "category": "平面光效",
+   "asset_id": "525"
+  },
+  {
+   "id": "flat_effect_fire",
+   "name": "flat_effect_fire",
+   "file": "textures/flat_effect_fire.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    768,
+    630
+   ],
+   "category": "平面光效",
+   "asset_id": "526"
+  },
+  {
+   "id": "flat_effect_fire_smoke",
+   "name": "flat_effect_fire_smoke",
+   "file": "textures/flat_effect_fire_smoke.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    768,
+    630
+   ],
+   "category": "平面光效",
+   "asset_id": "527"
+  },
+  {
+   "id": "flat_effect_magic",
+   "name": "flat_effect_magic",
+   "file": "textures/flat_effect_magic.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    768,
+    630
+   ],
+   "category": "平面光效",
+   "asset_id": "528"
+  },
+  {
+   "id": "preset_explosion_blueish",
+   "name": "preset_explosion_blueish",
+   "file": "textures/preset_explosion_blueish.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    768,
+    630
+   ],
+   "category": "预设",
+   "asset_id": "529"
+  },
+  {
+   "id": "preset_explosion_fire",
+   "name": "preset_explosion_fire",
+   "file": "textures/preset_explosion_fire.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    768,
+    630
+   ],
+   "category": "预设",
+   "asset_id": "530"
+  },
+  {
+   "id": "preset_explosion_smoke",
+   "name": "preset_explosion_smoke",
+   "file": "textures/preset_explosion_smoke.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    768,
+    630
+   ],
+   "category": "预设",
+   "asset_id": "531"
+  },
+  {
+   "id": "preset_flame_blueish",
+   "name": "preset_flame_blueish",
+   "file": "textures/preset_flame_blueish.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    768,
+    630
+   ],
+   "category": "预设",
+   "asset_id": "532"
+  },
+  {
+   "id": "preset_flame_fire",
+   "name": "preset_flame_fire",
+   "file": "textures/preset_flame_fire.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    768,
+    630
+   ],
+   "category": "预设",
+   "asset_id": "533"
+  },
+  {
+   "id": "preset_flame_smoke",
+   "name": "preset_flame_smoke",
+   "file": "textures/preset_flame_smoke.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    768,
+    630
+   ],
+   "category": "预设",
+   "asset_id": "534"
+  },
+  {
+   "id": "preset_flat_blueish",
+   "name": "preset_flat_blueish",
+   "file": "textures/preset_flat_blueish.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    768,
+    630
+   ],
+   "category": "预设",
+   "asset_id": "535"
+  },
+  {
+   "id": "preset_flat_fire",
+   "name": "preset_flat_fire",
+   "file": "textures/preset_flat_fire.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    768,
+    630
+   ],
+   "category": "预设",
+   "asset_id": "536"
+  },
+  {
+   "id": "preset_flat_smoke",
+   "name": "preset_flat_smoke",
+   "file": "textures/preset_flat_smoke.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    768,
+    630
+   ],
+   "category": "预设",
+   "asset_id": "537"
+  },
+  {
+   "id": "preset_ring_blueish",
+   "name": "preset_ring_blueish",
+   "file": "textures/preset_ring_blueish.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    1024,
+    630
+   ],
+   "category": "预设",
+   "asset_id": "538"
+  },
+  {
+   "id": "preset_ring_fire",
+   "name": "preset_ring_fire",
+   "file": "textures/preset_ring_fire.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    1024,
+    630
+   ],
+   "category": "预设",
+   "asset_id": "539"
+  },
+  {
+   "id": "preset_ring_smoke",
+   "name": "preset_ring_smoke",
+   "file": "textures/preset_ring_smoke.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    1024,
+    630
+   ],
+   "category": "预设",
+   "asset_id": "540"
+  },
+  {
+   "id": "preset_shockwave_blueish",
+   "name": "preset_shockwave_blueish",
+   "file": "textures/preset_shockwave_blueish.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    512,
+    630
+   ],
+   "category": "预设",
+   "asset_id": "541"
+  },
+  {
+   "id": "preset_shockwave_fire",
+   "name": "preset_shockwave_fire",
+   "file": "textures/preset_shockwave_fire.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    512,
+    630
+   ],
+   "category": "预设",
+   "asset_id": "542"
+  },
+  {
+   "id": "preset_shockwave_smoke",
+   "name": "preset_shockwave_smoke",
+   "file": "textures/preset_shockwave_smoke.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    512,
+    630
+   ],
+   "category": "预设",
+   "asset_id": "543"
+  },
+  {
+   "id": "ring_blueish_flame",
+   "name": "ring_blueish_flame",
+   "file": "textures/ring_blueish_flame.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    1024,
+    630
+   ],
+   "category": "光环",
+   "asset_id": "544"
+  },
+  {
+   "id": "ring_blueish_smoke",
+   "name": "ring_blueish_smoke",
+   "file": "textures/ring_blueish_smoke.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    1024,
+    630
+   ],
+   "category": "光环",
+   "asset_id": "545"
+  },
+  {
+   "id": "ring_fire",
+   "name": "ring_fire",
+   "file": "textures/ring_fire.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    1024,
+    630
+   ],
+   "category": "光环",
+   "asset_id": "546"
+  },
+  {
+   "id": "ring_fire_smoke",
+   "name": "ring_fire_smoke",
+   "file": "textures/ring_fire_smoke.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    1024,
+    630
+   ],
+   "category": "光环",
+   "asset_id": "547"
+  },
+  {
+   "id": "ring_magic",
+   "name": "ring_magic",
+   "file": "textures/ring_magic.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    1024,
+    630
+   ],
+   "category": "光环",
+   "asset_id": "548"
+  },
+  {
+   "id": "shockwave_blueish_flame",
+   "name": "shockwave_blueish_flame",
+   "file": "textures/shockwave_blueish_flame.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    512,
+    630
+   ],
+   "category": "冲击波",
+   "asset_id": "549"
+  },
+  {
+   "id": "shockwave_blueish_smoke",
+   "name": "shockwave_blueish_smoke",
+   "file": "textures/shockwave_blueish_smoke.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    512,
+    630
+   ],
+   "category": "冲击波",
+   "asset_id": "550"
+  },
+  {
+   "id": "shockwave_fire",
+   "name": "shockwave_fire",
+   "file": "textures/shockwave_fire.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    512,
+    630
+   ],
+   "category": "冲击波",
+   "asset_id": "551"
+  },
+  {
+   "id": "shockwave_fire_smoke",
+   "name": "shockwave_fire_smoke",
+   "file": "textures/shockwave_fire_smoke.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    512,
+    630
+   ],
+   "category": "冲击波",
+   "asset_id": "552"
+  },
+  {
+   "id": "shockwave_magic",
+   "name": "shockwave_magic",
+   "file": "textures/shockwave_magic.png",
+   "type": "flipbook图集",
+   "grid": "6x5",
+   "frames": 30,
+   "frameSize": [
+    128,
+    126
+   ],
+   "size": [
+    512,
+    630
+   ],
+   "category": "冲击波",
+   "asset_id": "553"
+  }
+ ]
 }
