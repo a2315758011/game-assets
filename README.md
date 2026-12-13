@@ -107,6 +107,10 @@ textures/                散装贴图
 - [Quaternius UAL2 动作包清单](packs/quaternius-universal-animation-library-2/manifest.json)
 - [KayKit 161 段角色动作包清单](packs/kaykit-character-animations/manifest.json)
 
+
+## 高品质二次元角色候选
+- [高品质二次元角色候选与 Cocos 渲染技术路线（外部候选/技术参考；未购买或下载）](packs/recommendations/anime-character-quality-picks-2026-12.json)
+
 ## 素材博物馆
 3D 展馆入口在大厅：`games/asset-museum`（jmqxgp.5yu.fun），展品数据取自本仓库；支持本仓库 GLB 与经过许可核验的外部 CC0 GLB 直链。
 - [怪物、龙族与机甲 · 3D 游戏资产精选（5 项，含授权与下载状态）](packs/recommendations/dragon-monster-mech-picks-2026-12.json)
