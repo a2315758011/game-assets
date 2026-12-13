@@ -45,7 +45,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Dance_Loop"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3784",
@@ -75,7 +79,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Interact"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3785",
@@ -105,7 +113,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "PickUp_Table"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3786",
@@ -135,7 +147,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Sitting_Enter"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3787",
@@ -165,7 +181,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Sitting_Exit"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3788",
@@ -195,7 +215,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Sword_Block"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3789",
@@ -225,7 +249,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Death01"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3790",
@@ -255,7 +283,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Roll"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3791",
@@ -285,7 +317,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Hit_Knockback"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3792",
@@ -315,7 +351,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Hit_Chest"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3793",
@@ -345,7 +385,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Hit_Head"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3794",
@@ -375,7 +419,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Idle_FoldArms_Loop"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3795",
@@ -405,7 +453,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Crouch_Idle_Loop"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3796",
@@ -435,7 +487,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Idle_Loop"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3797",
@@ -465,7 +521,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Sitting_Idle_Loop"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3798",
@@ -495,7 +555,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Idle_Talking_Loop"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3799",
@@ -525,7 +589,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Sword_Idle"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3800",
@@ -555,7 +623,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Zombie_Idle_Loop"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3801",
@@ -585,7 +657,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Jump_Loop"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3802",
@@ -615,7 +691,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Jump_Land"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3803",
@@ -645,7 +725,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Jump_Start"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3804",
@@ -697,7 +781,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "ClimbUp_1m"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3806",
@@ -727,7 +815,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "LayToIdle"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3807",
@@ -757,7 +849,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Punch_Cross"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3808",
@@ -787,7 +883,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Melee_Hook"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3809",
@@ -817,7 +917,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Punch_Jab"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3810",
@@ -847,7 +951,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Jog_Fwd_Loop"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3811",
@@ -877,7 +985,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Sprint_Loop"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3812",
@@ -907,7 +1019,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Zombie_Scratch"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3813",
@@ -937,7 +1053,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Sword_Attack"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3814",
@@ -967,7 +1087,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Walk_Carry_Loop"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3815",
@@ -997,7 +1121,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Crouch_Fwd_Loop"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3816",
@@ -1027,7 +1155,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Walk_Formal_Loop"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3817",
@@ -1057,7 +1189,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Walk_Loop"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     },
     {
       "asset_id": "3818",
@@ -1087,7 +1223,11 @@
         "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
         "animation": "Zombie_Walk_Fwd_Loop"
       },
-      "unique_action": false
+      "unique_action": false,
+      "referenceModelFile": "models/KinemIQ_Mannequin.glb",
+      "referenceModelSize": 804836,
+      "referenceModelAssetId": "3804",
+      "referenceModelSha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d"
     }
   ]
 }
