@@ -1,6 +1,6 @@
 {
   "说明": "素材编号总表：编号一旦分配永不复用、永不改号，新素材追加最大号；游戏侧按编号或 asset_id 取件。",
-  "count": 3818,
+  "count": 3834,
   "items": [
     {
       "asset_id": "001",
@@ -25938,6 +25938,134 @@
       "pack_dir": "kinemiq-free-game-animations-35",
       "file": "packs/kinemiq-free-game-animations-35/animations/Walk_zombie_forwards.glb",
       "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3819",
+      "name": "浴袍僵尸",
+      "pack": "Polyy.AI 3D Zombies Pack",
+      "pack_dir": "polyyai-3d-zombies-pack",
+      "file": "packs/polyyai-3d-zombies-pack/models/zombie_bathrobe.glb",
+      "kind": "3D角色模型（含骨骼动画）"
+    },
+    {
+      "asset_id": "3820",
+      "name": "肥胖僵尸",
+      "pack": "Polyy.AI 3D Zombies Pack",
+      "pack_dir": "polyyai-3d-zombies-pack",
+      "file": "packs/polyyai-3d-zombies-pack/models/zombie_bloater.glb",
+      "kind": "3D角色模型（含骨骼动画）"
+    },
+    {
+      "asset_id": "3821",
+      "name": "暴徒僵尸",
+      "pack": "Polyy.AI 3D Zombies Pack",
+      "pack_dir": "polyyai-3d-zombies-pack",
+      "file": "packs/polyyai-3d-zombies-pack/models/zombie_brute.glb",
+      "kind": "3D角色模型（含骨骼动画）"
+    },
+    {
+      "asset_id": "3822",
+      "name": "屠夫僵尸",
+      "pack": "Polyy.AI 3D Zombies Pack",
+      "pack_dir": "polyyai-3d-zombies-pack",
+      "file": "packs/polyyai-3d-zombies-pack/models/zombie_butcher.glb",
+      "kind": "3D角色模型（含骨骼动画）"
+    },
+    {
+      "asset_id": "3823",
+      "name": "厨师僵尸",
+      "pack": "Polyy.AI 3D Zombies Pack",
+      "pack_dir": "polyyai-3d-zombies-pack",
+      "file": "packs/polyyai-3d-zombies-pack/models/zombie_chef.glb",
+      "kind": "3D角色模型（含骨骼动画）"
+    },
+    {
+      "asset_id": "3824",
+      "name": "警察僵尸",
+      "pack": "Polyy.AI 3D Zombies Pack",
+      "pack_dir": "polyyai-3d-zombies-pack",
+      "file": "packs/polyyai-3d-zombies-pack/models/zombie_cop.glb",
+      "kind": "3D角色模型（含骨骼动画）"
+    },
+    {
+      "asset_id": "3825",
+      "name": "绿毛衣僵尸",
+      "pack": "Polyy.AI 3D Zombies Pack",
+      "pack_dir": "polyyai-3d-zombies-pack",
+      "file": "packs/polyyai-3d-zombies-pack/models/zombie_green_sweater.glb",
+      "kind": "3D角色模型（含骨骼动画）"
+    },
+    {
+      "asset_id": "3826",
+      "name": "杂货店员僵尸",
+      "pack": "Polyy.AI 3D Zombies Pack",
+      "pack_dir": "polyyai-3d-zombies-pack",
+      "file": "packs/polyyai-3d-zombies-pack/models/zombie_grocer.glb",
+      "kind": "3D角色模型（含骨骼动画）"
+    },
+    {
+      "asset_id": "3827",
+      "name": "办公室职员僵尸",
+      "pack": "Polyy.AI 3D Zombies Pack",
+      "pack_dir": "polyyai-3d-zombies-pack",
+      "file": "packs/polyyai-3d-zombies-pack/models/zombie_office_clerk.glb",
+      "kind": "3D角色模型（含骨骼动画）"
+    },
+    {
+      "asset_id": "3828",
+      "name": "工装僵尸",
+      "pack": "Polyy.AI 3D Zombies Pack",
+      "pack_dir": "polyyai-3d-zombies-pack",
+      "file": "packs/polyyai-3d-zombies-pack/models/zombie_overalls.glb",
+      "kind": "3D角色模型（含骨骼动画）"
+    },
+    {
+      "asset_id": "3829",
+      "name": "破衣僵尸",
+      "pack": "Polyy.AI 3D Zombies Pack",
+      "pack_dir": "polyyai-3d-zombies-pack",
+      "file": "packs/polyyai-3d-zombies-pack/models/zombie_ragged.glb",
+      "kind": "3D角色模型（含骨骼动画）"
+    },
+    {
+      "asset_id": "3830",
+      "name": "红裙僵尸",
+      "pack": "Polyy.AI 3D Zombies Pack",
+      "pack_dir": "polyyai-3d-zombies-pack",
+      "file": "packs/polyyai-3d-zombies-pack/models/zombie_red_dress.glb",
+      "kind": "3D角色模型（含骨骼动画）"
+    },
+    {
+      "asset_id": "3831",
+      "name": "红帽衫僵尸",
+      "pack": "Polyy.AI 3D Zombies Pack",
+      "pack_dir": "polyyai-3d-zombies-pack",
+      "file": "packs/polyyai-3d-zombies-pack/models/zombie_red_hoodie.glb",
+      "kind": "3D角色模型（含骨骼动画）"
+    },
+    {
+      "asset_id": "3832",
+      "name": "腐烂西装僵尸",
+      "pack": "Polyy.AI 3D Zombies Pack",
+      "pack_dir": "polyyai-3d-zombies-pack",
+      "file": "packs/polyyai-3d-zombies-pack/models/zombie_rotten_suit.glb",
+      "kind": "3D角色模型（含骨骼动画）"
+    },
+    {
+      "asset_id": "3833",
+      "name": "奔跑者僵尸",
+      "pack": "Polyy.AI 3D Zombies Pack",
+      "pack_dir": "polyyai-3d-zombies-pack",
+      "file": "packs/polyyai-3d-zombies-pack/models/zombie_runner.glb",
+      "kind": "3D角色模型（含骨骼动画）"
+    },
+    {
+      "asset_id": "3834",
+      "name": "黄帽衫僵尸",
+      "pack": "Polyy.AI 3D Zombies Pack",
+      "pack_dir": "polyyai-3d-zombies-pack",
+      "file": "packs/polyyai-3d-zombies-pack/models/zombie_yellow_hoodie.glb",
+      "kind": "3D角色模型（含骨骼动画）"
     }
   ]
 }
