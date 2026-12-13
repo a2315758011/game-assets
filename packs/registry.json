@@ -1,6 +1,6 @@
 {
   "说明": "素材编号总表：编号一旦分配永不复用、永不改号，新素材追加最大号；游戏侧按编号或 asset_id 取件。",
-  "count": 2615,
+  "count": 2695,
   "items": [
     {
       "asset_id": "001",
@@ -18648,6 +18648,486 @@
       "name": "荒漠公路",
       "pack": "Poly Haven 天空盒精选（末日公路氛围）",
       "file": "textures/polyhaven-skyboxes/camdeboo_road.hdr"
+    },
+    {
+      "asset_id": "2616",
+      "name": "禁止停车牌",
+      "pack": "Quaternius 街景包",
+      "file": "packs/quaternius-street-pack/models/Sign_NoParking.glb"
+    },
+    {
+      "asset_id": "2617",
+      "name": "停车让行牌",
+      "pack": "Quaternius 街景包",
+      "file": "packs/quaternius-street-pack/models/Sign_Stop.glb"
+    },
+    {
+      "asset_id": "2618",
+      "name": "三角警示牌",
+      "pack": "Quaternius 街景包",
+      "file": "packs/quaternius-street-pack/models/Sign_Triangle.glb"
+    },
+    {
+      "asset_id": "2619",
+      "name": "三岔路口",
+      "pack": "Quaternius 街景包",
+      "file": "packs/quaternius-street-pack/models/Street_3Way.glb"
+    },
+    {
+      "asset_id": "2620",
+      "name": "三岔路口二",
+      "pack": "Quaternius 街景包",
+      "file": "packs/quaternius-street-pack/models/Street_3Way_2.glb"
+    },
+    {
+      "asset_id": "2621",
+      "name": "十字路口",
+      "pack": "Quaternius 街景包",
+      "file": "packs/quaternius-street-pack/models/Street_4Way.glb"
+    },
+    {
+      "asset_id": "2622",
+      "name": "十字路口二",
+      "pack": "Quaternius 街景包",
+      "file": "packs/quaternius-street-pack/models/Street_4Way_2.glb"
+    },
+    {
+      "asset_id": "2623",
+      "name": "公路桥",
+      "pack": "Quaternius 街景包",
+      "file": "packs/quaternius-street-pack/models/Street_Bridge.glb"
+    },
+    {
+      "asset_id": "2624",
+      "name": "公路桥匝道",
+      "pack": "Quaternius 街景包",
+      "file": "packs/quaternius-street-pack/models/Street_Bridge_Ramp.glb"
+    },
+    {
+      "asset_id": "2625",
+      "name": "桥下通道",
+      "pack": "Quaternius 街景包",
+      "file": "packs/quaternius-street-pack/models/Street_Bridge_Underpass.glb"
+    },
+    {
+      "asset_id": "2626",
+      "name": "跨水桥",
+      "pack": "Quaternius 街景包",
+      "file": "packs/quaternius-street-pack/models/Street_Bridge_Water.glb"
+    },
+    {
+      "asset_id": "2627",
+      "name": "跨水桥匝道",
+      "pack": "Quaternius 街景包",
+      "file": "packs/quaternius-street-pack/models/Street_Bridge_WaterRamp.glb"
+    },
+    {
+      "asset_id": "2628",
+      "name": "弯道",
+      "pack": "Quaternius 街景包",
+      "file": "packs/quaternius-street-pack/models/Street_Curve.glb"
+    },
+    {
+      "asset_id": "2629",
+      "name": "断头路",
+      "pack": "Quaternius 街景包",
+      "file": "packs/quaternius-street-pack/models/Street_Deadend.glb"
+    },
+    {
+      "asset_id": "2630",
+      "name": "高架路",
+      "pack": "Quaternius 街景包",
+      "file": "packs/quaternius-street-pack/models/Street_Elevated.glb"
+    },
+    {
+      "asset_id": "2631",
+      "name": "高架匝道",
+      "pack": "Quaternius 街景包",
+      "file": "packs/quaternius-street-pack/models/Street_Elevated_Ramp.glb"
+    },
+    {
+      "asset_id": "2632",
+      "name": "空地基",
+      "pack": "Quaternius 街景包",
+      "file": "packs/quaternius-street-pack/models/Street_Empty.glb"
+    },
+    {
+      "asset_id": "2633",
+      "name": "水面空地基",
+      "pack": "Quaternius 街景包",
+      "file": "packs/quaternius-street-pack/models/Street_Empty_Water.glb"
+    },
+    {
+      "asset_id": "2634",
+      "name": "直道",
+      "pack": "Quaternius 街景包",
+      "file": "packs/quaternius-street-pack/models/Street_Straight.glb"
+    },
+    {
+      "asset_id": "2635",
+      "name": "双头路灯",
+      "pack": "Quaternius 街景包",
+      "file": "packs/quaternius-street-pack/models/Streetlight_Double.glb"
+    },
+    {
+      "asset_id": "2636",
+      "name": "单头路灯",
+      "pack": "Quaternius 街景包",
+      "file": "packs/quaternius-street-pack/models/Streetlight_Single.glb"
+    },
+    {
+      "asset_id": "2637",
+      "name": "Streetlight_Triple",
+      "pack": "Quaternius 街景包",
+      "file": "packs/quaternius-street-pack/models/Streetlight_Triple.glb"
+    },
+    {
+      "asset_id": "2638",
+      "name": "Streets_all",
+      "pack": "Quaternius 街景包",
+      "file": "packs/quaternius-street-pack/models/Streets_all.glb"
+    },
+    {
+      "asset_id": "2639",
+      "name": "TrafficLight",
+      "pack": "Quaternius 街景包",
+      "file": "packs/quaternius-street-pack/models/TrafficLight.glb"
+    },
+    {
+      "asset_id": "2640",
+      "name": "TrafficLight_2",
+      "pack": "Quaternius 街景包",
+      "file": "packs/quaternius-street-pack/models/TrafficLight_2.glb"
+    },
+    {
+      "asset_id": "2641",
+      "name": "斧头",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Axe.glb"
+    },
+    {
+      "asset_id": "2642",
+      "name": "手斧",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Axe_Small.glb"
+    },
+    {
+      "asset_id": "2643",
+      "name": "背包",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Backpack.glb"
+    },
+    {
+      "asset_id": "2644",
+      "name": "绷带",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Bandages.glb"
+    },
+    {
+      "asset_id": "2645",
+      "name": "大电池",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Battery_Big.glb"
+    },
+    {
+      "asset_id": "2646",
+      "name": "小电池",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Battery_Small.glb"
+    },
+    {
+      "asset_id": "2647",
+      "name": "捕兽夹(合)",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/BearTrap_Closed.glb"
+    },
+    {
+      "asset_id": "2648",
+      "name": "捕兽夹(开)",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/BearTrap_Open.glb"
+    },
+    {
+      "asset_id": "2649",
+      "name": "篝火",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Bonfire.glb"
+    },
+    {
+      "asset_id": "2650",
+      "name": "篝火(燃)",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Bonfire_Fire.glb"
+    },
+    {
+      "asset_id": "2651",
+      "name": "破损罐头",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Can_Broken.glb"
+    },
+    {
+      "asset_id": "2652",
+      "name": "未开罐头",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Can_Closed.glb"
+    },
+    {
+      "asset_id": "2653",
+      "name": "已开罐头",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Can_Open.glb"
+    },
+    {
+      "asset_id": "2654",
+      "name": "红罐头",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Can_Red.glb"
+    },
+    {
+      "asset_id": "2655",
+      "name": "指南针",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Compass_Closed.glb"
+    },
+    {
+      "asset_id": "2656",
+      "name": "指南针(开)",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Compass_Open.glb"
+    },
+    {
+      "asset_id": "2657",
+      "name": "FirstAidKit",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/FirstAidKit.glb"
+    },
+    {
+      "asset_id": "2658",
+      "name": "FirstAidKit_Hard",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/FirstAidKit_Hard.glb"
+    },
+    {
+      "asset_id": "2659",
+      "name": "FlareGun",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/FlareGun.glb"
+    },
+    {
+      "asset_id": "2660",
+      "name": "GasCan",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/GasCan.glb"
+    },
+    {
+      "asset_id": "2661",
+      "name": "Knife",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Knife.glb"
+    },
+    {
+      "asset_id": "2662",
+      "name": "Match",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Match.glb"
+    },
+    {
+      "asset_id": "2663",
+      "name": "Match_Burnt",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Match_Burnt.glb"
+    },
+    {
+      "asset_id": "2664",
+      "name": "Match_Fire",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Match_Fire.glb"
+    },
+    {
+      "asset_id": "2665",
+      "name": "Matchbox",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Matchbox.glb"
+    },
+    {
+      "asset_id": "2666",
+      "name": "Pan",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Pan.glb"
+    },
+    {
+      "asset_id": "2667",
+      "name": "Pan_Small",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Pan_Small.glb"
+    },
+    {
+      "asset_id": "2668",
+      "name": "Phone",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Phone.glb"
+    },
+    {
+      "asset_id": "2669",
+      "name": "手枪一",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Pistol_1.glb"
+    },
+    {
+      "asset_id": "2670",
+      "name": "手枪二",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Pistol_2.glb"
+    },
+    {
+      "asset_id": "2671",
+      "name": "锅",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Pot.glb"
+    },
+    {
+      "asset_id": "2672",
+      "name": "小锅",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Pot_Small.glb"
+    },
+    {
+      "asset_id": "2673",
+      "name": "丙烷罐",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/PropaneTank.glb"
+    },
+    {
+      "asset_id": "2674",
+      "name": "收音机",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Radio.glb"
+    },
+    {
+      "asset_id": "2675",
+      "name": "木筏",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Raft.glb"
+    },
+    {
+      "asset_id": "2676",
+      "name": "木筏桨",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Raft_Paddle.glb"
+    },
+    {
+      "asset_id": "2677",
+      "name": "左轮一",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Revolver_1.glb"
+    },
+    {
+      "asset_id": "2678",
+      "name": "左轮二",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Revolver_2.glb"
+    },
+    {
+      "asset_id": "2679",
+      "name": "左轮三",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Revolver_3.glb"
+    },
+    {
+      "asset_id": "2680",
+      "name": "霰弹枪一",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Shotgun_1.glb"
+    },
+    {
+      "asset_id": "2681",
+      "name": "霰弹枪二",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Shotgun_2.glb"
+    },
+    {
+      "asset_id": "2682",
+      "name": "锯短霰弹枪",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Shotgun_SawedOff.glb"
+    },
+    {
+      "asset_id": "2683",
+      "name": "短托霰弹枪",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Shotgun_ShortStock.glb"
+    },
+    {
+      "asset_id": "2684",
+      "name": "铁锹",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Shovel.glb"
+    },
+    {
+      "asset_id": "2685",
+      "name": "帐篷",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Tent.glb"
+    },
+    {
+      "asset_id": "2686",
+      "name": "火把",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Torch.glb"
+    },
+    {
+      "asset_id": "2687",
+      "name": "垃圾箱",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/Trashcan.glb"
+    },
+    {
+      "asset_id": "2688",
+      "name": "水瓶一",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/WaterBottle_1.glb"
+    },
+    {
+      "asset_id": "2689",
+      "name": "水瓶二",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/WaterBottle_2.glb"
+    },
+    {
+      "asset_id": "2690",
+      "name": "水瓶三",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/WaterBottle_3.glb"
+    },
+    {
+      "asset_id": "2691",
+      "name": "木柴",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/WoodLog.glb"
+    },
+    {
+      "asset_id": "2692",
+      "name": "木火把",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/WoodenTorch.glb"
+    },
+    {
+      "asset_id": "2693",
+      "name": "木火把(燃)",
+      "pack": "Quaternius 生存道具包",
+      "file": "packs/quaternius-survival-pack/models/WoodenTorch_Fire.glb"
+    },
+    {
+      "asset_id": "2694",
+      "name": "Kenney 粒子特效包",
+      "pack": "Kenney 粒子特效包",
+      "file": "vfx/kenney-particle-pack/manifest.json"
+    },
+    {
+      "asset_id": "2695",
+      "name": "Kenney 黑烟粒子包",
+      "pack": "Kenney 黑烟粒子包",
+      "file": "vfx/kenney-smoke-particles/manifest.json"
     }
   ]
 }

@@ -1,0 +1,15 @@
+{
+  "id": "quaternius-survival-pack",
+  "name": "Quaternius 生存道具包",
+  "creator": "Quaternius (quaternius.com)",
+  "source": "Quaternius Survival Pack（经 trebeljahr/quaternius-showcase GLB 转载）",
+  "source_url": "https://quaternius.com/packs/survival.html",
+  "download_url": "https://github.com/trebeljahr/quaternius-showcase",
+  "license": "CC0 1.0 Universal",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "format": ["GLB"],
+  "storage_mode": "mirrored_cc0",
+  "binary_imported": true,
+  "description": "53件生存道具：斧头/铁锹/手枪/霰弹枪/左轮、绷带/水壶/罐头/电池/收音机、丙烷罐/垃圾箱/帐篷/篝火/木筏/火把",
+  "tags": ["3D模型", "生存道具", "武器", "医疗", "露营"]
+}

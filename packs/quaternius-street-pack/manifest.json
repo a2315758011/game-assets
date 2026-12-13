@@ -1,0 +1,15 @@
+{
+  "id": "quaternius-street-pack",
+  "name": "Quaternius 街景包",
+  "creator": "Quaternius (quaternius.com)",
+  "source": "Quaternius Street Pack（经 trebeljahr/quaternius-showcase GLB 转载）",
+  "source_url": "https://quaternius.com/packs/street.html",
+  "download_url": "https://github.com/trebeljahr/quaternius-showcase",
+  "license": "CC0 1.0 Universal",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "format": ["GLB"],
+  "storage_mode": "mirrored_cc0",
+  "binary_imported": true,
+  "description": "25件街景模块：路口、弯道、高架桥、路灯（单/双头）、停车/停车让行/三角警示牌",
+  "tags": ["3D模型", "街景", "道路", "路灯", "交通标志"]
+}
