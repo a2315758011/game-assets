@@ -29,13 +29,14 @@
       "sourceUrl": "https://github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius/tree/master/FreeModels%20by%20Quaternius%5BPatreon%5D/Characters%20and%20Animals/Animal%20Pack%20Vol.2%20-%20Jul%202017",
       "license": "CC0 1.0 Universal",
       "file": "cat.glb",
-      "fileSize": 144828,
+      "fileSize": 145256,
       "anims": [
         "Idle",
         "Walking"
       ],
       "description": "家猫，带待机与行走动画。",
-      "asset_id": "123"
+      "asset_id": "123",
+      "sha256": "c3b6da0be66e55738e1ae6972ba26bfdf75f3608279b5a7e611b2b517f0ce963"
     },
     {
       "name": "狗",
@@ -45,13 +46,14 @@
       "sourceUrl": "https://github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius/tree/master/FreeModels%20by%20Quaternius%5BPatreon%5D/Characters%20and%20Animals/Animal%20Pack%20Vol.2%20-%20Jul%202017",
       "license": "CC0 1.0 Universal",
       "file": "dog.glb",
-      "fileSize": 121400,
+      "fileSize": 126128,
       "anims": [
         "Idle",
         "Walking"
       ],
       "description": "家犬，带待机与行走动画。",
-      "asset_id": "124"
+      "asset_id": "124",
+      "sha256": "6de283e25ebcb145586198ecba1d06efe6ff3ba8310c8c6a9662dada4c396fa3"
     },
     {
       "name": "哈巴狗",
@@ -61,13 +63,14 @@
       "sourceUrl": "https://github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius/tree/master/FreeModels%20by%20Quaternius%5BPatreon%5D/Characters%20and%20Animals/Farm%20Animals%20Animated%20%20-%20Jun%202018",
       "license": "CC0 1.0 Universal",
       "file": "pug.glb",
-      "fileSize": 147380,
+      "fileSize": 290300,
       "anims": [
         "Idle",
         "Jump"
       ],
       "description": "哈巴狗，带待机与跳跃动画。",
-      "asset_id": "125"
+      "asset_id": "125",
+      "sha256": "8616ee7c37e9f17d52d5e0362fa1175af414cf70a00f8e3177270debd2dbe9e1"
     },
     {
       "name": "赤狐",
@@ -77,12 +80,13 @@
       "sourceUrl": "https://github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius/tree/master/FreeModels%20by%20Quaternius%5BPatreon%5D/Characters%20and%20Animals/Animals%20Pack%20-%20Oct%202016",
       "license": "CC0 1.0 Universal",
       "file": "red_fox.glb",
-      "fileSize": 76508,
+      "fileSize": 71256,
       "anims": [
         "ArmatureAction"
       ],
       "description": "赤狐，带骨骼动画。",
-      "asset_id": "126"
+      "asset_id": "126",
+      "sha256": "15ff1ca7399632819d9a6458153b1325e46accaf4b90805e61b66e325102f1fc"
     },
     {
       "name": "狼",
@@ -92,13 +96,14 @@
       "sourceUrl": "https://github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius/tree/master/FreeModels%20by%20Quaternius%5BPatreon%5D/Characters%20and%20Animals/Animal%20Pack%20Vol.2%20-%20Jul%202017",
       "license": "CC0 1.0 Universal",
       "file": "wolf.glb",
-      "fileSize": 118844,
+      "fileSize": 129104,
       "anims": [
         "Idle",
         "Walking"
       ],
       "description": "狼，带待机与行走动画。",
-      "asset_id": "127"
+      "asset_id": "127",
+      "sha256": "8e863aeb5bebfd9b71eb46624ecc590eec43113c217d06a5a35b6e8e1a3f051c"
     },
     {
       "name": "小鸟",
@@ -108,13 +113,14 @@
       "sourceUrl": "https://github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius/tree/master/FreeModels%20by%20Quaternius%5BPatreon%5D/Characters%20and%20Animals/Animals%20Pack%20-%20Oct%202016",
       "license": "CC0 1.0 Universal",
       "file": "bird.glb",
-      "fileSize": 34200,
+      "fileSize": 31572,
       "anims": [
         "ArmatureAction",
         "PlaneAction"
       ],
       "description": "小鸟，带飞行动画。",
-      "asset_id": "128"
+      "asset_id": "128",
+      "sha256": "2904cacb095f635a3cd6673fa9c06f51e93e30d9ecb68523cd91dd002cf5dead"
     },
     {
       "name": "小鸡",
@@ -124,12 +130,13 @@
       "sourceUrl": "https://github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius/tree/master/FreeModels%20by%20Quaternius%5BPatreon%5D/Characters%20and%20Animals/Animals%20Pack%20-%20Oct%202016",
       "license": "CC0 1.0 Universal",
       "file": "chick.glb",
-      "fileSize": 54052,
+      "fileSize": 52740,
       "anims": [
         "ArmatureAction"
       ],
       "description": "小鸡，带骨骼动画。",
-      "asset_id": "129"
+      "asset_id": "129",
+      "sha256": "eeb36efe5671102a60031a49d4a8831d27db04516ae5fd997e82cbc00bd55d91"
     },
     {
       "name": "老鹰",
@@ -139,13 +146,14 @@
       "sourceUrl": "https://github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius/tree/master/FreeModels%20by%20Quaternius%5BPatreon%5D/Characters%20and%20Animals/Animal%20Pack%20Vol.2%20-%20Jul%202017",
       "license": "CC0 1.0 Universal",
       "file": "eagle.glb",
-      "fileSize": 2570168,
+      "fileSize": 201392,
       "anims": [
         "Flying",
         "Idle"
       ],
       "description": "老鹰，带飞行与待机动画。",
-      "asset_id": "130"
+      "asset_id": "130",
+      "sha256": "3c578b84d1afdc099900d2726e44d89040239ad2051b1c189eb776a5ced3fc14"
     },
     {
       "name": "猪",
@@ -155,13 +163,14 @@
       "sourceUrl": "https://github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius/tree/master/FreeModels%20by%20Quaternius%5BPatreon%5D/Characters%20and%20Animals/Farm%20Animals%20Animated%20%20-%20Jun%202018",
       "license": "CC0 1.0 Universal",
       "file": "pig.glb",
-      "fileSize": 159724,
+      "fileSize": 303236,
       "anims": [
         "Idle",
         "Jump"
       ],
       "description": "猪，带待机与跳跃动画。",
-      "asset_id": "131"
+      "asset_id": "131",
+      "sha256": "6071374dcda50aee364baecd73185f3c80a9f5db4bebc88fe4b0edaabfcb596b"
     },
     {
       "name": "绵羊",
@@ -171,13 +180,14 @@
       "sourceUrl": "https://github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius/tree/master/FreeModels%20by%20Quaternius%5BPatreon%5D/Characters%20and%20Animals/Farm%20Animals%20Animated%20%20-%20Jun%202018",
       "license": "CC0 1.0 Universal",
       "file": "sheep.glb",
-      "fileSize": 156948,
+      "fileSize": 303964,
       "anims": [
         "Idle",
         "Jump"
       ],
       "description": "绵羊，带待机与跳跃动画。",
-      "asset_id": "132"
+      "asset_id": "132",
+      "sha256": "560bbfa4af76e30d22c51dd6d955eba721035ae6a705a7432e88523aa127bc4a"
     },
     {
       "name": "奶牛",
@@ -187,7 +197,7 @@
       "sourceUrl": "https://github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius/tree/master/FreeModels%20by%20Quaternius%5BPatreon%5D/Characters%20and%20Animals/Farm%20Animals%20Animated%20%20-%20Jun%202018",
       "license": "CC0 1.0 Universal",
       "file": "cow.glb",
-      "fileSize": 331280,
+      "fileSize": 384388,
       "anims": [
         "Death",
         "Idle",
@@ -197,7 +207,8 @@
         "WalkSlow"
       ],
       "description": "奶牛，带死亡/待机/跳跃/奔跑/行走/慢走 6 段动画。",
-      "asset_id": "133"
+      "asset_id": "133",
+      "sha256": "00a5a02b77740b94ae06ee26989f1d76cdf9074e4134c7c4c6ed53ff3b803532"
     },
     {
       "name": "马",
@@ -207,7 +218,7 @@
       "sourceUrl": "https://github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius/tree/master/FreeModels%20by%20Quaternius%5BPatreon%5D/Characters%20and%20Animals/Farm%20Animals%20Animated%20%20-%20Jun%202018",
       "license": "CC0 1.0 Universal",
       "file": "horse.glb",
-      "fileSize": 294560,
+      "fileSize": 349448,
       "anims": [
         "Death",
         "Idle",
@@ -217,7 +228,8 @@
         "WalkSlow"
       ],
       "description": "马，带死亡/待机/跳跃/奔跑/行走/慢走 6 段动画。",
-      "asset_id": "134"
+      "asset_id": "134",
+      "sha256": "033944bb8c3b55b40a5715d3975948e619b66406c6b1e88a835f73fd080aeeab"
     },
     {
       "name": "羊驼",
@@ -227,13 +239,14 @@
       "sourceUrl": "https://github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius/tree/master/FreeModels%20by%20Quaternius%5BPatreon%5D/Characters%20and%20Animals/Farm%20Animals%20Animated%20%20-%20Jun%202018",
       "license": "CC0 1.0 Universal",
       "file": "llama.glb",
-      "fileSize": 164708,
+      "fileSize": 311732,
       "anims": [
         "Idle",
         "Jump"
       ],
       "description": "羊驼，带待机与跳跃动画。",
-      "asset_id": "135"
+      "asset_id": "135",
+      "sha256": "aa7061d46c437ee28173bf54ed3eb10003d59ed37c4c0c72f8aa24b5460ffe24"
     },
     {
       "name": "斑马",
@@ -243,7 +256,7 @@
       "sourceUrl": "https://github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius/tree/master/FreeModels%20by%20Quaternius%5BPatreon%5D/Characters%20and%20Animals/Farm%20Animals%20Animated%20%20-%20Jun%202018",
       "license": "CC0 1.0 Universal",
       "file": "zebra.glb",
-      "fileSize": 384324,
+      "fileSize": 433408,
       "anims": [
         "Death",
         "Idle",
@@ -253,7 +266,8 @@
         "WalkSlow"
       ],
       "description": "斑马，带死亡/待机/跳跃/奔跑/行走/慢走 6 段动画。",
-      "asset_id": "136"
+      "asset_id": "136",
+      "sha256": "8389d20d7f47cb533611daf4d35a0b7bf1e8a5826059ea5f7be605df6fea6853"
     },
     {
       "name": "小鱼",
@@ -263,12 +277,13 @@
       "sourceUrl": "https://github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius/tree/master/FreeModels%20by%20Quaternius%5BPatreon%5D/Characters%20and%20Animals/Animals%20Pack%20-%20Oct%202016",
       "license": "CC0 1.0 Universal",
       "file": "fish.glb",
-      "fileSize": 58712,
+      "fileSize": 52976,
       "anims": [
         "ArmatureAction"
       ],
       "description": "小鱼，带游动动画。",
-      "asset_id": "137"
+      "asset_id": "137",
+      "sha256": "4424e64e78594a998a3797df5b04470466b0e7991b812c612c0aef17dca45ce4"
     },
     {
       "name": "食人鱼",
@@ -278,13 +293,14 @@
       "sourceUrl": "https://github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius/tree/master/FreeModels%20by%20Quaternius%5BPatreon%5D/Characters%20and%20Animals/Animal%20Pack%20Vol.2%20-%20Jul%202017",
       "license": "CC0 1.0 Universal",
       "file": "piranha.glb",
-      "fileSize": 159080,
+      "fileSize": 148324,
       "anims": [
         "Bite",
         "Swimming"
       ],
       "description": "食人鱼，带撕咬与游动动画。",
-      "asset_id": "138"
+      "asset_id": "138",
+      "sha256": "6b8ad5bea61c73f1a927c1a07662b5bd0fc134acda126151a023983aab566f7d"
     },
     {
       "name": "鲸鱼",
@@ -294,13 +310,14 @@
       "sourceUrl": "https://github.com/beep2bleep/FreeAssetsByKenneyNLandQuaternius/tree/master/FreeModels%20by%20Quaternius%5BPatreon%5D/Characters%20and%20Animals/Animals%20Pack%20-%20Oct%202016",
       "license": "CC0 1.0 Universal",
       "file": "whale.glb",
-      "fileSize": 108604,
+      "fileSize": 103644,
       "anims": [
         "ArmatureAction",
         "PlaneAction"
       ],
       "description": "鲸鱼，带游动动画。",
-      "asset_id": "139"
+      "asset_id": "139",
+      "sha256": "46cc8097c4ec1a5bce923100a6be2edf397debd866638aa0d812fa75b1325ce6"
     }
   ]
 }
