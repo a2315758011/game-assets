@@ -418,34 +418,133 @@
       "id": "rokoko-motion-library-fight-weapons-10",
       "name": "Rokoko Motion Library · 10 Fight & Weapon Motions",
       "creator": "Rokoko Motion Library",
-      "status": "official_link_only",
+      "status": "downloaded_local_only",
       "license": "Rokoko 免费资源条款；Rokoko 263 免费动捕资源总页声明可用于商业项目，非 CC0；导入前复核单项条款",
-      "clip_count": 10,
+      "clip_count": 11,
       "official_page": "https://www.rokoko.com/resources/motion-library-10-free-fight-and-weapon-animations",
       "download_page": "https://media.rokoko.com/MotionLibrary_Weapons.zip",
-      "notes": "10 段战斗与武器操作动捕。官方页面提供直接 ZIP 入口；页面未列出骨架、帧率及 ZIP 内文件格式，待下载后核验。当前网络环境无法取回 ZIP，未入库。"
+      "notes": "已下载并解压核验；ZIP 内实际 FBX 数量为 11。已生成 GLB 预览并通过 Three.js GLTFLoader 动画播放测试。原始与转换二进制保存在本机私有缓存，不上传公开 game-assets：Rokoko 官方说明商业项目可用，但公开再分发权限未获明确确认。取得书面再分发许可前保持 local-only。",
+      "page_claimed_clip_count": 10,
+      "archive_fbx_count": 11,
+      "local_asset_ids": [
+        "RKL-001",
+        "RKL-011"
+      ],
+      "binary_status": "local_private_cache",
+      "source_archive": {
+        "file": "Weapons.zip",
+        "size": 8058943,
+        "sha256": "0fea66ddc5554cd9f51330854290b0c4329f05a2d9d678e217af20454ac94cb1"
+      },
+      "preview_files": [
+        {
+          "file": "rokoko_weapons.glb",
+          "size": 2978404,
+          "sha256": "882834df9ada90c2cbbd7295f6bdabc78fce0a3b47d81266ca7f305b2c2e5a6f",
+          "clips": 11
+        }
+      ],
+      "format": [
+        "FBX source archive",
+        "GLB retargeted preview"
+      ],
+      "source_skeleton": "Rokoko FBX humanoid, 23 bones",
+      "preview_skeleton": "Quaternius BlueSoldier Female, 23-bone rig; 19 bones retargeted",
+      "fps": 30,
+      "source_fps_imported": 120,
+      "license_status": "non-CC0; commercial use stated by Rokoko; public redistribution not confirmed"
     },
     {
       "id": "rokoko-motion-library-walkcycles-10",
       "name": "Rokoko Motion Library · 10 Walk Cycle Motions",
       "creator": "Rokoko Motion Library",
-      "status": "official_link_only",
+      "status": "downloaded_local_only",
       "license": "Rokoko 免费资源条款；Rokoko 263 免费动捕资源总页声明可用于商业项目，非 CC0；导入前复核单项条款",
-      "clip_count": 10,
+      "clip_count": 12,
       "official_page": "https://www.rokoko.com/resources/motion-library-10-free-walk-cycle-motion-assets",
       "download_page": "https://media.rokoko.com/MotionLibrary_WalkCycles.zip",
-      "notes": "10 段步态循环，官方介绍强调专业表演者与动捕人员优化；页面未列出骨架、帧率及 ZIP 内文件格式，待下载后核验。当前网络环境无法取回 ZIP，未入库。"
+      "notes": "已下载并解压核验；ZIP 内实际 FBX 数量为 12。已生成 GLB 预览并通过 Three.js GLTFLoader 动画播放测试。原始与转换二进制保存在本机私有缓存，不上传公开 game-assets：Rokoko 官方说明商业项目可用，但公开再分发权限未获明确确认。取得书面再分发许可前保持 local-only。",
+      "page_claimed_clip_count": 10,
+      "archive_fbx_count": 12,
+      "local_asset_ids": [
+        "RKL-012",
+        "RKL-023"
+      ],
+      "binary_status": "local_private_cache",
+      "source_archive": {
+        "file": "WalkCycles.zip",
+        "size": 8346676,
+        "sha256": "98c6ec5f2b4b58c7daabeaa910ce2b37f341bf6a652360b6aa2f17074828d102"
+      },
+      "preview_files": [
+        {
+          "file": "rokoko_walkcycles.glb",
+          "size": 3928324,
+          "sha256": "f58e191b7b60347b973152234cd02af01c74791df4d03ad73a2f7c6a05c4777a",
+          "clips": 12
+        }
+      ],
+      "format": [
+        "FBX source archive",
+        "GLB retargeted preview"
+      ],
+      "source_skeleton": "Rokoko FBX humanoid, 23 bones",
+      "preview_skeleton": "Quaternius BlueSoldier Female, 23-bone rig; 19 bones retargeted",
+      "fps": 30,
+      "source_fps_imported": 120,
+      "license_status": "non-CC0; commercial use stated by Rokoko; public redistribution not confirmed"
     },
     {
       "id": "rokoko-motion-library-eric-jacobus-10",
       "name": "Rokoko Motion Library · Eric Jacobus 10 Motion Assets",
       "creator": "Rokoko / Eric Jacobus",
-      "status": "official_link_only",
+      "status": "downloaded_local_only",
       "license": "Rokoko 免费资源条款；Rokoko 263 免费动捕资源总页声明可用于商业项目，非 CC0；导入前复核单项条款",
-      "clip_count": 10,
+      "clip_count": 12,
       "official_page": "https://www.rokoko.com/resources/motion-library-10-free-motion-assets-from-eric-jacobus-god-of-war",
       "download_page": "https://media.rokoko.com/MotionLibrary_EricJacobus.zip",
-      "notes": "10 段由动作捕捉演员 Eric Jacobus 录制的动作资源，适合优先评估近战/动作游戏用途；页面未列出骨架、帧率及 ZIP 内文件格式，待下载后核验。当前网络环境无法取回 ZIP，未入库。"
+      "notes": "已下载并解压核验；ZIP 内实际 FBX 数量为 12。已生成 GLB 预览并通过 Three.js GLTFLoader 动画播放测试。原始与转换二进制保存在本机私有缓存，不上传公开 game-assets：Rokoko 官方说明商业项目可用，但公开再分发权限未获明确确认。取得书面再分发许可前保持 local-only。",
+      "page_claimed_clip_count": 10,
+      "archive_fbx_count": 12,
+      "local_asset_ids": [
+        "RKL-024",
+        "RKL-035"
+      ],
+      "binary_status": "local_private_cache",
+      "source_archive": {
+        "file": "EricJacobus.zip",
+        "size": 20673194,
+        "sha256": "d644cbd7f178bcb72d6cacd7c636a664d8741772fb5150f040bd0cb730234ce1"
+      },
+      "preview_files": [
+        {
+          "file": "rokoko_ericjacobus_part1.glb",
+          "size": 4662348,
+          "sha256": "1e07ef7a210dc0a25f367aadef937f516fa7f3b38ad970b9af9f5b9beb84d545",
+          "clips": 4
+        },
+        {
+          "file": "rokoko_ericpart2.glb",
+          "size": 1290176,
+          "sha256": "978438877ee6514b797d054ecbca9c8373e9513f16184d9d832b50819b6cb53a",
+          "clips": 4
+        },
+        {
+          "file": "rokoko_ericpart3.glb",
+          "size": 1215488,
+          "sha256": "a90e12c12821ed437cf18c9469d604fe67f745ad6fd685f320dcae897f0a8cdc",
+          "clips": 4
+        }
+      ],
+      "format": [
+        "FBX source archive",
+        "GLB retargeted preview"
+      ],
+      "source_skeleton": "Rokoko FBX humanoid, 23 bones",
+      "preview_skeleton": "Quaternius BlueSoldier Female, 23-bone rig; 19 bones retargeted",
+      "fps": 30,
+      "source_fps_imported": 120,
+      "license_status": "non-CC0; commercial use stated by Rokoko; public redistribution not confirmed"
     },
     {
       "id": "rokoko-tv-themed",
