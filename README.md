@@ -109,3 +109,4 @@ textures/                散装贴图
 
 ## 素材博物馆
 3D 展馆入口在大厅：`games/asset-museum`（jmqxgp.5yu.fun），展品数据取自本仓库；支持本仓库 GLB 与经过许可核验的外部 CC0 GLB 直链。
+- [怪物、龙族与机甲 · 3D 游戏资产精选（5 项，含授权与下载状态）](packs/recommendations/dragon-monster-mech-picks-2026-12.json)
