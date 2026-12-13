@@ -1,0 +1,85 @@
+{
+  "id": "polyhaven-skyboxes",
+  "name": "Poly Haven 天空盒精选（末日公路氛围）",
+  "creator": "Poly Haven",
+  "source": "Poly Haven HDRI（CC0）",
+  "source_url": "https://polyhaven.com",
+  "download_url": "https://api.polyhaven.com",
+  "license": "CC0 1.0 Universal",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "format": [
+    "HDR"
+  ],
+  "storage_mode": "mirrored_cc0",
+  "binary_imported": true,
+  "description": "5 张末日公路氛围 HDRI 天空盒（1k HDR）：黄昏土路、秋季公路、荒漠公路、秋季旷野、北爱日落，可直接作环境光照与天空球",
+  "tags": [
+    "天空盒",
+    "HDRI",
+    "环境光照",
+    "末日题材",
+    "CC0"
+  ],
+  "items": [
+    {
+      "name": "南非草原黄昏土路",
+      "kind": "HDRI天空盒",
+      "category": "天空盒",
+      "file": "aarfontein_dusk.hdr",
+      "fileSize": 1597055,
+      "sha256": "934313b7ab01271542d51c6ed501d43f2c7b6f342e5e84dc5fbfb7b017b5a519",
+      "source_asset_id": "aarfontein_dusk",
+      "sourceUrl": "https://polyhaven.com/a/aarfontein_dusk",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "name": "秋季旷野纯天空",
+      "kind": "HDRI天空盒",
+      "category": "天空盒",
+      "file": "autumn_field_puresky.hdr",
+      "fileSize": 1092974,
+      "sha256": "e60470d3a0f219585df1d74c393b472361c5400a7ff8d071ebe6eca29b7fe2b0",
+      "source_asset_id": "autumn_field_puresky",
+      "sourceUrl": "https://polyhaven.com/a/autumn_field_puresky",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "name": "秋季公路",
+      "kind": "HDRI天空盒",
+      "category": "天空盒",
+      "file": "autumn_road.hdr",
+      "fileSize": 1698792,
+      "sha256": "e8ddfc1ae69d53dc56a3e12562fb6c5c8eb934c052837f2eb7f820ba7307b1e2",
+      "source_asset_id": "autumn_road",
+      "sourceUrl": "https://polyhaven.com/a/autumn_road",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "name": "北爱尔兰日落纯天空",
+      "kind": "HDRI天空盒",
+      "category": "天空盒",
+      "file": "belfast_sunset_puresky.hdr",
+      "fileSize": 1190247,
+      "sha256": "cec532d8dd382bcdca98d7010fa951a782f3295f98e8bd72ee453be8d0a64e98",
+      "source_asset_id": "belfast_sunset_puresky",
+      "sourceUrl": "https://polyhaven.com/a/belfast_sunset_puresky",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "name": "荒漠公路",
+      "kind": "HDRI天空盒",
+      "category": "天空盒",
+      "file": "camdeboo_road.hdr",
+      "fileSize": 1516347,
+      "sha256": "50453c655a2e7c8d3834b0ee8a8897b5164d3590cb2439465020931e598c3f74",
+      "source_asset_id": "camdeboo_road",
+      "sourceUrl": "https://polyhaven.com/a/camdeboo_road",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ]
+}
