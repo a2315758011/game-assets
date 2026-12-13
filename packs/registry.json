@@ -1,6 +1,6 @@
 {
   "说明": "素材编号总表：编号一旦分配永不复用、永不改号，新素材追加最大号；游戏侧按编号或 asset_id 取件。",
-  "count": 3782,
+  "count": 3818,
   "items": [
     {
       "asset_id": "001",
@@ -25650,6 +25650,294 @@
       "name": "坊市布摊",
       "pack": "修仙补遗 · 灵兽坊市",
       "file": "packs/3dassets-dev-xianxia-picks-2/models/38080.glb"
+    },
+    {
+      "asset_id": "3783",
+      "name": "Action_dance",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Action_dance.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3784",
+      "name": "Action_interact",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Action_interact.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3785",
+      "name": "Action_pick_up_from_a_table",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Action_pick_up_from_a_table.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3786",
+      "name": "Action_sit_down",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Action_sit_down.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3787",
+      "name": "Action_stand_up_from_sitting",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Action_stand_up_from_sitting.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3788",
+      "name": "Block_with_the_sword",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Block_with_the_sword.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3789",
+      "name": "Death_fall_backwards",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Death_fall_backwards.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3790",
+      "name": "Dodge_roll",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Dodge_roll.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3791",
+      "name": "Hit_knockback",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Hit_knockback.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3792",
+      "name": "Hit_to_the_chest",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Hit_to_the_chest.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3793",
+      "name": "Hit_to_the_head",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Hit_to_the_head.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3794",
+      "name": "Idle_arms_folded_waiting",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Idle_arms_folded_waiting.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3795",
+      "name": "Idle_crouching",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Idle_crouching.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3796",
+      "name": "Idle_relaxed",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Idle_relaxed.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3797",
+      "name": "Idle_sitting",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Idle_sitting.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3798",
+      "name": "Idle_talking",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Idle_talking.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3799",
+      "name": "Idle_with_a_sword",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Idle_with_a_sword.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3800",
+      "name": "Idle_zombie",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Idle_zombie.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3801",
+      "name": "Jump_in_the_air",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Jump_in_the_air.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3802",
+      "name": "Jump_landing",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Jump_landing.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3803",
+      "name": "Jump_take_off",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Jump_take_off.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3804",
+      "name": "KinemIQ Mannequin（66骨骼参考模型）",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/models/KinemIQ_Mannequin.glb",
+      "kind": "3D骨架参考模型"
+    },
+    {
+      "asset_id": "3805",
+      "name": "Move_climb_up_1_m",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Move_climb_up_1_m.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3806",
+      "name": "Move_get_up_from_the_ground",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Move_get_up_from_the_ground.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3807",
+      "name": "Punch_cross_right_2",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Punch_cross_right_2.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3808",
+      "name": "Punch_hook_right_2",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Punch_hook_right_2.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3809",
+      "name": "Punch_jab_left_2",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Punch_jab_left_2.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3810",
+      "name": "Run_jog_forwards",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Run_jog_forwards.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3811",
+      "name": "Run_sprint",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Run_sprint.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3812",
+      "name": "Strike_zombie_scratch",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Strike_zombie_scratch.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3813",
+      "name": "Sword_slash",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Sword_slash.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3814",
+      "name": "Walk_carrying",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Walk_carrying.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3815",
+      "name": "Walk_crouched_forwards",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Walk_crouched_forwards.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3816",
+      "name": "Walk_formal",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Walk_formal.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3817",
+      "name": "Walk_forwards",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Walk_forwards.glb",
+      "kind": "3D角色动作"
+    },
+    {
+      "asset_id": "3818",
+      "name": "Walk_zombie_forwards",
+      "pack": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+      "pack_dir": "kinemiq-free-game-animations-35",
+      "file": "packs/kinemiq-free-game-animations-35/animations/Walk_zombie_forwards.glb",
+      "kind": "3D角色动作"
     }
   ]
 }

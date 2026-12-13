@@ -247,7 +247,7 @@
       "id": "kinemiq-free-game-animations-35",
       "name": "KinemIQ Free Game Animations（35 段 CC0）",
       "creator": "KinemIQ；原始动作来源 Quaternius",
-      "status": "official_link_only",
+      "status": "imported",
       "license": "CC0 1.0 Universal",
       "clip_count": 35,
       "format": [
@@ -258,7 +258,15 @@
       "fps": 30,
       "official_page": "https://github.com/Kinemiq/free-game-animations",
       "download_page": "https://github.com/Kinemiq/free-game-animations/releases/tag/v1.0",
-      "notes": "官方 GitHub Release 提供 35 个独立 GLB 动作（每个文件含蒙皮模型、骨骼与 1 段动画）及 mannequin，GLB 压缩包 2,224,141 bytes。CC0，可商用；属于 Quaternius UAL 的清理/重定向导出版本，适合统一 66 骨骼工作流，但动作源与 UAL 有重叠。已完成本地下载和 GLB 结构检查，尚未镜像入中央仓库。"
+      "notes": "已镜像35个独立动画-only GLB + 1个KinemIQ Mannequin参考模型。逐个解析确认每个动画文件恰好1段动画、67个动画通道、66骨骼节点匹配、30 FPS；单段动画GLB不含mesh/skin，需搭配参考mannequin或兼容骨架。35段全部映射到仓库已入库的Quaternius UAL1/UAL2动作，因此新增独立动作数为0；本包提供逐段独立导入文件，不得重复计入去重动作总量。",
+      "warehouse_path": "packs/kinemiq-free-game-animations-35",
+      "warehouse_formats": [
+        "GLB"
+      ],
+      "imported_clip_files": 35,
+      "unique_new_animation_count": 0,
+      "mannequin_reference_model": true,
+      "source_archive_sha256": "64ca5ab4a92c9da079c5e88ca509391b0a58a24ccf2a1307b16e2f0fc6b23ffc"
     },
     {
       "id": "polyyai-3d-zombies-animations",

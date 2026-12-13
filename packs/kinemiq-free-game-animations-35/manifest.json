@@ -1,0 +1,1093 @@
+{
+  "name": "KinemIQ Free Game Animations（35段CC0独立GLB）",
+  "id": "kinemiq-free-game-animations-35",
+  "source": "KinemIQ",
+  "officialPage": "https://github.com/Kinemiq/free-game-animations",
+  "downloadPage": "https://github.com/Kinemiq/free-game-animations/releases/tag/v1.0",
+  "sourceArchive": {
+    "file": "KinemIQ_Free_Animations_CC0_GLB.zip",
+    "size": 2224141,
+    "sha256": "64ca5ab4a92c9da079c5e88ca509391b0a58a24ccf2a1307b16e2f0fc6b23ffc"
+  },
+  "license": "CC0 1.0 Universal",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fps": 30,
+  "skeleton": "66-bone Quaternius Universal humanoid",
+  "animationFileCount": 35,
+  "uniqueNewAnimationCount": 0,
+  "duplicatePolicy": "All 35 clips are derived from Quaternius UAL1/UAL2 actions already present in this warehouse. Mirrored as standalone animation-only GLBs for convenient engine import; do not count as new unique actions.",
+  "items": [
+    {
+      "asset_id": "3783",
+      "name": "Action_dance",
+      "english_name": "Action_dance",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 93028,
+      "anims": [
+        "Action_dance"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Action_dance.glb",
+      "sha256": "0df403ae1568c87117b054786b0dd5d6fa42c89a21719bf669db94aff9979a1c",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Dance_Loop"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3784",
+      "name": "Action_interact",
+      "english_name": "Action_interact",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 133140,
+      "anims": [
+        "Action_interact"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Action_interact.glb",
+      "sha256": "6a96164d72a8108b6243fbdb8e587556ef7f3284f8412c697af919aed5a9d676",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Interact"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3785",
+      "name": "Action_pick_up_from_a_table",
+      "english_name": "Action_pick_up_from_a_table",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 86132,
+      "anims": [
+        "Action_pick_up_from_a_table"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Action_pick_up_from_a_table.glb",
+      "sha256": "5fdd3c2a8476c74119b4a5f1e56c74f5b3410338d8103144052a0fa7de41e2c4",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "PickUp_Table"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3786",
+      "name": "Action_sit_down",
+      "english_name": "Action_sit_down",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 106148,
+      "anims": [
+        "Action_sit_down"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Action_sit_down.glb",
+      "sha256": "1f671d94f97e6ce3aae431d23e4607c8247d54bc6b0014d349aab578a737340b",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Sitting_Enter"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3787",
+      "name": "Action_stand_up_from_sitting",
+      "english_name": "Action_stand_up_from_sitting",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 95496,
+      "anims": [
+        "Action_stand_up_from_sitting"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Action_stand_up_from_sitting.glb",
+      "sha256": "886b2e809a9a0887f033d4088b46d64d7261b58707b0dcc438f8ea3c98a9e94a",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Sitting_Exit"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3788",
+      "name": "Block_with_the_sword",
+      "english_name": "Block_with_the_sword",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 102204,
+      "anims": [
+        "Block_with_the_sword"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Block_with_the_sword.glb",
+      "sha256": "6305a41890168c6e026acf69c6ea1e260f855e435e8c9d34261e5de08c70db6a",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Sword_Block"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3789",
+      "name": "Death_fall_backwards",
+      "english_name": "Death_fall_backwards",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 148952,
+      "anims": [
+        "Death_fall_backwards"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Death_fall_backwards.glb",
+      "sha256": "92e1a5e1d7d66351b4dc746d5fc6d3e8ad67a70112aabcbedcad2d7744cc5399",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Death01"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3790",
+      "name": "Dodge_roll",
+      "english_name": "Dodge_roll",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 111592,
+      "anims": [
+        "Dodge_roll"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Dodge_roll.glb",
+      "sha256": "050adfb075510242762cba02b4305df8fe052b0b425997e238fb1b8c47095b76",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Roll"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3791",
+      "name": "Hit_knockback",
+      "english_name": "Hit_knockback",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 87452,
+      "anims": [
+        "Hit_knockback"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Hit_knockback.glb",
+      "sha256": "6a2c1cf84bb454e96cd70e57664d1bbe6a703b92713025368ef1166366ef7632",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Hit_Knockback"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3792",
+      "name": "Hit_to_the_chest",
+      "english_name": "Hit_to_the_chest",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 67252,
+      "anims": [
+        "Hit_to_the_chest"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Hit_to_the_chest.glb",
+      "sha256": "a66c2e4415b2b6c002b3f4627d4ea5438f650a7d8e5c2a2a58cfe96e48bd386d",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Hit_Chest"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3793",
+      "name": "Hit_to_the_head",
+      "english_name": "Hit_to_the_head",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 71316,
+      "anims": [
+        "Hit_to_the_head"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Hit_to_the_head.glb",
+      "sha256": "7c3b23e96d624392daedbe9bc5a624d98a04e481bbb71eea59f251a0f197ba81",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Hit_Head"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3794",
+      "name": "Idle_arms_folded_waiting",
+      "english_name": "Idle_arms_folded_waiting",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 153428,
+      "anims": [
+        "Idle_arms_folded_waiting"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Idle_arms_folded_waiting.glb",
+      "sha256": "f2c55175d1b22e337305d0de5098033fdd87a5b100a02ecb98a286f2b859dee4",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Idle_FoldArms_Loop"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3795",
+      "name": "Idle_crouching",
+      "english_name": "Idle_crouching",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 171732,
+      "anims": [
+        "Idle_crouching"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Idle_crouching.glb",
+      "sha256": "a975bd615c924b49541972de76aecbcd94ae516490a5138fccbe240e31adf701",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Crouch_Idle_Loop"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3796",
+      "name": "Idle_relaxed",
+      "english_name": "Idle_relaxed",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 153404,
+      "anims": [
+        "Idle_relaxed"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Idle_relaxed.glb",
+      "sha256": "b17c79cd81730ac55c99d8adb53ad37d32bc270a9b7e4dd248f0d02d81add7cb",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Idle_Loop"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3797",
+      "name": "Idle_sitting",
+      "english_name": "Idle_sitting",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 120908,
+      "anims": [
+        "Idle_sitting"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Idle_sitting.glb",
+      "sha256": "9c8891e04f66c409dd6b985b77d6018977a03dbbc8dd14f57385eab25507aa8a",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Sitting_Idle_Loop"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3798",
+      "name": "Idle_talking",
+      "english_name": "Idle_talking",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 171656,
+      "anims": [
+        "Idle_talking"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Idle_talking.glb",
+      "sha256": "f8f0835fd7d26498dc144ec7b33f83a1a7b0bf204cab9040c419e1ef1cf873c0",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Idle_Talking_Loop"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3799",
+      "name": "Idle_with_a_sword",
+      "english_name": "Idle_with_a_sword",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 120936,
+      "anims": [
+        "Idle_with_a_sword"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Idle_with_a_sword.glb",
+      "sha256": "10dab66f75b564b2b6a07b8eb33bc7e1c35976e0fdbf98a5bbcc8df09e3e58bb",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Sword_Idle"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3800",
+      "name": "Idle_zombie",
+      "english_name": "Idle_zombie",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 107508,
+      "anims": [
+        "Idle_zombie"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Idle_zombie.glb",
+      "sha256": "29414754e5c7b61ffe0d451ce886fb5b5bf9ef45431b7f87a83bdf0a879e065e",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Zombie_Idle_Loop"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3801",
+      "name": "Jump_in_the_air",
+      "english_name": "Jump_in_the_air",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 153428,
+      "anims": [
+        "Jump_in_the_air"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Jump_in_the_air.glb",
+      "sha256": "9d06a413a8f196a51b96bde20d41344f8a51c03b6a014582aab862f266e91de2",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Jump_Loop"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3802",
+      "name": "Jump_landing",
+      "english_name": "Jump_landing",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 103540,
+      "anims": [
+        "Jump_landing"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Jump_landing.glb",
+      "sha256": "17bc8dc499983f1de5bd4117bcab42810e63a51dd27ac526911a73d54dfa1621",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Jump_Land"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3803",
+      "name": "Jump_take_off",
+      "english_name": "Jump_take_off",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 103588,
+      "anims": [
+        "Jump_take_off"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Jump_take_off.glb",
+      "sha256": "a210e6bff6e9de6571d08b96c4c6797992a5d3cb7f77fb9191a0a6775452e642",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Jump_Start"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3804",
+      "name": "KinemIQ Mannequin（66骨骼参考模型）",
+      "english_name": "KinemIQ_Mannequin",
+      "kind": "3D骨架参考模型",
+      "category": "人形骨架",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 804836,
+      "anims": [],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "models/KinemIQ_Mannequin.glb",
+      "sha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "skinJointCount": 66,
+      "meshCount": 3,
+      "referenceOnly": true
+    },
+    {
+      "asset_id": "3805",
+      "name": "Move_climb_up_1_m",
+      "english_name": "Move_climb_up_1_m",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 79412,
+      "anims": [
+        "Move_climb_up_1_m"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Move_climb_up_1_m.glb",
+      "sha256": "80ac0c8d4f513e4ba2ec0b3713232f2357bdd5bb23b92c69a82bdb961b404d9c",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "ClimbUp_1m"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3806",
+      "name": "Move_get_up_from_the_ground",
+      "english_name": "Move_get_up_from_the_ground",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 113276,
+      "anims": [
+        "Move_get_up_from_the_ground"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Move_get_up_from_the_ground.glb",
+      "sha256": "c73f732d845d57bff54ac07bf034310582b37c7ee3ecaaeb63bc6ae4780ec714",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "LayToIdle"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3807",
+      "name": "Punch_cross_right_2",
+      "english_name": "Punch_cross_right_2",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 91468,
+      "anims": [
+        "Punch_cross_right_2"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Punch_cross_right_2.glb",
+      "sha256": "e7547ecf36f778480349a69c3808283d2938662606184db834c14290d12dc4e4",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Punch_Cross"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3808",
+      "name": "Punch_hook_right_2",
+      "english_name": "Punch_hook_right_2",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 71300,
+      "anims": [
+        "Punch_hook_right_2"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Punch_hook_right_2.glb",
+      "sha256": "b8e9ff26e901e6845eb21f3a79e108fea237540fc7953c71b71df9783baf47c1",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Melee_Hook"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3809",
+      "name": "Punch_jab_left_2",
+      "english_name": "Punch_jab_left_2",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 86072,
+      "anims": [
+        "Punch_jab_left_2"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Punch_jab_left_2.glb",
+      "sha256": "34be2dba2e78cf4094c69f2038f731fa4fad1a108041510cdbf33f36b774b851",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Punch_Jab"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3810",
+      "name": "Run_jog_forwards",
+      "english_name": "Run_jog_forwards",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 88856,
+      "anims": [
+        "Run_jog_forwards"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Run_jog_forwards.glb",
+      "sha256": "f0c256c391a014cac5f88e0eef32d846a238697b66910621824af53c74161d90",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Jog_Fwd_Loop"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3811",
+      "name": "Run_sprint",
+      "english_name": "Run_sprint",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 79420,
+      "anims": [
+        "Run_sprint"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Run_sprint.glb",
+      "sha256": "26a64e3b949e49565f8d89dee7af78e92e301ee54d526d2a8dc27d0c3501805e",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Sprint_Loop"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3812",
+      "name": "Strike_zombie_scratch",
+      "english_name": "Strike_zombie_scratch",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 126224,
+      "anims": [
+        "Strike_zombie_scratch"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Strike_zombie_scratch.glb",
+      "sha256": "f55ce0b622042b827333a4e99eed7a67eb4f2befaf1346f06f2a3b4fa69f81e0",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Zombie_Scratch"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3813",
+      "name": "Sword_slash",
+      "english_name": "Sword_slash",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 115580,
+      "anims": [
+        "Sword_slash"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Sword_slash.glb",
+      "sha256": "390ad08b2b4c3334bfe7066e41946738b718509c8c846c5e1797d96e324e2c43",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Sword_Attack"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3814",
+      "name": "Walk_carrying",
+      "english_name": "Walk_carrying",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 133176,
+      "anims": [
+        "Walk_carrying"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Walk_carrying.glb",
+      "sha256": "6c545eb477e8a2cb890084629c9978db2a9f15984068ac0aba571ec424e46ce6",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Walk_Carry_Loop"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3815",
+      "name": "Walk_crouched_forwards",
+      "english_name": "Walk_crouched_forwards",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 133192,
+      "anims": [
+        "Walk_crouched_forwards"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Walk_crouched_forwards.glb",
+      "sha256": "68b13d714dfe6108d5cc1cd598c8cb2e12e9f7ffdb66837f6fc95376c83bbe43",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Crouch_Fwd_Loop"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3816",
+      "name": "Walk_formal",
+      "english_name": "Walk_formal",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 106252,
+      "anims": [
+        "Walk_formal"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Walk_formal.glb",
+      "sha256": "d568331a2dc0b08256345121b43973846938633513392de9f881c61f74f979da",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Walk_Formal_Loop"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3817",
+      "name": "Walk_forwards",
+      "english_name": "Walk_forwards",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 106244,
+      "anims": [
+        "Walk_forwards"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Walk_forwards.glb",
+      "sha256": "24413d093c5affdfd60706282bcfcace7a4aa6446f8d2ccc4513d1e7e2bacc45",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Walk_Loop"
+      },
+      "unique_action": false
+    },
+    {
+      "asset_id": "3818",
+      "name": "Walk_zombie_forwards",
+      "english_name": "Walk_zombie_forwards",
+      "kind": "3D角色动作",
+      "category": "人形动作",
+      "sourceUrl": "https://github.com/Kinemiq/free-game-animations",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 104844,
+      "anims": [
+        "Walk_zombie_forwards"
+      ],
+      "sourcePack": "KinemIQ Free Game Animations",
+      "sourcePlatform": "KinemIQ",
+      "attributionRequired": false,
+      "file": "animations/Walk_zombie_forwards.glb",
+      "sha256": "84fb7e8e355a090853cf8ed87776bfbd36d8f8c00ea6306d09c6e45e31051bfd",
+      "skeleton": "66-bone Quaternius Universal humanoid",
+      "fps": 30,
+      "animationOnly": true,
+      "meshCount": 0,
+      "skinCount": 0,
+      "animationChannels": 67,
+      "duplicate_of": {
+        "pack": "quaternius-universal-animation-library / quaternius-universal-animation-library-2",
+        "animation": "Zombie_Walk_Fwd_Loop"
+      },
+      "unique_action": false
+    }
+  ]
+}
