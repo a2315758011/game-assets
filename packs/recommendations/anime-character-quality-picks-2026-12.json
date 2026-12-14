@@ -313,6 +313,29 @@
         "评估 LilToon 到 Cocos 的材质重写成本",
         "确认购买价格与商业许可"
       ]
+    },
+    {
+      "id": "lessab3d-anime-warrior-girl-rpg-rigged",
+      "name": "Anime Warrior Girl – RPG Rigged Character",
+      "source": "LessaB3D / ArtStation Marketplace",
+      "url": "https://www.artstation.com/marketplace/p/0yDz7/anime-warrior-girl-rpg-rigged-character",
+      "acquisitionStatus": "付费外部候选；页面标价 USD 29.99；ZIP 约 160MB；未购买、未下载、未导入",
+      "license": "Standard Use License：个人使用及一个商业项目，最多 2,000 次销售或 20,000 次观看；购买时以 ArtStation 当前许可文本为准。",
+      "formats": [
+        "ZIP（约 160MB；商品页未逐项列出内部格式）",
+        "Blender 3.6 制作"
+      ],
+      "technicalNotes": "商品页声明完整身体 Rig 与面部 Rig；BlendShape 表情/Viseme（Smile、Sad、Angry、Surprised、A/E/O 等）；含盔甲、披风、靴子和风格化材质；面向 Unity/Unreal；无 Shader，需自行适配。",
+      "visualStatus": "商品页提供多张预览图及演示视频入口；本轮已确认内容与价格/许可，但未完成高清逐图与视频逐帧验收；暂不认定达到原神级。",
+      "evaluation": "比一般动漫 Avatar 更接近 RPG 战斗角色定位，具备盔甲、披风、面部表情和游戏引擎用途。短板是无现成专用 Shader、动画库规格未说明、面数和贴图规格未明确；值得继续审查但不能直接采购。",
+      "price": "USD 29.99",
+      "nextChecks": [
+        "逐图检查脸部、发束、盔甲细节、披风结构与材质",
+        "确认模型面数、贴图分辨率、材质槽及内部文件格式",
+        "检查身体/面部 Rig 和 BlendShape 是否完整",
+        "确认是否附带攻击/受击/死亡动画或仅绑定",
+        "制作 Cocos Toon 材质并评估移动端性能"
+      ]
     }
   ],
   "renderingReferences": [
