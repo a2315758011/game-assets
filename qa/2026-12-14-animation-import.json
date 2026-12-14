@@ -11,7 +11,8 @@
       "expected skeleton bone count",
       "all animation tracks bind to scene nodes",
       "pose changes after advancing the mixer"
-    ]
+    ],
+    "environmentNote": "Headless Node cannot decode source GLB embedded images with this browser-oriented GLTFLoader (ReferenceError: self is not defined). Therefore KinemIQ/Polyy runtime tests use QA copies with image/material references removed; their animation/skeleton/accessor structures were compared byte-semantically against original GLB JSON and matched 52/52. EvonX original GLBs were tested directly."
   },
   "publicWarehouse": {
     "totalUniqueClipTests": 127,
@@ -99,5 +100,45 @@
     "evonxScript": "C:/Users/ide0007/Desktop/deliverable/_assistant-temp/museum-node-qa/evonx-qa.mjs",
     "rokokoScript": "C:/Users/ide0007/Desktop/deliverable/_assistant-temp/museum-node-qa/rokoko-all-clips.mjs",
     "rokokoPrivateManifest": "C:/Users/ide0007/Desktop/deliverable/_private-assets/rokoko-motion-library-35/manifest.local.json"
+  },
+  "binaryIntegrity": {
+    "publicWarehouse": {
+      "files": 65,
+      "passed": 65,
+      "failed": 0,
+      "breakdown": {
+        "kinemiq": 36,
+        "polyy": 16,
+        "evonx": 13
+      },
+      "assertions": [
+        "actual local source GLB file exists",
+        "file byte size equals manifest",
+        "SHA-256 equals manifest"
+      ]
+    },
+    "animationQaFixtures": {
+      "files": 52,
+      "passed": 52,
+      "failed": 0,
+      "assertions": [
+        "KinemIQ and Polyy QA fixture copies preserve animations, nodes, skins, accessors, and bufferViews exactly versus source GLBs",
+        "only material/texture/image references were stripped for headless Three.js testing; geometry, skeleton and animation data remain unchanged"
+      ]
+    },
+    "rokokoLocalOnly": {
+      "files": 43,
+      "passed": 43,
+      "failed": 0,
+      "breakdown": {
+        "sourceArchives": 3,
+        "previewGlbBundles": 5,
+        "sourceFbxEntries": 35
+      },
+      "assertions": [
+        "archive and preview GLB sizes and SHA-256 match local manifest",
+        "35 FBX entries extracted from original ZIP archives match per-item byte size and SHA-256"
+      ]
+    }
   }
 }
