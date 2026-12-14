@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "怪物、龙族与机甲 · 新一批 3D 游戏资产精选",
-  "reviewedAt": "2026-12-13",
+  "reviewedAt": "2026-12-14",
   "curatorType": "创作者官方作品页与免费模型目录精选（非博主推荐合集）",
   "policy": "本清单以具体作品页/目录页为依据，区分免费可下载与付费档位、CC0 与 CC BY、单体作品与聚合目录。网页标注参数未等于本地导入实测。未实际下载的条目不计入 game-assets 二进制资产库存。AI 辅助制作已明确标注。",
   "assets": [
@@ -163,6 +163,98 @@
       "technicalNotes": "13 款；18,790–19,908 triangles；包括武士机甲、双足机甲、重型战斗机甲、蜘蛛坦克与外骨骼；骨骼/动画未声明。",
       "evidence": "Mint 机甲目录页逐项列出 13 款机甲名称、三角面范围、GLB 与 CC0 授权说明。",
       "evidenceUrl": "https://mint.gg/free-3d-models/collection/mechs"
+    },
+    {
+      "id": "anois-dragon-collection-10-2026",
+      "name": "Anois Dragon Collection · 10 款原创战斗龙",
+      "source": "Anois / itch.io；Fab 单体商品系列",
+      "description": "10 款风格化原创龙族整包，包含 Ember、Flint、Rime、Croak、Ashmaw、Whisper、Sting、Prism、Thunder、Chorus。每款同时提供约 3.3万–3.8万三角面的游戏版与约 9万–15万三角面的高细节版，共用骨架和动作；每款约 35–67 骨骼、12–19 段动作、9–11 个面部 Shape Key，3 套 2K Base Color、2K Normal、1K ORM。动作覆盖待机、行走、吼叫、受击、死亡、四连击、蓄力/终结技；带翼龙还含起飞、飞行、滑翔、降落。",
+      "url": "https://anoisek.itch.io/dragon-collection-10-rigged-animated-dragons",
+      "downloadUrl": "https://anoisek.itch.io/dragon-collection-10-rigged-animated-dragons",
+      "license": "作者页面明确允许商业/非商业游戏、应用、视频和渲染，可修改/重绑/添加动作；禁止单独或打包再销售、分享、再分发模型/贴图/动作文件；免署名。AI 辅助制作，作者声明模型、绑定和动画由其在 Blender 中完成。",
+      "formats": [
+        "FBX",
+        "GLB",
+        "PNG 贴图"
+      ],
+      "tags": [
+        "10款龙",
+        "Boss",
+        "战斗动画",
+        "GLB",
+        "FBX",
+        "骨骼",
+        "面部Shape Keys",
+        "商业可用",
+        "付费"
+      ],
+      "acquisitionStatus": "付费外部候选；整包最低 USD 60，下载包约 653MB；未购买、未下载、未导入",
+      "technicalNotes": "每款均有游戏版与高细节版，共用 Rig/动画；3 种配色；动作清单包含多种攻击、蓄力、终结技和受击/死亡。网页预览使用轻量版模型与 1K 贴图，下载版为完整贴图。预览中的技能特效不包含在下载文件中。",
+      "visualStatus": "已审阅作者作品页文字与交互式预览说明；作者明确描述为 clay-like 圆润造型、哑光表面和清晰轮廓。整体不是原神级最终视觉，暂定为 Boss 玩法/动作/骨骼结构候选，不得用作原神级视觉通过样本。",
+      "evaluation": "本轮最有价值的是完整 Boss 战斗动作体系与多样化龙种设计，而不是贴图写实度。可用于研究 Boss 状态覆盖、攻击组合和飞行状态；最终采用前仍需逐只检查预览与 GLB 结构，并在 Cocos 做骨骼/动画导入测试。",
+      "price": "整包最低 USD 60；单只龙页面标价 USD 10 起或 USD 15（依具体页面），以结账页为准。",
+      "evidence": "作者官方 itch.io 页面列出 10 款龙、逐款面数/骨骼/动画数量、贴图规格、商业使用及禁止再分发条款。",
+      "evidenceUrl": "https://anoisek.itch.io/dragon-collection-10-rigged-animated-dragons"
+    },
+    {
+      "id": "artstation-fantasy-dragon-38-animations",
+      "name": "Fantasy Dragon · 38 段动画高细节龙",
+      "source": "ArtStation Marketplace",
+      "description": "高细节奇幻龙资产，页面列出 38 段动画，包含地面移动、飞行、火焰攻击、受击与空中死亡等动作组；78,316 顶点、3 个材质、15 张 4K 贴图（Normal/AO/Albedo/Metallic）。",
+      "url": "https://www.artstation.com/marketplace/p/j8Jwd/fantasy-dragon",
+      "downloadUrl": "https://www.artstation.com/marketplace/p/j8Jwd/fantasy-dragon",
+      "license": "Standard Use License：个人使用及一个商业项目，最多 2,000 次销售或 20,000 次观看；具体限制以购买时许可文本为准。",
+      "formats": [
+        "RAR（约 1.1GB）",
+        "页面所列引擎资产/动画文件；实际导出格式需购买前确认"
+      ],
+      "tags": [
+        "高细节龙",
+        "Boss",
+        "38段动画",
+        "4K贴图",
+        "高面数",
+        "付费"
+      ],
+      "acquisitionStatus": "付费外部候选；页面标价 USD 49.99；下载包约 1.1GB；未购买、未下载、未导入",
+      "technicalNotes": "Rigged: Yes；Animated: Yes；38 段动画（29 In-place、9 Root Motion）；78,316 vertices；3 materials/material instances；15 textures，4K；不是 Epic skeleton。",
+      "visualStatus": "尚未完成完整商品图逐张检查；当前只确认页面规格，不得认定原神级视觉。",
+      "evaluation": "动画覆盖和 4K 贴图规格有吸引力，但 1.1GB 下载体积较大，且不是 Epic skeleton。适合作为高细节 Boss 动作候选；必须先审查视觉、材质和拓扑，再判断是否值得采购。",
+      "price": "USD 49.99",
+      "evidence": "ArtStation 商品页列出动画数量、顶点数、材质/贴图数、4K 规格、RAR 文件大小与 Standard Use License。",
+      "evidenceUrl": "https://www.artstation.com/marketplace/p/j8Jwd/fantasy-dragon"
+    },
+    {
+      "id": "anois-storm-dragon-2026",
+      "name": "Storm Dragon · 84 骨骼 / 18 动作",
+      "source": "Fab",
+      "description": "原创风暴龙，提供 Blender 原生场景与可导入引擎的 FBX 动画烘焙文件；具有独立面部控制板、牙齿与舌头建模。",
+      "url": "https://www.fab.com/listings/ecc3c7f7-e831-419b-b0a6-afbe55a2bae1",
+      "license": "Fab 商品许可和价格尚需在购买页确认；未取得授权前仅登记官方入口。",
+      "formats": [
+        "BLEND",
+        "FBX"
+      ],
+      "tags": [
+        "龙",
+        "Boss",
+        "84骨骼",
+        "18段动画",
+        "4K PBR",
+        "面部控制",
+        "付费候选"
+      ],
+      "acquisitionStatus": "付费外部候选；价格与许可未确认；未购买、未下载、未导入",
+      "technicalNotes": "19,256 triangles；84 bones（66 deform）；18 段 30fps 动画，含 Idle、Walk、Run、Turn、Jump、Roar、Bite、Claw、Fire Breath、Hit、Death、Takeoff、Fly Hover/Forward/Glide、Land、Face Poses；4K BaseColor/Normal/Roughness 贴图覆盖 Head、Body、Wings，另有眼睛贴图。",
+      "visualStatus": "未完成商品预览图审查；规格来自商品页搜索结果，不代表模型视觉通过。",
+      "evaluation": "技术规格较紧凑，面部控制和 18 段动作对 Cocos Boss 验证有价值。风格、授权、真实变形质量均未核验，不作为原神级最终视觉资产。",
+      "nextChecks": [
+        "获取商品预览并检查头部、翼膜、鳞片和材质细节",
+        "确认价格、许可和源文件内容",
+        "检查 FBX 动画是否完整、骨骼命名和权重",
+        "在 Blender 检查面部控制板是否只存在于 .blend、FBX 是否保留必要面部控制",
+        "测试 GLB/FBX 在 Cocos 的骨骼与动画兼容性"
+      ]
     }
   ]
 }
