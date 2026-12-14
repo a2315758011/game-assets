@@ -7,7 +7,7 @@
     "license": "CC0 1.0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
-  "status": "threejs_verified_pending_repository_import",
+  "status": "published_and_threejs_verified",
   "summary": {
     "packCount": 3,
     "modelCount": 24,
@@ -115,12 +115,35 @@
       "passed": 168,
       "failed": 0
     },
-    "repositoryUpload": "pending",
-    "remoteHeadRequests": "pending",
-    "museumClassification": "pending",
+    "repositoryUpload": {
+      "commit": "d8fc3c8a542a690811dca9a9337dfae283d42cfa",
+      "glbFiles": 24,
+      "metadataFiles": 13,
+      "allCommitted": true,
+      "repositoryTreeGobkitGlbsAfterImport": 102
+    },
+    "remoteHeadRequests": {
+      "status": "not_run",
+      "reason": "工作站 MCP 在远端 HEAD 批量检查期间断开；GitHub recursive tree 已确认 24 个新增 GLB 路径全部存在，且三份 manifest 均可读取。"
+    },
+    "museumClassification": {
+      "status": "verified_in_repository_manifests",
+      "models": 24,
+      "categories": {
+        "gobkit-human003-pack": "人物 / 奇幻军队",
+        "gobkit-human010-pack": "动物·生物 / 魔化军团",
+        "gobkit-human011-pack": "动物·生物 / 恐怖怪物"
+      }
+    },
     "cocosCreatorImport": {
       "status": "not_tested",
-      "reason": "待本批次正式入库后统一进行编辑器导入验收。"
+      "reason": "仍待 Cocos Creator 3.8.6 编辑器登录门禁解除后进行。"
+    },
+    "museumDeployment": {
+      "status": "github_pages_deployment_succeeded",
+      "museumSourceCommit": "dae544b241137a4c6a74a8f81d69c3f2b4e80a75",
+      "assetCommit": "d8fc3c8a542a690811dca9a9337dfae283d42cfa",
+      "workflowRun": "https://github.com/a2315758011/game-worlds/actions/runs/49222806408"
     }
   }
 }
