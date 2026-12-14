@@ -1,0 +1,399 @@
+{
+  "packId": "lbg-dark-sci-fi-pack-02",
+  "title": "Dark Sci-Fi Pack 02",
+  "creator": "LBG Studios (itch.io publisher: sdesharches)",
+  "sourceUrl": "https://sdesharches.itch.io/cyber-fantasy-avatar-pack-1",
+  "license": {
+    "name": "CC0 1.0 Public Domain",
+    "commercialUse": true,
+    "attributionRequired": false
+  },
+  "sourceClaims": {
+    "format": "VRM 1.0 + Godot 4 GLB",
+    "noGenerativeAI": true,
+    "characters": 4,
+    "facialExpressions": 15,
+    "springBones": true
+  },
+  "download": {
+    "date": "2026-12-14",
+    "archive": "cyber-fantasy-avatar-pack-1-pack-02.zip",
+    "bytes": 58414405,
+    "sha256": "84d6c65aa6aacb0a65668b07a7173e35919c4ad92ea11bdad80a20de2c7bb434",
+    "zipCrc": null
+  },
+  "preservation": {
+    "originalArchiveRetained": true,
+    "originalVrmRetained": true,
+    "thumbnailsRetained": true,
+    "perCharacterLicenseAndSpecSheetsRetained": true,
+    "conversionPerformed": false
+  },
+  "audit": {
+    "actualVrmExtension": "legacy VRM extension (specVersion 0.0) despite page claiming VRM 1.0",
+    "providedGlbFiles": "All four are 132-byte empty-scene placeholders; no usable meshes or nodes.",
+    "animationClips": "No embedded gameplay animations.",
+    "important": "Keep original VRM as authoritative source; do not replace it with provided GLB placeholders."
+  },
+  "qualityAssessment": {
+    "tier": "B anime-avatar candidate",
+    "scope": "Stylized anime NPC/secondary character candidates; not Genshin/AAA hero quality."
+  },
+  "storage": {
+    "centralBinarySync": "pending",
+    "originalsRetainedLocally": true
+  },
+  "assets": [
+    {
+      "id": "DarkSciFi_Pack02_Nyx_Operator",
+      "name": "Nyx Operator",
+      "vrmOriginal": {
+        "file": "DarkSciFi_Pack02_Nyx_Operator.vrm",
+        "bytes": 15545536,
+        "sha256": "f71b9319bd594655fff01df8501b376638e17a5250cf2353a3a7ce39f69aa4dd",
+        "specVersion": "0.0",
+        "extension": "VRM"
+      },
+      "geometry": {
+        "triangles": 30668
+      },
+      "rig": {
+        "skinJoints": 162,
+        "humanoidMappings": 54
+      },
+      "facialExpressions": {
+        "count": 15,
+        "names": [
+          "Neutral",
+          "A",
+          "I",
+          "U",
+          "E",
+          "O",
+          "Blink",
+          "Blink_L",
+          "Blink_R",
+          "Angry",
+          "Fun",
+          "Joy",
+          "Sorrow",
+          "Surprised",
+          "Extra"
+        ]
+      },
+      "springBone": {
+        "groups": 16,
+        "colliderGroups": 12
+      },
+      "materials": {
+        "count": 23,
+        "textures": 27,
+        "images": 27
+      },
+      "animations": {
+        "count": 0
+      },
+      "providedGlb": {
+        "file": "DarkSciFi_Pack02_Nyx_Operator_godot.glb",
+        "bytes": 132,
+        "sha256": "af8f8d6a99962f5f14e7e64ead01ea483b582cef6a9eeffaf47e6c4cf2d0c669",
+        "usable": false
+      },
+      "thumbnail": "thumbnail.png",
+      "specSheet": "FICHE_BOUTIQUE.md",
+      "licenseFile": "LICENCE.txt"
+    },
+    {
+      "id": "DarkSciFi_Pack02_Orion_Striker",
+      "name": "Orion Striker",
+      "vrmOriginal": {
+        "file": "DarkSciFi_Pack02_Orion_Striker.vrm",
+        "bytes": 17154400,
+        "sha256": "fc8cbd50cf00e7083bc1b4380fd00a9b3cd575bc1a439e835303081d5783bb02",
+        "specVersion": "0.0",
+        "extension": "VRM"
+      },
+      "geometry": {
+        "triangles": 36463
+      },
+      "rig": {
+        "skinJoints": 129,
+        "humanoidMappings": 54
+      },
+      "facialExpressions": {
+        "count": 15,
+        "names": [
+          "Neutral",
+          "A",
+          "I",
+          "U",
+          "E",
+          "O",
+          "Blink",
+          "Blink_L",
+          "Blink_R",
+          "Angry",
+          "Fun",
+          "Joy",
+          "Sorrow",
+          "Surprised",
+          "Extra"
+        ]
+      },
+      "springBone": {
+        "groups": 16,
+        "colliderGroups": 12
+      },
+      "materials": {
+        "count": 25,
+        "textures": 29,
+        "images": 29
+      },
+      "animations": {
+        "count": 0
+      },
+      "providedGlb": {
+        "file": "DarkSciFi_Pack02_Orion_Striker_godot.glb",
+        "bytes": 132,
+        "sha256": "af8f8d6a99962f5f14e7e64ead01ea483b582cef6a9eeffaf47e6c4cf2d0c669",
+        "usable": false
+      },
+      "thumbnail": "thumbnail.png",
+      "specSheet": "FICHE_BOUTIQUE.md",
+      "licenseFile": "LICENCE.txt"
+    },
+    {
+      "id": "DarkSciFi_Pack02_Vega_Pilot",
+      "name": "Vega Pilot",
+      "vrmOriginal": {
+        "file": "DarkSciFi_Pack02_Vega_Pilot.vrm",
+        "bytes": 14558216,
+        "sha256": "c6cb5c5eb24bca9222c7a19c6cc40abc33b52c9d277ac837d3f466b4c310a627",
+        "specVersion": "0.0",
+        "extension": "VRM"
+      },
+      "geometry": {
+        "triangles": 28626
+      },
+      "rig": {
+        "skinJoints": 155,
+        "humanoidMappings": 54
+      },
+      "facialExpressions": {
+        "count": 15,
+        "names": [
+          "Neutral",
+          "A",
+          "I",
+          "U",
+          "E",
+          "O",
+          "Blink",
+          "Blink_L",
+          "Blink_R",
+          "Angry",
+          "Fun",
+          "Joy",
+          "Sorrow",
+          "Surprised",
+          "Extra"
+        ]
+      },
+      "springBone": {
+        "groups": 18,
+        "colliderGroups": 12
+      },
+      "materials": {
+        "count": 24,
+        "textures": 27,
+        "images": 27
+      },
+      "animations": {
+        "count": 0
+      },
+      "providedGlb": {
+        "file": "DarkSciFi_Pack02_Vega_Pilot_godot.glb",
+        "bytes": 132,
+        "sha256": "af8f8d6a99962f5f14e7e64ead01ea483b582cef6a9eeffaf47e6c4cf2d0c669",
+        "usable": false
+      },
+      "thumbnail": "thumbnail.png",
+      "specSheet": "FICHE_BOUTIQUE.md",
+      "licenseFile": "LICENCE.txt"
+    },
+    {
+      "id": "DarkSciFi_Pack02_Zero_Assassin",
+      "name": "Zero Assassin",
+      "vrmOriginal": {
+        "file": "DarkSciFi_Pack02_Zero_Assassin.vrm",
+        "bytes": 20566900,
+        "sha256": "0638716f0d4704cbfd88ff039a60bd3b93142b5ad94cba99b23b04df5ba18b09",
+        "specVersion": "0.0",
+        "extension": "VRM"
+      },
+      "geometry": {
+        "triangles": 36930
+      },
+      "rig": {
+        "skinJoints": 149,
+        "humanoidMappings": 54
+      },
+      "facialExpressions": {
+        "count": 15,
+        "names": [
+          "Neutral",
+          "A",
+          "I",
+          "U",
+          "E",
+          "O",
+          "Blink",
+          "Blink_L",
+          "Blink_R",
+          "Angry",
+          "Fun",
+          "Joy",
+          "Sorrow",
+          "Surprised",
+          "Extra"
+        ]
+      },
+      "springBone": {
+        "groups": 17,
+        "colliderGroups": 12
+      },
+      "materials": {
+        "count": 23,
+        "textures": 26,
+        "images": 26
+      },
+      "animations": {
+        "count": 0
+      },
+      "providedGlb": {
+        "file": "DarkSciFi_Pack02_Zero_Assassin_godot.glb",
+        "bytes": 132,
+        "sha256": "af8f8d6a99962f5f14e7e64ead01ea483b582cef6a9eeffaf47e6c4cf2d0c669",
+        "usable": false
+      },
+      "thumbnail": "thumbnail.png",
+      "specSheet": "FICHE_BOUTIQUE.md",
+      "licenseFile": "LICENCE.txt"
+    }
+  ],
+  "items": [
+    {
+      "asset_id": "pending-darkscifi_pack02_nyx_operator",
+      "name": "Nyx Operator",
+      "english_name": "DarkSciFi_Pack02_Nyx_Operator",
+      "kind": "3D二次元角色模型（VRM原始）",
+      "category": "人物",
+      "sourceUrl": "https://sdesharches.itch.io/cyber-fantasy-avatar-pack-1",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "file": null,
+      "sourceFile": "DarkSciFi_Pack02_Nyx_Operator.vrm",
+      "fileSize": 15545536,
+      "sha256": "f71b9319bd594655fff01df8501b376638e17a5250cf2353a3a7ce39f69aa4dd",
+      "storedInRepo": false,
+      "originalPreservedLocally": true,
+      "triangleCount": 30668,
+      "boneCount": 162,
+      "humanoidBoneMappings": 54,
+      "blendShapeCount": 15,
+      "springBoneGroups": 16,
+      "springBoneColliderGroups": 12,
+      "materialCount": 23,
+      "textureCount": 27,
+      "animationCount": 0,
+      "qualityTier": "B二次元角色候选",
+      "notes": "原始 VRM 保留；官方 Godot GLB 为 132 字节空场景占位文件；VRM specVersion=0.0；无内置动画。"
+    },
+    {
+      "asset_id": "pending-darkscifi_pack02_orion_striker",
+      "name": "Orion Striker",
+      "english_name": "DarkSciFi_Pack02_Orion_Striker",
+      "kind": "3D二次元角色模型（VRM原始）",
+      "category": "人物",
+      "sourceUrl": "https://sdesharches.itch.io/cyber-fantasy-avatar-pack-1",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "file": null,
+      "sourceFile": "DarkSciFi_Pack02_Orion_Striker.vrm",
+      "fileSize": 17154400,
+      "sha256": "fc8cbd50cf00e7083bc1b4380fd00a9b3cd575bc1a439e835303081d5783bb02",
+      "storedInRepo": false,
+      "originalPreservedLocally": true,
+      "triangleCount": 36463,
+      "boneCount": 129,
+      "humanoidBoneMappings": 54,
+      "blendShapeCount": 15,
+      "springBoneGroups": 16,
+      "springBoneColliderGroups": 12,
+      "materialCount": 25,
+      "textureCount": 29,
+      "animationCount": 0,
+      "qualityTier": "B二次元角色候选",
+      "notes": "原始 VRM 保留；官方 Godot GLB 为 132 字节空场景占位文件；VRM specVersion=0.0；无内置动画。"
+    },
+    {
+      "asset_id": "pending-darkscifi_pack02_vega_pilot",
+      "name": "Vega Pilot",
+      "english_name": "DarkSciFi_Pack02_Vega_Pilot",
+      "kind": "3D二次元角色模型（VRM原始）",
+      "category": "人物",
+      "sourceUrl": "https://sdesharches.itch.io/cyber-fantasy-avatar-pack-1",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "file": null,
+      "sourceFile": "DarkSciFi_Pack02_Vega_Pilot.vrm",
+      "fileSize": 14558216,
+      "sha256": "c6cb5c5eb24bca9222c7a19c6cc40abc33b52c9d277ac837d3f466b4c310a627",
+      "storedInRepo": false,
+      "originalPreservedLocally": true,
+      "triangleCount": 28626,
+      "boneCount": 155,
+      "humanoidBoneMappings": 54,
+      "blendShapeCount": 15,
+      "springBoneGroups": 18,
+      "springBoneColliderGroups": 12,
+      "materialCount": 24,
+      "textureCount": 27,
+      "animationCount": 0,
+      "qualityTier": "B二次元角色候选",
+      "notes": "原始 VRM 保留；官方 Godot GLB 为 132 字节空场景占位文件；VRM specVersion=0.0；无内置动画。"
+    },
+    {
+      "asset_id": "pending-darkscifi_pack02_zero_assassin",
+      "name": "Zero Assassin",
+      "english_name": "DarkSciFi_Pack02_Zero_Assassin",
+      "kind": "3D二次元角色模型（VRM原始）",
+      "category": "人物",
+      "sourceUrl": "https://sdesharches.itch.io/cyber-fantasy-avatar-pack-1",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "file": null,
+      "sourceFile": "DarkSciFi_Pack02_Zero_Assassin.vrm",
+      "fileSize": 20566900,
+      "sha256": "0638716f0d4704cbfd88ff039a60bd3b93142b5ad94cba99b23b04df5ba18b09",
+      "storedInRepo": false,
+      "originalPreservedLocally": true,
+      "triangleCount": 36930,
+      "boneCount": 149,
+      "humanoidBoneMappings": 54,
+      "blendShapeCount": 15,
+      "springBoneGroups": 17,
+      "springBoneColliderGroups": 12,
+      "materialCount": 23,
+      "textureCount": 26,
+      "animationCount": 0,
+      "qualityTier": "B二次元角色候选",
+      "notes": "原始 VRM 保留；官方 Godot GLB 为 132 字节空场景占位文件；VRM specVersion=0.0；无内置动画。"
+    }
+  ],
+  "localStorage": {
+    "originalArchiveAndVRMRetained": true,
+    "centralBinarySync": "pending",
+    "note": "Metadata only; original VRM binaries are preserved in private workstation archive."
+  }
+}
