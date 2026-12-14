@@ -84,7 +84,7 @@
       "name": "蚁狮幼虫",
       "english_name": "AntlionLarva",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -153,14 +153,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3859",
       "name": "蚜虫",
       "english_name": "Aphid",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -229,14 +230,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3860",
       "name": "甲虫幼虫",
       "english_name": "BeetleGrub",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -305,14 +307,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3861",
       "name": "叩头虫",
       "english_name": "ClickBeetle",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -381,14 +384,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3862",
       "name": "蟑螂",
       "english_name": "Cockroach",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -457,14 +461,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3863",
       "name": "大蚊",
       "english_name": "CraneFly",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -533,14 +538,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3864",
       "name": "龙虱",
       "english_name": "DivingBeetle",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -609,14 +615,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3865",
       "name": "蜣螂",
       "english_name": "DungBeetle",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -685,14 +692,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3866",
       "name": "蠼螋",
       "english_name": "Earwig",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -761,14 +769,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3867",
       "name": "跳蚤",
       "english_name": "Flea",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -837,14 +846,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3868",
       "name": "巨型水蝽",
       "english_name": "GiantWaterBug",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -913,14 +923,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3869",
       "name": "长颈象鼻虫",
       "english_name": "GiraffeWeevil",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -989,14 +1000,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3870",
       "name": "天蛾",
       "english_name": "HawkMoth",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -1065,14 +1077,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3871",
       "name": "大力神甲虫",
       "english_name": "HerculesBeetle",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -1141,14 +1154,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3872",
       "name": "食蚜蝇",
       "english_name": "Hoverfly",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -1217,14 +1231,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3873",
       "name": "螽斯",
       "english_name": "Katydid",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -1293,14 +1308,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3874",
       "name": "草蛉",
       "english_name": "Lacewing",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -1369,14 +1385,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3875",
       "name": "切叶蚁",
       "english_name": "LeafcutterAnt",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -1445,14 +1462,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3876",
       "name": "叶䗛",
       "english_name": "LeafInsect",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -1521,14 +1539,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3877",
       "name": "蜉蝣",
       "english_name": "Mayfly",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -1597,14 +1616,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3878",
       "name": "蝼蛄",
       "english_name": "MoleCricket",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -1673,14 +1693,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3879",
       "name": "兰花螳螂",
       "english_name": "OrchidMantis",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -1749,14 +1770,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3880",
       "name": "衣鱼",
       "english_name": "Silverfish",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -1825,14 +1847,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3881",
       "name": "白蚁兵蚁",
       "english_name": "SoldierTermite",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -1901,14 +1924,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3882",
       "name": "竹节虫",
       "english_name": "StickInsect",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -1977,14 +2001,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3883",
       "name": "凤蝶",
       "english_name": "Swallowtail",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -2053,14 +2078,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3884",
       "name": "虎甲",
       "english_name": "TigerBeetle",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -2129,14 +2155,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3885",
       "name": "龟甲虫",
       "english_name": "TortoiseBeetle",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -2205,14 +2232,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3886",
       "name": "角蝉",
       "english_name": "Treehopper",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -2281,14 +2309,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     },
     {
       "asset_id": "3887",
       "name": "水黾",
       "english_name": "WaterStrider",
       "kind": "3D昆虫怪物角色（含骨骼动画）",
-      "category": "昆虫怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -2357,7 +2386,10 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "昆虫"
     }
-  ]
+  ],
+  "category": "动物·生物",
+  "subcategory": "昆虫"
 }

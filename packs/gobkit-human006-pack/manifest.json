@@ -53,7 +53,7 @@
       "name": "兽人铁卫",
       "english_name": "OrcIronGuard",
       "kind": "3D兽人角色（含骨骼动画）",
-      "category": "兽人怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -90,14 +90,15 @@
         "Hit",
         "Special"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "兽人"
     },
     {
       "asset_id": "3919",
       "name": "兽人军团弓箭手",
       "english_name": "OrcLegionArcher",
       "kind": "3D兽人角色（含骨骼动画）",
-      "category": "兽人怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -134,14 +135,15 @@
         "Hit",
         "Special"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "兽人"
     },
     {
       "asset_id": "3920",
       "name": "兽人士兵",
       "english_name": "OrcLegionary",
       "kind": "3D兽人角色（含骨骼动画）",
-      "category": "兽人怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -178,14 +180,15 @@
         "Hit",
         "Special"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "兽人"
     },
     {
       "asset_id": "3921",
       "name": "兽人军团指挥官",
       "english_name": "OrcLegionCommander",
       "kind": "3D兽人角色（含骨骼动画）",
-      "category": "兽人怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -222,14 +225,15 @@
         "Death",
         "Hit"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "兽人"
     },
     {
       "asset_id": "3922",
       "name": "兽人盾兵",
       "english_name": "OrcShieldBearer",
       "kind": "3D兽人角色（含骨骼动画）",
-      "category": "兽人怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -266,14 +270,15 @@
         "Hit",
         "Special"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "兽人"
     },
     {
       "asset_id": "3923",
       "name": "兽人部落勇士",
       "english_name": "OrcWarbandChampion",
       "kind": "3D兽人角色（含骨骼动画）",
-      "category": "兽人怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -310,14 +315,15 @@
         "Hit",
         "Special"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "兽人"
     },
     {
       "asset_id": "3924",
       "name": "兽人战鼓手",
       "english_name": "OrcWarDrummer",
       "kind": "3D兽人角色（含骨骼动画）",
-      "category": "兽人怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -354,14 +360,15 @@
         "Death",
         "Hit"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "兽人"
     },
     {
       "asset_id": "3925",
       "name": "兽人战巫",
       "english_name": "OrcWarShaman",
       "kind": "3D兽人角色（含骨骼动画）",
-      "category": "兽人怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -398,7 +405,10 @@
         "Death",
         "Hit"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "兽人"
     }
-  ]
+  ],
+  "category": "动物·生物",
+  "subcategory": "兽人"
 }

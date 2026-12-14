@@ -46,7 +46,7 @@
       "name": "甲龙",
       "english_name": "Ankylosaurus",
       "kind": "3D恐龙怪物角色（含骨骼动画）",
-      "category": "恐龙怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -77,14 +77,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "恐龙"
     },
     {
       "asset_id": "3849",
       "name": "食肉牛龙",
       "english_name": "Carnotaurus",
       "kind": "3D恐龙怪物角色（含骨骼动画）",
-      "category": "恐龙怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -115,14 +116,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "恐龙"
     },
     {
       "asset_id": "3850",
       "name": "偷蛋龙",
       "english_name": "Oviraptor",
       "kind": "3D恐龙怪物角色（含骨骼动画）",
-      "category": "恐龙怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -153,14 +155,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "恐龙"
     },
     {
       "asset_id": "3851",
       "name": "厚头龙",
       "english_name": "Pachycephalosaurus",
       "kind": "3D恐龙怪物角色（含骨骼动画）",
-      "category": "恐龙怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -191,14 +194,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "恐龙"
     },
     {
       "asset_id": "3852",
       "name": "蛇颈龙",
       "english_name": "Plesiosaurus",
       "kind": "3D恐龙怪物角色（含骨骼动画）",
-      "category": "恐龙怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -229,14 +233,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "恐龙"
     },
     {
       "asset_id": "3853",
       "name": "翼手龙",
       "english_name": "Pterodactylus",
       "kind": "3D恐龙怪物角色（含骨骼动画）",
-      "category": "恐龙怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -267,14 +272,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "恐龙"
     },
     {
       "asset_id": "3854",
       "name": "棘龙",
       "english_name": "Spinosaurus",
       "kind": "3D恐龙怪物角色（含骨骼动画）",
-      "category": "恐龙怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -305,14 +311,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "恐龙"
     },
     {
       "asset_id": "3855",
       "name": "剑龙",
       "english_name": "Stegosaurus",
       "kind": "3D恐龙怪物角色（含骨骼动画）",
-      "category": "恐龙怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -343,14 +350,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "恐龙"
     },
     {
       "asset_id": "3856",
       "name": "霸王龙",
       "english_name": "Trex",
       "kind": "3D恐龙怪物角色（含骨骼动画）",
-      "category": "恐龙怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -381,14 +389,15 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "恐龙"
     },
     {
       "asset_id": "3857",
       "name": "三角龙",
       "english_name": "Triceratops",
       "kind": "3D恐龙怪物角色（含骨骼动画）",
-      "category": "恐龙怪物",
+      "category": "动物·生物",
       "sourceUrl": "https://gobkit.com/freebies",
       "license": "CC0 1.0 Universal",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -419,7 +428,10 @@
       "oneShotAnims": [
         "dead"
       ],
-      "unclassifiedAnims": []
+      "unclassifiedAnims": [],
+      "subcategory": "恐龙"
     }
-  ]
+  ],
+  "category": "动物·生物",
+  "subcategory": "恐龙"
 }
