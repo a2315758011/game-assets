@@ -46,6 +46,7 @@
 import * as THREE from 'three';
 import { GLTFLoader } from './vendor/GLTFLoader.js';
 import { DRACOLoader } from './vendor/DRACOLoader.js';
+import { gwCache } from './hub/gw-cache.js';
 
 const $=id=>document.getElementById(id);
 // 素材统一从 game-assets 中央仓库取：jsDelivr 主路，GitHub 原始地址兜底
@@ -167,8 +168,10 @@ fetchAsset('packs/index.json').then(r=>r.json()).then(async packIds=>{
 
 async function loadModel(ex){
   let gltf;
-  try{gltf=await loader.loadAsync(`${ASSET_BASE}/packs/${ex._dir}/${ex.file}`);}
-  catch(e){gltf=await loader.loadAsync(`${ASSET_FALLBACK}/packs/${ex._dir}/${ex.file}`);}
+  try{
+    const buf=await gwCache.fetchGLB(`packs/${ex._dir}/${ex.file}`,{primary:ASSET_BASE,fallback:ASSET_FALLBACK});
+    gltf=await new Promise((ok,err)=>{try{loader.parse(buf,'',ok,err);}catch(e){err(e);}});
+  }catch(e){gltf=await loader.loadAsync(`${ASSET_FALLBACK}/packs/${ex._dir}/${ex.file}`);}
   const box=new THREE.Box3().setFromObject(gltf.scene);
   const h=box.max.y-box.min.y||1;
   const s=(ex.scale||1)*2.2/h;

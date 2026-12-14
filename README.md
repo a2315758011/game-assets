@@ -14,6 +14,15 @@ function assetURL(path) { return ASSET_BASE + '/' + path; }
 
 注意：jsDelivr 对 `@main` 分支有约 12 小时缓存；要立即生效可换成具体提交号。
 
+### 共享缓存（一次下载，处处复用）
+
+`hub/gw-cache.js` 是唯一缓存层：模型字节存 IndexedDB「gw-hub-cache」（键=仓库相对路径），缩略图快照存 Cache Storage「gw3d-hub-thumbs」。素材博物馆页与各游戏侧边栏/背包已接同一层；同源（同域名）下所有游戏共享同一份，任何一边看过或下过的模型，另一边零重下。
+
+```js
+import { gwCache } from '<仓库路径>/hub/gw-cache.js';
+const buf = await gwCache.fetchGLB('packs/<包>/<模型>.glb', { primary: ASSET_BASE, fallback: ASSET_FALLBACK });
+```
+
 ## 目录约定
 ```
 packs/<素材包名>/        第三方整套模型素材包
