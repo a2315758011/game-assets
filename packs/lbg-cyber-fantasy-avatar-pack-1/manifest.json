@@ -1,0 +1,429 @@
+{
+  "packId": "lbg-cyber-fantasy-avatar-pack-1",
+  "title": "Cyber-Fantasy 3D Avatar Pack #1 — 4 Rigged Anime Avatars",
+  "creator": "LBG Studios (itch.io publisher: sdesharches)",
+  "sourceUrl": "https://sdesharches.itch.io/cyber-fantasy-avatar-pack-1",
+  "license": {
+    "name": "CC0 1.0 Public Domain",
+    "commercialUse": true,
+    "attributionRequired": false,
+    "sourceClaim": "Each model includes a per-character LICENCE.txt; retain these files."
+  },
+  "sourceClaims": {
+    "format": "VRM 1.0 + GLB",
+    "description": "4 rigged cyber-fantasy anime avatars; 15 expressions; SpringBone physics; no generative AI; based on official CC0 VRoid base models plus original kitbash attachments."
+  },
+  "download": {
+    "date": "2026-12-14",
+    "archive": "source/LBG_CyberFantasy_Pack1_ALL4.zip",
+    "archiveBytes": 58310492,
+    "archiveSha256": "2bae2a3d3b5a76a9e91aab2a19f66449250c1f5685069f1895e705632a375c71"
+  },
+  "preservation": {
+    "originalArchiveRetained": true,
+    "originalVrmFilesRetained": true,
+    "originalThumbnailsRetained": true,
+    "perCharacterLicenseAndSpecSheetsRetained": true,
+    "conversionPerformed": false,
+    "silentFeatureLoss": false
+  },
+  "audit": {
+    "method": "Direct GLB/VRM binary inspection; Blender 5.2.1 environment checked. Source VRM parsed as glTF binary container with legacy VRM extension.",
+    "importantFindings": [
+      "The source store description advertises VRM 1.0, but the downloaded binaries use the legacy VRM extension 'VRM'; exact specVersion is recorded per file.",
+      "The provided *_godot.glb files are 132-byte empty-scene GLB placeholders with no nodes or meshes. They are not usable game models and are not accepted as conversions.",
+      "No animation clips are embedded in these four VRM files. They are rigged and compatible with external retargeted animation, but do not ship with motion clips.",
+      "The original VRM contains 15 blend-shape groups and SpringBone/collider data; keep VRM as the authoritative source until a verified conversion preserves these features."
+    ]
+  },
+  "qualityAssessment": {
+    "tier": "B+ anime-avatar candidate",
+    "scope": "Useful stylized fantasy NPC/player-avatar candidates; not yet proven to meet Genshin/AAA hero-character production quality.",
+    "visualReview": "Official four-character preview contact sheet visually inspected."
+  },
+  "assets": [
+    {
+      "id": "LBG_Kael_Ronin",
+      "vrmOriginal": {
+        "file": "LBG_Kael_Ronin.vrm",
+        "bytes": 17230280,
+        "sha256": "2cda3f82a03c37ad88fb7055d04535eeb8c8ae05eee2eb5c6b8f7aaeabba4bb4",
+        "specVersion": "0.0",
+        "extension": "VRM"
+      },
+      "geometry": {
+        "triangles": 38259,
+        "meshCount": 8
+      },
+      "rig": {
+        "skinCount": 8,
+        "jointCount": 129,
+        "humanoidBoneMappings": 54
+      },
+      "facialExpressions": {
+        "count": 15,
+        "names": [
+          "Neutral",
+          "A",
+          "I",
+          "U",
+          "E",
+          "O",
+          "Blink",
+          "Blink_L",
+          "Blink_R",
+          "Angry",
+          "Fun",
+          "Joy",
+          "Sorrow",
+          "Surprised",
+          "Extra"
+        ]
+      },
+      "springBone": {
+        "groups": 16,
+        "colliderGroups": 12
+      },
+      "materials": {
+        "count": 25,
+        "textures": 29,
+        "images": 29
+      },
+      "animations": {
+        "count": 0,
+        "names": []
+      },
+      "providedGlbExport": {
+        "file": "LBG_Kael_Ronin_godot.glb",
+        "sha256": "af8f8d6a99962f5f14e7e64ead01ea483b582cef6a9eeffaf47e6c4cf2d0c669",
+        "audit": {
+          "bytes": 132,
+          "meshes": 0,
+          "nodes": 0,
+          "scenes": 1,
+          "animations": 0,
+          "usable": false
+        }
+      },
+      "thumbnail": "thumbnail.png",
+      "sourceSpecSheet": "FICHE_BOUTIQUE.md",
+      "licenseFile": "LICENCE.txt"
+    },
+    {
+      "id": "LBG_Lyra_Archmage",
+      "vrmOriginal": {
+        "file": "LBG_Lyra_Archmage.vrm",
+        "bytes": 15601148,
+        "sha256": "92b49c20f32da65e9cebdaf23259b9eb31288a0bc479d5f972959d155a303591",
+        "specVersion": "0.0",
+        "extension": "VRM"
+      },
+      "geometry": {
+        "triangles": 31960,
+        "meshCount": 7
+      },
+      "rig": {
+        "skinCount": 7,
+        "jointCount": 162,
+        "humanoidBoneMappings": 54
+      },
+      "facialExpressions": {
+        "count": 15,
+        "names": [
+          "Neutral",
+          "A",
+          "I",
+          "U",
+          "E",
+          "O",
+          "Blink",
+          "Blink_L",
+          "Blink_R",
+          "Angry",
+          "Fun",
+          "Joy",
+          "Sorrow",
+          "Surprised",
+          "Extra"
+        ]
+      },
+      "springBone": {
+        "groups": 16,
+        "colliderGroups": 12
+      },
+      "materials": {
+        "count": 22,
+        "textures": 27,
+        "images": 27
+      },
+      "animations": {
+        "count": 0,
+        "names": []
+      },
+      "providedGlbExport": {
+        "file": "LBG_Lyra_Archmage_godot.glb",
+        "sha256": "af8f8d6a99962f5f14e7e64ead01ea483b582cef6a9eeffaf47e6c4cf2d0c669",
+        "audit": {
+          "bytes": 132,
+          "meshes": 0,
+          "nodes": 0,
+          "scenes": 1,
+          "animations": 0,
+          "usable": false
+        }
+      },
+      "thumbnail": "thumbnail.png",
+      "sourceSpecSheet": "FICHE_BOUTIQUE.md",
+      "licenseFile": "LICENCE.txt"
+    },
+    {
+      "id": "LBG_Nova_Valkyrie",
+      "vrmOriginal": {
+        "file": "LBG_Nova_Valkyrie.vrm",
+        "bytes": 14413488,
+        "sha256": "ed3412de622de8c297e558117abadaf99d5e72c503976304b6cd17b67a3de791",
+        "specVersion": "0.0",
+        "extension": "VRM"
+      },
+      "geometry": {
+        "triangles": 27614,
+        "meshCount": 7
+      },
+      "rig": {
+        "skinCount": 7,
+        "jointCount": 155,
+        "humanoidBoneMappings": 54
+      },
+      "facialExpressions": {
+        "count": 15,
+        "names": [
+          "Neutral",
+          "A",
+          "I",
+          "U",
+          "E",
+          "O",
+          "Blink",
+          "Blink_L",
+          "Blink_R",
+          "Angry",
+          "Fun",
+          "Joy",
+          "Sorrow",
+          "Surprised",
+          "Extra"
+        ]
+      },
+      "springBone": {
+        "groups": 18,
+        "colliderGroups": 12
+      },
+      "materials": {
+        "count": 23,
+        "textures": 27,
+        "images": 27
+      },
+      "animations": {
+        "count": 0,
+        "names": []
+      },
+      "providedGlbExport": {
+        "file": "LBG_Nova_Valkyrie_godot.glb",
+        "sha256": "af8f8d6a99962f5f14e7e64ead01ea483b582cef6a9eeffaf47e6c4cf2d0c669",
+        "audit": {
+          "bytes": 132,
+          "meshes": 0,
+          "nodes": 0,
+          "scenes": 1,
+          "animations": 0,
+          "usable": false
+        }
+      },
+      "thumbnail": "thumbnail.png",
+      "sourceSpecSheet": "FICHE_BOUTIQUE.md",
+      "licenseFile": "LICENCE.txt"
+    },
+    {
+      "id": "LBG_Shade_Demon",
+      "vrmOriginal": {
+        "file": "LBG_Shade_Demon.vrm",
+        "bytes": 20552928,
+        "sha256": "4d79d570fa1757b9bb274e224c79778c445188c12988eeba775e09c27ad93cde",
+        "specVersion": "0.0",
+        "extension": "VRM"
+      },
+      "geometry": {
+        "triangles": 36874,
+        "meshCount": 8
+      },
+      "rig": {
+        "skinCount": 8,
+        "jointCount": 149,
+        "humanoidBoneMappings": 54
+      },
+      "facialExpressions": {
+        "count": 15,
+        "names": [
+          "Neutral",
+          "A",
+          "I",
+          "U",
+          "E",
+          "O",
+          "Blink",
+          "Blink_L",
+          "Blink_R",
+          "Angry",
+          "Fun",
+          "Joy",
+          "Sorrow",
+          "Surprised",
+          "Extra"
+        ]
+      },
+      "springBone": {
+        "groups": 17,
+        "colliderGroups": 12
+      },
+      "materials": {
+        "count": 22,
+        "textures": 26,
+        "images": 26
+      },
+      "animations": {
+        "count": 0,
+        "names": []
+      },
+      "providedGlbExport": {
+        "file": "LBG_Shade_Demon_godot.glb",
+        "sha256": "af8f8d6a99962f5f14e7e64ead01ea483b582cef6a9eeffaf47e6c4cf2d0c669",
+        "audit": {
+          "bytes": 132,
+          "meshes": 0,
+          "nodes": 0,
+          "scenes": 1,
+          "animations": 0,
+          "usable": false
+        }
+      },
+      "thumbnail": "thumbnail.png",
+      "sourceSpecSheet": "FICHE_BOUTIQUE.md",
+      "licenseFile": "LICENCE.txt"
+    }
+  ],
+  "localStorage": {
+    "originalArchiveAndVRMRetained": true,
+    "centralBinarySync": "pending",
+    "note": "Central GitHub record contains metadata and preview only; original VRM binaries remain in the private workstation asset archive."
+  },
+  "items": [
+    {
+      "asset_id": "pending-lbg_kael_ronin",
+      "name": "Kael Ronin",
+      "english_name": "LBG_Kael_Ronin",
+      "kind": "3D二次元角色模型（VRM原始）",
+      "category": "人物",
+      "sourceUrl": "https://sdesharches.itch.io/cyber-fantasy-avatar-pack-1",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "file": null,
+      "sourceFile": "LBG_Kael_Ronin.vrm",
+      "fileSize": 17230280,
+      "sha256": "2cda3f82a03c37ad88fb7055d04535eeb8c8ae05eee2eb5c6b8f7aaeabba4bb4",
+      "storedInRepo": false,
+      "originalPreservedLocally": true,
+      "triangleCount": 38259,
+      "boneCount": 129,
+      "humanoidBoneMappings": 54,
+      "blendShapeCount": 15,
+      "springBoneGroups": 16,
+      "springBoneColliderGroups": 12,
+      "materialCount": 25,
+      "textureCount": 29,
+      "animationCount": 0,
+      "qualityTier": "B+二次元角色候选",
+      "notes": "原始 VRM 保留；商店提供的 GLB 是 132 字节空场景占位文件，不可用。VRM 二进制实际 specVersion=0.0；未内含动画片段。"
+    },
+    {
+      "asset_id": "pending-lbg_lyra_archmage",
+      "name": "Lyra Archmage",
+      "english_name": "LBG_Lyra_Archmage",
+      "kind": "3D二次元角色模型（VRM原始）",
+      "category": "人物",
+      "sourceUrl": "https://sdesharches.itch.io/cyber-fantasy-avatar-pack-1",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "file": null,
+      "sourceFile": "LBG_Lyra_Archmage.vrm",
+      "fileSize": 15601148,
+      "sha256": "92b49c20f32da65e9cebdaf23259b9eb31288a0bc479d5f972959d155a303591",
+      "storedInRepo": false,
+      "originalPreservedLocally": true,
+      "triangleCount": 31960,
+      "boneCount": 162,
+      "humanoidBoneMappings": 54,
+      "blendShapeCount": 15,
+      "springBoneGroups": 16,
+      "springBoneColliderGroups": 12,
+      "materialCount": 22,
+      "textureCount": 27,
+      "animationCount": 0,
+      "qualityTier": "B+二次元角色候选",
+      "notes": "原始 VRM 保留；商店提供的 GLB 是 132 字节空场景占位文件，不可用。VRM 二进制实际 specVersion=0.0；未内含动画片段。"
+    },
+    {
+      "asset_id": "pending-lbg_nova_valkyrie",
+      "name": "Nova Valkyrie",
+      "english_name": "LBG_Nova_Valkyrie",
+      "kind": "3D二次元角色模型（VRM原始）",
+      "category": "人物",
+      "sourceUrl": "https://sdesharches.itch.io/cyber-fantasy-avatar-pack-1",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "file": null,
+      "sourceFile": "LBG_Nova_Valkyrie.vrm",
+      "fileSize": 14413488,
+      "sha256": "ed3412de622de8c297e558117abadaf99d5e72c503976304b6cd17b67a3de791",
+      "storedInRepo": false,
+      "originalPreservedLocally": true,
+      "triangleCount": 27614,
+      "boneCount": 155,
+      "humanoidBoneMappings": 54,
+      "blendShapeCount": 15,
+      "springBoneGroups": 18,
+      "springBoneColliderGroups": 12,
+      "materialCount": 23,
+      "textureCount": 27,
+      "animationCount": 0,
+      "qualityTier": "B+二次元角色候选",
+      "notes": "原始 VRM 保留；商店提供的 GLB 是 132 字节空场景占位文件，不可用。VRM 二进制实际 specVersion=0.0；未内含动画片段。"
+    },
+    {
+      "asset_id": "pending-lbg_shade_demon",
+      "name": "Shade Demon",
+      "english_name": "LBG_Shade_Demon",
+      "kind": "3D二次元角色模型（VRM原始）",
+      "category": "人物",
+      "sourceUrl": "https://sdesharches.itch.io/cyber-fantasy-avatar-pack-1",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "file": null,
+      "sourceFile": "LBG_Shade_Demon.vrm",
+      "fileSize": 20552928,
+      "sha256": "4d79d570fa1757b9bb274e224c79778c445188c12988eeba775e09c27ad93cde",
+      "storedInRepo": false,
+      "originalPreservedLocally": true,
+      "triangleCount": 36874,
+      "boneCount": 149,
+      "humanoidBoneMappings": 54,
+      "blendShapeCount": 15,
+      "springBoneGroups": 17,
+      "springBoneColliderGroups": 12,
+      "materialCount": 22,
+      "textureCount": 26,
+      "animationCount": 0,
+      "qualityTier": "B+二次元角色候选",
+      "notes": "原始 VRM 保留；商店提供的 GLB 是 132 字节空场景占位文件，不可用。VRM 二进制实际 specVersion=0.0；未内含动画片段。"
+    }
+  ]
+}
