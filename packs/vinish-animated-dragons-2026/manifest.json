@@ -1,0 +1,525 @@
+{
+  "name": "Vinish.dev · 12款骨骼动画龙类（CC BY 4.0）",
+  "id": "vinish-animated-dragons-2026",
+  "source": "vinish.dev",
+  "officialPage": "https://vinish.dev/free-3d-models/dragons",
+  "exportMethod": "Official GLB download; Blender 5.2.1 import QA; generate MikkTSpace tangents; WebP quality 90 baseColor; Meshopt high compression.",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "credit": "Dragon models by vinish.dev (https://vinish.dev/free-3d-models/dragons), licensed under CC BY 4.0.",
+  "aiDisclosure": "Source page does not disclose generative-AI use; no claim is made either way.",
+  "textureResolution": "512px maximum",
+  "qualityAssessment": "12种龙类；64,032–158,748三角面；25–55骨骼；2–5动作；贴图最大512px。定位中远景/副本怪物变体，不作为原神级近景主Boss。",
+  "runtimeCompatibility": "Three.js GLTFLoader；EXT_meshopt_compression 与 EXT_texture_webp。",
+  "validation": {
+    "blenderImport": "12/12 PASS",
+    "tangents": "12/12 MikkTSpace tangents generated",
+    "gltfValidator": "未发现结构性错误；Validator对Meshopt扩展提示不支持",
+    "browserRuntime": "未验证：浏览器桥接不可用"
+  },
+  "ingestArchive": [
+    {
+      "file": "dragons-part-1.zip",
+      "size": 14126602,
+      "sha256": "bc391dd3bd00bee463adbdec75c6b317d8fad33cf62d035523d09dbad8de4584",
+      "sourceUrl": "https://vinish.dev/free-3d-models/dragons",
+      "storedInRepo": false
+    },
+    {
+      "file": "dragons-part-2.zip",
+      "size": 14620603,
+      "sha256": "c5bba563a3bc5a80f256321025a4f0ae922491ec847b9ca099babc6adcad3365",
+      "sourceUrl": "https://vinish.dev/free-3d-models/dragons",
+      "storedInRepo": false
+    }
+  ],
+  "files": [
+    {
+      "file": "models/bone-dragon.glb",
+      "size": 2433236,
+      "sha256": "04a923583c8bcfe6677895cda29769c148ab9ca00906843bfc861e905330210b",
+      "asset_id": "3961"
+    },
+    {
+      "file": "models/dragon-hatchling.glb",
+      "size": 1399576,
+      "sha256": "574ccff55f2f28b7dca1f24b8c565d70a554501541dcf2f0466b07827ae13ec4",
+      "asset_id": "3962"
+    },
+    {
+      "file": "models/eastern-dragon.glb",
+      "size": 1421040,
+      "sha256": "a7111a9019875cc13ecf2f76ef7779435a2b6b2927fc7b3452f27000459bbeab",
+      "asset_id": "3963"
+    },
+    {
+      "file": "models/fire-dragon.glb",
+      "size": 1096164,
+      "sha256": "445dd665c8b938957cdd57cfbe659e1754e1bc5a678743c8cea5f4e2188a428c",
+      "asset_id": "3964"
+    },
+    {
+      "file": "models/forest-dragon.glb",
+      "size": 1134560,
+      "sha256": "f0f71e4d4519382e037e6cc49a75ef13bd95f33353944e938165641a3c8e4831",
+      "asset_id": "3965"
+    },
+    {
+      "file": "models/ice-dragon.glb",
+      "size": 1066940,
+      "sha256": "cf46c5b28048e362690390a2618257a6ad723d4f6bd250a87b5b1d33f25b844a",
+      "asset_id": "3966"
+    },
+    {
+      "file": "models/saddled-drake.glb",
+      "size": 1229640,
+      "sha256": "2609b77cfe83a28225c7252a073c10073188458782cbe0a735a1d44bb0a8733e",
+      "asset_id": "3967"
+    },
+    {
+      "file": "models/sea-dragon.glb",
+      "size": 917400,
+      "sha256": "f47427a830ae0f12065bc00a54695ead8bb5f8ae054d51cc8f5193f6a548e24a",
+      "asset_id": "3968"
+    },
+    {
+      "file": "models/shadow-dragon.glb",
+      "size": 1269480,
+      "sha256": "3da849f04aea622e050a3852e8786c01d920763cc019adec29c99d233ad6343c",
+      "asset_id": "3969"
+    },
+    {
+      "file": "models/sleeping-dragon.glb",
+      "size": 1820940,
+      "sha256": "b1e668c0358f70903fa6ab9a52f2ea617777d831269704eb1c6f1b62f5c9efd5",
+      "asset_id": "3970"
+    },
+    {
+      "file": "models/three-headed-hydra.glb",
+      "size": 1450992,
+      "sha256": "abcb978ce697981a8af45f71b0f821fa0e932489a4465524ca73b736b1a95e51",
+      "asset_id": "3971"
+    },
+    {
+      "file": "models/wyvern.glb",
+      "size": 1072024,
+      "sha256": "1b84d6e86a23789e839836d482521639f3cd6da7ea1154f59261d024c11799ce",
+      "asset_id": "3972"
+    }
+  ],
+  "items": [
+    {
+      "asset_id": "3961",
+      "name": "骨龙",
+      "english_name": "bone-dragon",
+      "kind": "3D龙类模型（骨骼动画+PBR）",
+      "category": "怪物",
+      "sourceUrl": "https://vinish.dev/free-3d-models/dragons",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "fileSize": 2433236,
+      "sha256": "04a923583c8bcfe6677895cda29769c148ab9ca00906843bfc861e905330210b",
+      "anims": [
+        "Attack",
+        "Fly",
+        "Idle",
+        "Roar",
+        "Walk"
+      ],
+      "sourcePack": "Vinish.dev Free Dragon 3D Models",
+      "sourcePlatform": "Vinish.dev",
+      "attributionRequired": true,
+      "file": "models/bone-dragon.glb",
+      "boneCount": 55,
+      "meshCount": 2,
+      "triangleCount": 158748,
+      "shapeKeyCount": 0,
+      "textureMaxSize": 512,
+      "qualityTier": "B-中远景龙类变体",
+      "notes": "64k–159k三角面；25–55骨骼；2–5段动作；512px贴图；已生成MikkTSpace切线。定位中远景/副本龙类变体，不作为原神级近景主Boss。",
+      "runtimeExtensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "asset_id": "3962",
+      "name": "幼龙",
+      "english_name": "dragon-hatchling",
+      "kind": "3D龙类模型（骨骼动画+PBR）",
+      "category": "怪物",
+      "sourceUrl": "https://vinish.dev/free-3d-models/dragons",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "fileSize": 1399576,
+      "sha256": "574ccff55f2f28b7dca1f24b8c565d70a554501541dcf2f0466b07827ae13ec4",
+      "anims": [
+        "Chirp",
+        "Flutter",
+        "Idle"
+      ],
+      "sourcePack": "Vinish.dev Free Dragon 3D Models",
+      "sourcePlatform": "Vinish.dev",
+      "attributionRequired": true,
+      "file": "models/dragon-hatchling.glb",
+      "boneCount": 36,
+      "meshCount": 2,
+      "triangleCount": 94620,
+      "shapeKeyCount": 0,
+      "textureMaxSize": 512,
+      "qualityTier": "B-中远景龙类变体",
+      "notes": "64k–159k三角面；25–55骨骼；2–5段动作；512px贴图；已生成MikkTSpace切线。定位中远景/副本龙类变体，不作为原神级近景主Boss。",
+      "runtimeExtensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "asset_id": "3963",
+      "name": "东方龙",
+      "english_name": "eastern-dragon",
+      "kind": "3D龙类模型（骨骼动画+PBR）",
+      "category": "怪物",
+      "sourceUrl": "https://vinish.dev/free-3d-models/dragons",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "fileSize": 1421040,
+      "sha256": "a7111a9019875cc13ecf2f76ef7779435a2b6b2927fc7b3452f27000459bbeab",
+      "anims": [
+        "Attack",
+        "Fly",
+        "Idle",
+        "Roar",
+        "Walk"
+      ],
+      "sourcePack": "Vinish.dev Free Dragon 3D Models",
+      "sourcePlatform": "Vinish.dev",
+      "attributionRequired": true,
+      "file": "models/eastern-dragon.glb",
+      "boneCount": 37,
+      "meshCount": 2,
+      "triangleCount": 102399,
+      "shapeKeyCount": 0,
+      "textureMaxSize": 512,
+      "qualityTier": "B-中远景龙类变体",
+      "notes": "64k–159k三角面；25–55骨骼；2–5段动作；512px贴图；已生成MikkTSpace切线。定位中远景/副本龙类变体，不作为原神级近景主Boss。",
+      "runtimeExtensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "asset_id": "3964",
+      "name": "火龙",
+      "english_name": "fire-dragon",
+      "kind": "3D龙类模型（骨骼动画+PBR）",
+      "category": "怪物",
+      "sourceUrl": "https://vinish.dev/free-3d-models/dragons",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "fileSize": 1096164,
+      "sha256": "445dd665c8b938957cdd57cfbe659e1754e1bc5a678743c8cea5f4e2188a428c",
+      "anims": [
+        "Attack",
+        "Fly",
+        "Idle",
+        "Roar",
+        "Walk"
+      ],
+      "sourcePack": "Vinish.dev Free Dragon 3D Models",
+      "sourcePlatform": "Vinish.dev",
+      "attributionRequired": true,
+      "file": "models/fire-dragon.glb",
+      "boneCount": 55,
+      "meshCount": 2,
+      "triangleCount": 68119,
+      "shapeKeyCount": 0,
+      "textureMaxSize": 512,
+      "qualityTier": "B-中远景龙类变体",
+      "notes": "64k–159k三角面；25–55骨骼；2–5段动作；512px贴图；已生成MikkTSpace切线。定位中远景/副本龙类变体，不作为原神级近景主Boss。",
+      "runtimeExtensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "asset_id": "3965",
+      "name": "森林龙",
+      "english_name": "forest-dragon",
+      "kind": "3D龙类模型（骨骼动画+PBR）",
+      "category": "怪物",
+      "sourceUrl": "https://vinish.dev/free-3d-models/dragons",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "fileSize": 1134560,
+      "sha256": "f0f71e4d4519382e037e6cc49a75ef13bd95f33353944e938165641a3c8e4831",
+      "anims": [
+        "Attack",
+        "Fly",
+        "Idle",
+        "Roar",
+        "Walk"
+      ],
+      "sourcePack": "Vinish.dev Free Dragon 3D Models",
+      "sourcePlatform": "Vinish.dev",
+      "attributionRequired": true,
+      "file": "models/forest-dragon.glb",
+      "boneCount": 55,
+      "meshCount": 2,
+      "triangleCount": 68171,
+      "shapeKeyCount": 0,
+      "textureMaxSize": 512,
+      "qualityTier": "B-中远景龙类变体",
+      "notes": "64k–159k三角面；25–55骨骼；2–5段动作；512px贴图；已生成MikkTSpace切线。定位中远景/副本龙类变体，不作为原神级近景主Boss。",
+      "runtimeExtensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "asset_id": "3966",
+      "name": "冰龙",
+      "english_name": "ice-dragon",
+      "kind": "3D龙类模型（骨骼动画+PBR）",
+      "category": "怪物",
+      "sourceUrl": "https://vinish.dev/free-3d-models/dragons",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "fileSize": 1066940,
+      "sha256": "cf46c5b28048e362690390a2618257a6ad723d4f6bd250a87b5b1d33f25b844a",
+      "anims": [
+        "Attack",
+        "Fly",
+        "Idle",
+        "Roar",
+        "Walk"
+      ],
+      "sourcePack": "Vinish.dev Free Dragon 3D Models",
+      "sourcePlatform": "Vinish.dev",
+      "attributionRequired": true,
+      "file": "models/ice-dragon.glb",
+      "boneCount": 55,
+      "meshCount": 2,
+      "triangleCount": 65675,
+      "shapeKeyCount": 0,
+      "textureMaxSize": 512,
+      "qualityTier": "B-中远景龙类变体",
+      "notes": "64k–159k三角面；25–55骨骼；2–5段动作；512px贴图；已生成MikkTSpace切线。定位中远景/副本龙类变体，不作为原神级近景主Boss。",
+      "runtimeExtensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "asset_id": "3967",
+      "name": "鞍乘飞龙",
+      "english_name": "saddled-drake",
+      "kind": "3D龙类模型（骨骼动画+PBR）",
+      "category": "怪物",
+      "sourceUrl": "https://vinish.dev/free-3d-models/dragons",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "fileSize": 1229640,
+      "sha256": "2609b77cfe83a28225c7252a073c10073188458782cbe0a735a1d44bb0a8733e",
+      "anims": [
+        "Attack",
+        "Idle",
+        "Roar",
+        "Run",
+        "Walk"
+      ],
+      "sourcePack": "Vinish.dev Free Dragon 3D Models",
+      "sourcePlatform": "Vinish.dev",
+      "attributionRequired": true,
+      "file": "models/saddled-drake.glb",
+      "boneCount": 33,
+      "meshCount": 2,
+      "triangleCount": 87338,
+      "shapeKeyCount": 0,
+      "textureMaxSize": 512,
+      "qualityTier": "B-中远景龙类变体",
+      "notes": "64k–159k三角面；25–55骨骼；2–5段动作；512px贴图；已生成MikkTSpace切线。定位中远景/副本龙类变体，不作为原神级近景主Boss。",
+      "runtimeExtensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "asset_id": "3968",
+      "name": "海龙",
+      "english_name": "sea-dragon",
+      "kind": "3D龙类模型（骨骼动画+PBR）",
+      "category": "怪物",
+      "sourceUrl": "https://vinish.dev/free-3d-models/dragons",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "fileSize": 917400,
+      "sha256": "f47427a830ae0f12065bc00a54695ead8bb5f8ae054d51cc8f5193f6a548e24a",
+      "anims": [
+        "Attack",
+        "Idle",
+        "Roar",
+        "Swim"
+      ],
+      "sourcePack": "Vinish.dev Free Dragon 3D Models",
+      "sourcePlatform": "Vinish.dev",
+      "attributionRequired": true,
+      "file": "models/sea-dragon.glb",
+      "boneCount": 25,
+      "meshCount": 2,
+      "triangleCount": 64485,
+      "shapeKeyCount": 0,
+      "textureMaxSize": 512,
+      "qualityTier": "B-中远景龙类变体",
+      "notes": "64k–159k三角面；25–55骨骼；2–5段动作；512px贴图；已生成MikkTSpace切线。定位中远景/副本龙类变体，不作为原神级近景主Boss。",
+      "runtimeExtensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "asset_id": "3969",
+      "name": "暗影龙",
+      "english_name": "shadow-dragon",
+      "kind": "3D龙类模型（骨骼动画+PBR）",
+      "category": "怪物",
+      "sourceUrl": "https://vinish.dev/free-3d-models/dragons",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "fileSize": 1269480,
+      "sha256": "3da849f04aea622e050a3852e8786c01d920763cc019adec29c99d233ad6343c",
+      "anims": [
+        "Attack",
+        "Fly",
+        "Idle",
+        "Roar",
+        "Walk"
+      ],
+      "sourcePack": "Vinish.dev Free Dragon 3D Models",
+      "sourcePlatform": "Vinish.dev",
+      "attributionRequired": true,
+      "file": "models/shadow-dragon.glb",
+      "boneCount": 55,
+      "meshCount": 2,
+      "triangleCount": 89222,
+      "shapeKeyCount": 0,
+      "textureMaxSize": 512,
+      "qualityTier": "B-中远景龙类变体",
+      "notes": "64k–159k三角面；25–55骨骼；2–5段动作；512px贴图；已生成MikkTSpace切线。定位中远景/副本龙类变体，不作为原神级近景主Boss。",
+      "runtimeExtensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "asset_id": "3970",
+      "name": "沉睡巨龙",
+      "english_name": "sleeping-dragon",
+      "kind": "3D龙类模型（骨骼动画+PBR）",
+      "category": "怪物",
+      "sourceUrl": "https://vinish.dev/free-3d-models/dragons",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "fileSize": 1820940,
+      "sha256": "b1e668c0358f70903fa6ab9a52f2ea617777d831269704eb1c6f1b62f5c9efd5",
+      "anims": [
+        "Sleep",
+        "Stir"
+      ],
+      "sourcePack": "Vinish.dev Free Dragon 3D Models",
+      "sourcePlatform": "Vinish.dev",
+      "attributionRequired": true,
+      "file": "models/sleeping-dragon.glb",
+      "boneCount": 51,
+      "meshCount": 2,
+      "triangleCount": 149565,
+      "shapeKeyCount": 0,
+      "textureMaxSize": 512,
+      "qualityTier": "B-中远景龙类变体",
+      "notes": "64k–159k三角面；25–55骨骼；2–5段动作；512px贴图；已生成MikkTSpace切线。定位中远景/副本龙类变体，不作为原神级近景主Boss。",
+      "runtimeExtensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "asset_id": "3971",
+      "name": "三头海德拉",
+      "english_name": "three-headed-hydra",
+      "kind": "3D龙类模型（骨骼动画+PBR）",
+      "category": "怪物",
+      "sourceUrl": "https://vinish.dev/free-3d-models/dragons",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "fileSize": 1450992,
+      "sha256": "abcb978ce697981a8af45f71b0f821fa0e932489a4465524ca73b736b1a95e51",
+      "anims": [
+        "Attack",
+        "Idle",
+        "Roar",
+        "Walk"
+      ],
+      "sourcePack": "Vinish.dev Free Dragon 3D Models",
+      "sourcePlatform": "Vinish.dev",
+      "attributionRequired": true,
+      "file": "models/three-headed-hydra.glb",
+      "boneCount": 45,
+      "meshCount": 2,
+      "triangleCount": 104087,
+      "shapeKeyCount": 0,
+      "textureMaxSize": 512,
+      "qualityTier": "B-中远景龙类变体",
+      "notes": "64k–159k三角面；25–55骨骼；2–5段动作；512px贴图；已生成MikkTSpace切线。定位中远景/副本龙类变体，不作为原神级近景主Boss。",
+      "runtimeExtensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "asset_id": "3972",
+      "name": "双足飞龙",
+      "english_name": "wyvern",
+      "kind": "3D龙类模型（骨骼动画+PBR）",
+      "category": "怪物",
+      "sourceUrl": "https://vinish.dev/free-3d-models/dragons",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "fileSize": 1072024,
+      "sha256": "1b84d6e86a23789e839836d482521639f3cd6da7ea1154f59261d024c11799ce",
+      "anims": [
+        "Attack",
+        "Fly",
+        "Idle",
+        "Roar",
+        "Walk"
+      ],
+      "sourcePack": "Vinish.dev Free Dragon 3D Models",
+      "sourcePlatform": "Vinish.dev",
+      "attributionRequired": true,
+      "file": "models/wyvern.glb",
+      "boneCount": 47,
+      "meshCount": 2,
+      "triangleCount": 64032,
+      "shapeKeyCount": 0,
+      "textureMaxSize": 512,
+      "qualityTier": "B-中远景龙类变体",
+      "notes": "64k–159k三角面；25–55骨骼；2–5段动作；512px贴图；已生成MikkTSpace切线。定位中远景/副本龙类变体，不作为原神级近景主Boss。",
+      "runtimeExtensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    }
+  ]
+}

@@ -256,5 +256,28 @@
         "测试 GLB/FBX 在 Cocos 的骨骼与动画兼容性"
       ]
     }
+  ],
+  "acquisitionLog": [
+    {
+      "date": "2026-12-14",
+      "source": "Vinish.dev",
+      "status": "downloaded-converted-mirrored",
+      "pack_dir": "vinish-animated-dragons-2026",
+      "asset_ids": [
+        "3961",
+        "3962",
+        "3963",
+        "3964",
+        "3965",
+        "3966",
+        "3967",
+        "3968",
+        "3969",
+        "3970",
+        "3971",
+        "3972"
+      ],
+      "notes": "12 rigged animated dragons; CC BY 4.0; 512px textures; secondary/distant variants, not close-up hero quality."
+    }
   ]
 }

@@ -1,0 +1,521 @@
+{
+  "name": "Dawn to Dusk Games · 二次元 RPG 角色与奇幻生物（11件）",
+  "id": "dawn-to-dusk-anime-rpg-2026",
+  "source": "Dawn to Dusk Games",
+  "officialPage": "https://dawn-to-dusk-games.itch.io/3d-anime-female-mage-character",
+  "sourcePages": [
+    "https://dawn-to-dusk-games.itch.io/3d-anime-female-mage-character",
+    "https://dawn-to-dusk-games.itch.io/3d-anime-female-adventurer",
+    "https://dawn-to-dusk-games.itch.io/3d-creatures"
+  ],
+  "exportMethod": "Official free Tier 1 Itch.io downloads; Blender 5.2.1 import; reconnect 2K base-color textures; merge 14 separate FBX animation clips onto matching 96-bone skeleton using NLA; export GLB; WebP quality 90 + EXT_meshopt_compression.",
+  "license": "CC0 1.0 Universal",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "aiDisclosure": "作者页面声明未使用生成式 AI。",
+  "textureResolution": "2K (2048x2048)",
+  "qualityAssessment": "法师与冒险者为A档主角候选（约19.7k/25.4k/18.8k三角面，106/96骨骼，17/14动作，21/16形态键）；8个生物为B档普通怪物（约0.9k–7.7k三角面）。仍需统一Toon皮肤、头发、面部Shader、表情和灯光。",
+  "runtimeCompatibility": "Three.js GLTFLoader；EXT_meshopt_compression 与 EXT_texture_webp；已核对项目GLTFLoader含MeshoptDecoder和WebP支持。",
+  "validation": {
+    "blenderImport": "11/11 PASS",
+    "animationClips": "冒险者14个动作已汇总；法师17动作；生物各2–6动作",
+    "textureRelink": "2K贴图已重绑并嵌入GLB",
+    "gltfValidator": "未发现结构性错误；Validator对Meshopt扩展提示不支持",
+    "browserRuntime": "未验证：浏览器桥接不可用"
+  },
+  "ingestArchive": [
+    {
+      "file": "Anime_Mage_Tier1.zip",
+      "size": 7814069,
+      "sha256": "041b2543ff1ea233b35325aa7a214a1b76603587f4d66d6a71062a981e457d50",
+      "sourceUrl": "https://dawn-to-dusk-games.itch.io/3d-anime-female-mage-character",
+      "storedInRepo": false
+    },
+    {
+      "file": "Anime_Adventurer_v1.2.zip",
+      "size": 29886913,
+      "sha256": "32d41f629ef5d84c32c6fc88b48bd629c71ccf439255091ea1717d0bd9ec7359",
+      "sourceUrl": "https://dawn-to-dusk-games.itch.io/3d-anime-female-adventurer",
+      "storedInRepo": false
+    },
+    {
+      "file": "3D_Creatures_Tier1_v0.4.zip",
+      "size": 23871699,
+      "sha256": "b22a66cf9d445dc4c7f2aadb26c698c5974b5ad6ba4c069d9e9fb95eae9b7928",
+      "sourceUrl": "https://dawn-to-dusk-games.itch.io/3d-creatures",
+      "storedInRepo": false
+    }
+  ],
+  "files": [
+    {
+      "file": "models/Anime_Female_Mage.glb",
+      "size": 2032464,
+      "sha256": "6bdd09bbe12456b241821333171e98da891e980f82cf2197478fe48ee32fed76",
+      "asset_id": "3950"
+    },
+    {
+      "file": "models/Anime_Female_Adventurer_Outfit_01.glb",
+      "size": 1529752,
+      "sha256": "ec64d56b558d7b6d3eb8707c04648248487fa064c4bfbf52fd58896f8616b47b",
+      "asset_id": "3951"
+    },
+    {
+      "file": "models/Anime_Female_Adventurer_Outfit_02.glb",
+      "size": 1499912,
+      "sha256": "8f6f5fd95f6ba75f7af0448609d4b3aa33ae1e3449060cf14a2c5e593dddc00a",
+      "asset_id": "3952"
+    },
+    {
+      "file": "models/Creature_01.glb",
+      "size": 185316,
+      "sha256": "5bd196c41df76f1bc351ec22b79aaf4d21de361710fd902a8580f7ab06e7a121",
+      "asset_id": "3953"
+    },
+    {
+      "file": "models/Creature_02.glb",
+      "size": 162764,
+      "sha256": "379fc642b9b780b005865dd682478e36e4857b9ba27b285838080519ef0c239d",
+      "asset_id": "3954"
+    },
+    {
+      "file": "models/Creature_03.glb",
+      "size": 54888,
+      "sha256": "607dd140e2b59e2e4b54941d7acf554d355d09915b48559cbbfa48b84a2be26e",
+      "asset_id": "3955"
+    },
+    {
+      "file": "models/Creature_04.glb",
+      "size": 132504,
+      "sha256": "24228a980ea1bde5fd03367e84f9e4eae0524ba64c0934453a85d76c20abc012",
+      "asset_id": "3956"
+    },
+    {
+      "file": "models/Creature_05.glb",
+      "size": 422164,
+      "sha256": "ad326e69fae3243b84aec773d0af55792adae170daf9164e9ae7fe058a47d327",
+      "asset_id": "3957"
+    },
+    {
+      "file": "models/Creature_06.glb",
+      "size": 146308,
+      "sha256": "ffad149e3f2d721d044ee07e144287b7966ec8c70b390f1afc8733481ebef864",
+      "asset_id": "3958"
+    },
+    {
+      "file": "models/Creature_07.glb",
+      "size": 81688,
+      "sha256": "b25839375dbac85554d6ac074fc91303a07c7ee9ebc27cc672e4d09e21691e51",
+      "asset_id": "3959"
+    },
+    {
+      "file": "models/Creature_08.glb",
+      "size": 107024,
+      "sha256": "e2995e2bb58fcc35b981b495b138c1193b49b78bb30d749471ac6627e78af3f9",
+      "asset_id": "3960"
+    }
+  ],
+  "items": [
+    {
+      "asset_id": "3950",
+      "name": "二次元女法师",
+      "english_name": "Anime Female Mage",
+      "kind": "3D角色模型（骨骼动画+形态键）",
+      "category": "人物",
+      "sourceUrl": "https://dawn-to-dusk-games.itch.io/3d-anime-female-mage-character",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 2032464,
+      "sha256": "6bdd09bbe12456b241821333171e98da891e980f82cf2197478fe48ee32fed76",
+      "anims": [
+        "combat_attack_01",
+        "combat_attack_02",
+        "combat_attack_03",
+        "combat_attack_04",
+        "combat_deafeat_01_loop",
+        "combat_defeat_01",
+        "combat_floating_idle_01",
+        "combat_floating_move_01",
+        "combat_get_up_01",
+        "combat_idle_01",
+        "combat_run_01",
+        "combat_spin_up_01",
+        "idle",
+        "run",
+        "scratch_head_01",
+        "thinking_01",
+        "thinking_02"
+      ],
+      "sourcePack": "Dawn to Dusk Games Anime RPG Characters & Creatures",
+      "sourcePlatform": "itch.io",
+      "attributionRequired": false,
+      "file": "models/Anime_Female_Mage.glb",
+      "boneCount": 106,
+      "meshCount": 0,
+      "triangleCount": 19676,
+      "shapeKeyCount": 21,
+      "textureMaxSize": 2048,
+      "qualityTier": "A-主角候选",
+      "notes": "2K贴图；Blender导入/重新导出通过；Meshopt+WebP。主角候选；仍需统一Toon皮肤、头发、面部Shader、光照与表情，不宣称等同原神成品。",
+      "runtimeExtensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "asset_id": "3951",
+      "name": "二次元女冒险者（服装A）",
+      "english_name": "Anime Female Adventurer Outfit 01",
+      "kind": "3D角色模型（骨骼动画+形态键）",
+      "category": "人物",
+      "sourceUrl": "https://dawn-to-dusk-games.itch.io/3d-anime-female-adventurer",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 1529752,
+      "sha256": "ec64d56b558d7b6d3eb8707c04648248487fa064c4bfbf52fd58896f8616b47b",
+      "anims": [
+        "OneHandedSword_Attack_01",
+        "OneHandedSword_Attack_02",
+        "OneHandedSword_Attack_03",
+        "OneHandedSword_Defeat_01",
+        "OneHandedSword_Defeat_01_Loop",
+        "OneHandedSword_GetUp_01",
+        "OneHandedSword_Idle",
+        "OneHandedSword_Run",
+        "Unarmed_CrossArm",
+        "Unarmed_CrossArmLookDown",
+        "Unarmed_HandOnHip",
+        "Unarmed_Idle",
+        "Unarmed_Run",
+        "Unarmed_Walk"
+      ],
+      "sourcePack": "Dawn to Dusk Games Anime RPG Characters & Creatures",
+      "sourcePlatform": "itch.io",
+      "attributionRequired": false,
+      "file": "models/Anime_Female_Adventurer_Outfit_01.glb",
+      "boneCount": 96,
+      "meshCount": 0,
+      "triangleCount": 25395,
+      "shapeKeyCount": 16,
+      "textureMaxSize": 2048,
+      "qualityTier": "A-主角候选",
+      "notes": "2K贴图；Blender导入/重新导出通过；Meshopt+WebP。主角候选；仍需统一Toon皮肤、头发、面部Shader、光照与表情，不宣称等同原神成品。",
+      "runtimeExtensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "asset_id": "3952",
+      "name": "二次元女冒险者（服装B）",
+      "english_name": "Anime Female Adventurer Outfit 02",
+      "kind": "3D角色模型（骨骼动画+形态键）",
+      "category": "人物",
+      "sourceUrl": "https://dawn-to-dusk-games.itch.io/3d-anime-female-adventurer",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 1499912,
+      "sha256": "8f6f5fd95f6ba75f7af0448609d4b3aa33ae1e3449060cf14a2c5e593dddc00a",
+      "anims": [
+        "OneHandedSword_Attack_01",
+        "OneHandedSword_Attack_02",
+        "OneHandedSword_Attack_03",
+        "OneHandedSword_Defeat_01",
+        "OneHandedSword_Defeat_01_Loop",
+        "OneHandedSword_GetUp_01",
+        "OneHandedSword_Idle",
+        "OneHandedSword_Run",
+        "Unarmed_CrossArm",
+        "Unarmed_CrossArmLookDown",
+        "Unarmed_HandOnHip",
+        "Unarmed_Idle",
+        "Unarmed_Run",
+        "Unarmed_Walk"
+      ],
+      "sourcePack": "Dawn to Dusk Games Anime RPG Characters & Creatures",
+      "sourcePlatform": "itch.io",
+      "attributionRequired": false,
+      "file": "models/Anime_Female_Adventurer_Outfit_02.glb",
+      "boneCount": 96,
+      "meshCount": 0,
+      "triangleCount": 18813,
+      "shapeKeyCount": 16,
+      "textureMaxSize": 2048,
+      "qualityTier": "A-主角候选",
+      "notes": "2K贴图；Blender导入/重新导出通过；Meshopt+WebP。主角候选；仍需统一Toon皮肤、头发、面部Shader、光照与表情，不宣称等同原神成品。",
+      "runtimeExtensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "asset_id": "3953",
+      "name": "奇幻生物 01",
+      "english_name": "Creature 01",
+      "kind": "3D生物模型（骨骼动画）",
+      "category": "怪物",
+      "sourceUrl": "https://dawn-to-dusk-games.itch.io/3d-creatures",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 185316,
+      "sha256": "5bd196c41df76f1bc351ec22b79aaf4d21de361710fd902a8580f7ab06e7a121",
+      "anims": [
+        "creature_01_attack",
+        "creature_01_idle",
+        "creature_01_move",
+        "creature_01_trap"
+      ],
+      "sourcePack": "Dawn to Dusk Games Anime RPG Characters & Creatures",
+      "sourcePlatform": "itch.io",
+      "attributionRequired": false,
+      "file": "models/Creature_01.glb",
+      "boneCount": 33,
+      "meshCount": 0,
+      "triangleCount": 5432,
+      "shapeKeyCount": 0,
+      "textureMaxSize": 2048,
+      "qualityTier": "B-普通怪物",
+      "notes": "2K贴图；Blender导入/重新导出通过；Meshopt+WebP。定位普通怪物/小型生物，不作为高精度近景Boss。",
+      "runtimeExtensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "asset_id": "3954",
+      "name": "奇幻生物 02",
+      "english_name": "Creature 02",
+      "kind": "3D生物模型（骨骼动画）",
+      "category": "怪物",
+      "sourceUrl": "https://dawn-to-dusk-games.itch.io/3d-creatures",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 162764,
+      "sha256": "379fc642b9b780b005865dd682478e36e4857b9ba27b285838080519ef0c239d",
+      "anims": [
+        "creature_02_attack",
+        "creature_02_idle",
+        "creature_02_jumpmove"
+      ],
+      "sourcePack": "Dawn to Dusk Games Anime RPG Characters & Creatures",
+      "sourcePlatform": "itch.io",
+      "attributionRequired": false,
+      "file": "models/Creature_02.glb",
+      "boneCount": 25,
+      "meshCount": 0,
+      "triangleCount": 5584,
+      "shapeKeyCount": 0,
+      "textureMaxSize": 2048,
+      "qualityTier": "B-普通怪物",
+      "notes": "2K贴图；Blender导入/重新导出通过；Meshopt+WebP。定位普通怪物/小型生物，不作为高精度近景Boss。",
+      "runtimeExtensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "asset_id": "3955",
+      "name": "奇幻生物 03",
+      "english_name": "Creature 03",
+      "kind": "3D生物模型（骨骼动画）",
+      "category": "怪物",
+      "sourceUrl": "https://dawn-to-dusk-games.itch.io/3d-creatures",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 54888,
+      "sha256": "607dd140e2b59e2e4b54941d7acf554d355d09915b48559cbbfa48b84a2be26e",
+      "anims": [
+        "creature_03_attack",
+        "creature_03_idle",
+        "creature_03_move"
+      ],
+      "sourcePack": "Dawn to Dusk Games Anime RPG Characters & Creatures",
+      "sourcePlatform": "itch.io",
+      "attributionRequired": false,
+      "file": "models/Creature_03.glb",
+      "boneCount": 2,
+      "meshCount": 0,
+      "triangleCount": 912,
+      "shapeKeyCount": 0,
+      "textureMaxSize": 2048,
+      "qualityTier": "B-普通怪物",
+      "notes": "2K贴图；Blender导入/重新导出通过；Meshopt+WebP。定位普通怪物/小型生物，不作为高精度近景Boss。",
+      "runtimeExtensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "asset_id": "3956",
+      "name": "奇幻生物 04",
+      "english_name": "Creature 04",
+      "kind": "3D生物模型（骨骼动画）",
+      "category": "怪物",
+      "sourceUrl": "https://dawn-to-dusk-games.itch.io/3d-creatures",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 132504,
+      "sha256": "24228a980ea1bde5fd03367e84f9e4eae0524ba64c0934453a85d76c20abc012",
+      "anims": [
+        "idle",
+        "run"
+      ],
+      "sourcePack": "Dawn to Dusk Games Anime RPG Characters & Creatures",
+      "sourcePlatform": "itch.io",
+      "attributionRequired": false,
+      "file": "models/Creature_04.glb",
+      "boneCount": 13,
+      "meshCount": 0,
+      "triangleCount": 4644,
+      "shapeKeyCount": 0,
+      "textureMaxSize": 2048,
+      "qualityTier": "B-普通怪物",
+      "notes": "2K贴图；Blender导入/重新导出通过；Meshopt+WebP。定位普通怪物/小型生物，不作为高精度近景Boss。",
+      "runtimeExtensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "asset_id": "3957",
+      "name": "奇幻生物 05",
+      "english_name": "Creature 05",
+      "kind": "3D生物模型（骨骼动画）",
+      "category": "怪物",
+      "sourceUrl": "https://dawn-to-dusk-games.itch.io/3d-creatures",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 422164,
+      "sha256": "ad326e69fae3243b84aec773d0af55792adae170daf9164e9ae7fe058a47d327",
+      "anims": [
+        "attack_01",
+        "attack_02",
+        "attack_03",
+        "death",
+        "idle",
+        "run"
+      ],
+      "sourcePack": "Dawn to Dusk Games Anime RPG Characters & Creatures",
+      "sourcePlatform": "itch.io",
+      "attributionRequired": false,
+      "file": "models/Creature_05.glb",
+      "boneCount": 60,
+      "meshCount": 0,
+      "triangleCount": 7716,
+      "shapeKeyCount": 0,
+      "textureMaxSize": 2048,
+      "qualityTier": "B-普通怪物",
+      "notes": "2K贴图；Blender导入/重新导出通过；Meshopt+WebP。定位普通怪物/小型生物，不作为高精度近景Boss。",
+      "runtimeExtensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "asset_id": "3958",
+      "name": "奇幻生物 06",
+      "english_name": "Creature 06",
+      "kind": "3D生物模型（骨骼动画）",
+      "category": "怪物",
+      "sourceUrl": "https://dawn-to-dusk-games.itch.io/3d-creatures",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 146308,
+      "sha256": "ffad149e3f2d721d044ee07e144287b7966ec8c70b390f1afc8733481ebef864",
+      "anims": [
+        "attack_01",
+        "death",
+        "idle",
+        "move"
+      ],
+      "sourcePack": "Dawn to Dusk Games Anime RPG Characters & Creatures",
+      "sourcePlatform": "itch.io",
+      "attributionRequired": false,
+      "file": "models/Creature_06.glb",
+      "boneCount": 9,
+      "meshCount": 0,
+      "triangleCount": 2576,
+      "shapeKeyCount": 0,
+      "textureMaxSize": 2048,
+      "qualityTier": "B-普通怪物",
+      "notes": "2K贴图；Blender导入/重新导出通过；Meshopt+WebP。定位普通怪物/小型生物，不作为高精度近景Boss。",
+      "runtimeExtensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "asset_id": "3959",
+      "name": "奇幻生物 07",
+      "english_name": "Creature 07",
+      "kind": "3D生物模型（骨骼动画）",
+      "category": "怪物",
+      "sourceUrl": "https://dawn-to-dusk-games.itch.io/3d-creatures",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 81688,
+      "sha256": "b25839375dbac85554d6ac074fc91303a07c7ee9ebc27cc672e4d09e21691e51",
+      "anims": [
+        "attack_01",
+        "idle",
+        "move"
+      ],
+      "sourcePack": "Dawn to Dusk Games Anime RPG Characters & Creatures",
+      "sourcePlatform": "itch.io",
+      "attributionRequired": false,
+      "file": "models/Creature_07.glb",
+      "boneCount": 3,
+      "meshCount": 0,
+      "triangleCount": 2567,
+      "shapeKeyCount": 0,
+      "textureMaxSize": 2048,
+      "qualityTier": "B-普通怪物",
+      "notes": "2K贴图；Blender导入/重新导出通过；Meshopt+WebP。定位普通怪物/小型生物，不作为高精度近景Boss。",
+      "runtimeExtensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    },
+    {
+      "asset_id": "3960",
+      "name": "奇幻生物 08",
+      "english_name": "Creature 08",
+      "kind": "3D生物模型（骨骼动画）",
+      "category": "怪物",
+      "sourceUrl": "https://dawn-to-dusk-games.itch.io/3d-creatures",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 107024,
+      "sha256": "e2995e2bb58fcc35b981b495b138c1193b49b78bb30d749471ac6627e78af3f9",
+      "anims": [
+        "attack_01",
+        "idle",
+        "move"
+      ],
+      "sourcePack": "Dawn to Dusk Games Anime RPG Characters & Creatures",
+      "sourcePlatform": "itch.io",
+      "attributionRequired": false,
+      "file": "models/Creature_08.glb",
+      "boneCount": 17,
+      "meshCount": 0,
+      "triangleCount": 2784,
+      "shapeKeyCount": 0,
+      "textureMaxSize": 2048,
+      "qualityTier": "B-普通怪物",
+      "notes": "2K贴图；Blender导入/重新导出通过；Meshopt+WebP。定位普通怪物/小型生物，不作为高精度近景Boss。",
+      "runtimeExtensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ]
+    }
+  ]
+}

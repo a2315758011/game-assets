@@ -1,0 +1,151 @@
+{
+  "addedPacks": [
+    "dawn-to-dusk-anime-rpg-2026",
+    "vinish-animated-dragons-2026"
+  ],
+  "assetCount": 23,
+  "assetIds": [
+    "3848",
+    "3849",
+    "3850",
+    "3851",
+    "3852",
+    "3853",
+    "3854",
+    "3855",
+    "3856",
+    "3857",
+    "3858",
+    "3859",
+    "3860",
+    "3861",
+    "3862",
+    "3863",
+    "3864",
+    "3865",
+    "3866",
+    "3867",
+    "3868",
+    "3869",
+    "3870"
+  ],
+  "registryCount": 3972,
+  "packCount": 54,
+  "files": [
+    {
+      "path": "packs/dawn-to-dusk-anime-rpg-2026/models/Anime_Female_Mage.glb",
+      "bytes": 2032464,
+      "sha256": "6bdd09bbe12456b241821333171e98da891e980f82cf2197478fe48ee32fed76"
+    },
+    {
+      "path": "packs/dawn-to-dusk-anime-rpg-2026/models/Anime_Female_Adventurer_Outfit_01.glb",
+      "bytes": 1529752,
+      "sha256": "ec64d56b558d7b6d3eb8707c04648248487fa064c4bfbf52fd58896f8616b47b"
+    },
+    {
+      "path": "packs/dawn-to-dusk-anime-rpg-2026/models/Anime_Female_Adventurer_Outfit_02.glb",
+      "bytes": 1499912,
+      "sha256": "8f6f5fd95f6ba75f7af0448609d4b3aa33ae1e3449060cf14a2c5e593dddc00a"
+    },
+    {
+      "path": "packs/dawn-to-dusk-anime-rpg-2026/models/Creature_01.glb",
+      "bytes": 185316,
+      "sha256": "5bd196c41df76f1bc351ec22b79aaf4d21de361710fd902a8580f7ab06e7a121"
+    },
+    {
+      "path": "packs/dawn-to-dusk-anime-rpg-2026/models/Creature_02.glb",
+      "bytes": 162764,
+      "sha256": "379fc642b9b780b005865dd682478e36e4857b9ba27b285838080519ef0c239d"
+    },
+    {
+      "path": "packs/dawn-to-dusk-anime-rpg-2026/models/Creature_03.glb",
+      "bytes": 54888,
+      "sha256": "607dd140e2b59e2e4b54941d7acf554d355d09915b48559cbbfa48b84a2be26e"
+    },
+    {
+      "path": "packs/dawn-to-dusk-anime-rpg-2026/models/Creature_04.glb",
+      "bytes": 132504,
+      "sha256": "24228a980ea1bde5fd03367e84f9e4eae0524ba64c0934453a85d76c20abc012"
+    },
+    {
+      "path": "packs/dawn-to-dusk-anime-rpg-2026/models/Creature_05.glb",
+      "bytes": 422164,
+      "sha256": "ad326e69fae3243b84aec773d0af55792adae170daf9164e9ae7fe058a47d327"
+    },
+    {
+      "path": "packs/dawn-to-dusk-anime-rpg-2026/models/Creature_06.glb",
+      "bytes": 146308,
+      "sha256": "ffad149e3f2d721d044ee07e144287b7966ec8c70b390f1afc8733481ebef864"
+    },
+    {
+      "path": "packs/dawn-to-dusk-anime-rpg-2026/models/Creature_07.glb",
+      "bytes": 81688,
+      "sha256": "b25839375dbac85554d6ac074fc91303a07c7ee9ebc27cc672e4d09e21691e51"
+    },
+    {
+      "path": "packs/dawn-to-dusk-anime-rpg-2026/models/Creature_08.glb",
+      "bytes": 107024,
+      "sha256": "e2995e2bb58fcc35b981b495b138c1193b49b78bb30d749471ac6627e78af3f9"
+    },
+    {
+      "path": "packs/vinish-animated-dragons-2026/models/bone-dragon.glb",
+      "bytes": 2433236,
+      "sha256": "04a923583c8bcfe6677895cda29769c148ab9ca00906843bfc861e905330210b"
+    },
+    {
+      "path": "packs/vinish-animated-dragons-2026/models/dragon-hatchling.glb",
+      "bytes": 1399576,
+      "sha256": "574ccff55f2f28b7dca1f24b8c565d70a554501541dcf2f0466b07827ae13ec4"
+    },
+    {
+      "path": "packs/vinish-animated-dragons-2026/models/eastern-dragon.glb",
+      "bytes": 1421040,
+      "sha256": "a7111a9019875cc13ecf2f76ef7779435a2b6b2927fc7b3452f27000459bbeab"
+    },
+    {
+      "path": "packs/vinish-animated-dragons-2026/models/fire-dragon.glb",
+      "bytes": 1096164,
+      "sha256": "445dd665c8b938957cdd57cfbe659e1754e1bc5a678743c8cea5f4e2188a428c"
+    },
+    {
+      "path": "packs/vinish-animated-dragons-2026/models/forest-dragon.glb",
+      "bytes": 1134560,
+      "sha256": "f0f71e4d4519382e037e6cc49a75ef13bd95f33353944e938165641a3c8e4831"
+    },
+    {
+      "path": "packs/vinish-animated-dragons-2026/models/ice-dragon.glb",
+      "bytes": 1066940,
+      "sha256": "cf46c5b28048e362690390a2618257a6ad723d4f6bd250a87b5b1d33f25b844a"
+    },
+    {
+      "path": "packs/vinish-animated-dragons-2026/models/saddled-drake.glb",
+      "bytes": 1229640,
+      "sha256": "2609b77cfe83a28225c7252a073c10073188458782cbe0a735a1d44bb0a8733e"
+    },
+    {
+      "path": "packs/vinish-animated-dragons-2026/models/sea-dragon.glb",
+      "bytes": 917400,
+      "sha256": "f47427a830ae0f12065bc00a54695ead8bb5f8ae054d51cc8f5193f6a548e24a"
+    },
+    {
+      "path": "packs/vinish-animated-dragons-2026/models/shadow-dragon.glb",
+      "bytes": 1269480,
+      "sha256": "3da849f04aea622e050a3852e8786c01d920763cc019adec29c99d233ad6343c"
+    },
+    {
+      "path": "packs/vinish-animated-dragons-2026/models/sleeping-dragon.glb",
+      "bytes": 1820940,
+      "sha256": "b1e668c0358f70903fa6ab9a52f2ea617777d831269704eb1c6f1b62f5c9efd5"
+    },
+    {
+      "path": "packs/vinish-animated-dragons-2026/models/three-headed-hydra.glb",
+      "bytes": 1450992,
+      "sha256": "abcb978ce697981a8af45f71b0f821fa0e932489a4465524ca73b736b1a95e51"
+    },
+    {
+      "path": "packs/vinish-animated-dragons-2026/models/wyvern.glb",
+      "bytes": 1072024,
+      "sha256": "1b84d6e86a23789e839836d482521639f3cd6da7ea1154f59261d024c11799ce"
+    }
+  ]
+}

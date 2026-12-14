@@ -1,6 +1,6 @@
 {
   "说明": "素材编号总表：编号一旦分配永不复用、永不改号，新素材追加最大号；游戏侧按编号或 asset_id 取件。",
-  "count": 3949,
+  "count": 3972,
   "items": [
     {
       "asset_id": "001",
@@ -27034,6 +27034,190 @@
       "kind": "3D恐怖怪物角色（含骨骼动画）",
       "category": "动物·生物",
       "subcategory": "恐怖怪物"
+    },
+    {
+      "asset_id": "3950",
+      "name": "二次元女法师",
+      "pack": "Dawn to Dusk Games · 二次元 RPG 角色与奇幻生物（11件）",
+      "pack_dir": "dawn-to-dusk-anime-rpg-2026",
+      "file": "packs/dawn-to-dusk-anime-rpg-2026/models/Anime_Female_Mage.glb",
+      "kind": "3D角色模型（骨骼动画+形态键）"
+    },
+    {
+      "asset_id": "3951",
+      "name": "二次元女冒险者（服装A）",
+      "pack": "Dawn to Dusk Games · 二次元 RPG 角色与奇幻生物（11件）",
+      "pack_dir": "dawn-to-dusk-anime-rpg-2026",
+      "file": "packs/dawn-to-dusk-anime-rpg-2026/models/Anime_Female_Adventurer_Outfit_01.glb",
+      "kind": "3D角色模型（骨骼动画+形态键）"
+    },
+    {
+      "asset_id": "3952",
+      "name": "二次元女冒险者（服装B）",
+      "pack": "Dawn to Dusk Games · 二次元 RPG 角色与奇幻生物（11件）",
+      "pack_dir": "dawn-to-dusk-anime-rpg-2026",
+      "file": "packs/dawn-to-dusk-anime-rpg-2026/models/Anime_Female_Adventurer_Outfit_02.glb",
+      "kind": "3D角色模型（骨骼动画+形态键）"
+    },
+    {
+      "asset_id": "3953",
+      "name": "奇幻生物 01",
+      "pack": "Dawn to Dusk Games · 二次元 RPG 角色与奇幻生物（11件）",
+      "pack_dir": "dawn-to-dusk-anime-rpg-2026",
+      "file": "packs/dawn-to-dusk-anime-rpg-2026/models/Creature_01.glb",
+      "kind": "3D生物模型（骨骼动画）"
+    },
+    {
+      "asset_id": "3954",
+      "name": "奇幻生物 02",
+      "pack": "Dawn to Dusk Games · 二次元 RPG 角色与奇幻生物（11件）",
+      "pack_dir": "dawn-to-dusk-anime-rpg-2026",
+      "file": "packs/dawn-to-dusk-anime-rpg-2026/models/Creature_02.glb",
+      "kind": "3D生物模型（骨骼动画）"
+    },
+    {
+      "asset_id": "3955",
+      "name": "奇幻生物 03",
+      "pack": "Dawn to Dusk Games · 二次元 RPG 角色与奇幻生物（11件）",
+      "pack_dir": "dawn-to-dusk-anime-rpg-2026",
+      "file": "packs/dawn-to-dusk-anime-rpg-2026/models/Creature_03.glb",
+      "kind": "3D生物模型（骨骼动画）"
+    },
+    {
+      "asset_id": "3956",
+      "name": "奇幻生物 04",
+      "pack": "Dawn to Dusk Games · 二次元 RPG 角色与奇幻生物（11件）",
+      "pack_dir": "dawn-to-dusk-anime-rpg-2026",
+      "file": "packs/dawn-to-dusk-anime-rpg-2026/models/Creature_04.glb",
+      "kind": "3D生物模型（骨骼动画）"
+    },
+    {
+      "asset_id": "3957",
+      "name": "奇幻生物 05",
+      "pack": "Dawn to Dusk Games · 二次元 RPG 角色与奇幻生物（11件）",
+      "pack_dir": "dawn-to-dusk-anime-rpg-2026",
+      "file": "packs/dawn-to-dusk-anime-rpg-2026/models/Creature_05.glb",
+      "kind": "3D生物模型（骨骼动画）"
+    },
+    {
+      "asset_id": "3958",
+      "name": "奇幻生物 06",
+      "pack": "Dawn to Dusk Games · 二次元 RPG 角色与奇幻生物（11件）",
+      "pack_dir": "dawn-to-dusk-anime-rpg-2026",
+      "file": "packs/dawn-to-dusk-anime-rpg-2026/models/Creature_06.glb",
+      "kind": "3D生物模型（骨骼动画）"
+    },
+    {
+      "asset_id": "3959",
+      "name": "奇幻生物 07",
+      "pack": "Dawn to Dusk Games · 二次元 RPG 角色与奇幻生物（11件）",
+      "pack_dir": "dawn-to-dusk-anime-rpg-2026",
+      "file": "packs/dawn-to-dusk-anime-rpg-2026/models/Creature_07.glb",
+      "kind": "3D生物模型（骨骼动画）"
+    },
+    {
+      "asset_id": "3960",
+      "name": "奇幻生物 08",
+      "pack": "Dawn to Dusk Games · 二次元 RPG 角色与奇幻生物（11件）",
+      "pack_dir": "dawn-to-dusk-anime-rpg-2026",
+      "file": "packs/dawn-to-dusk-anime-rpg-2026/models/Creature_08.glb",
+      "kind": "3D生物模型（骨骼动画）"
+    },
+    {
+      "asset_id": "3961",
+      "name": "骨龙",
+      "pack": "Vinish.dev · 12款骨骼动画龙类（CC BY 4.0）",
+      "pack_dir": "vinish-animated-dragons-2026",
+      "file": "packs/vinish-animated-dragons-2026/models/bone-dragon.glb",
+      "kind": "3D龙类模型（骨骼动画+PBR）"
+    },
+    {
+      "asset_id": "3962",
+      "name": "幼龙",
+      "pack": "Vinish.dev · 12款骨骼动画龙类（CC BY 4.0）",
+      "pack_dir": "vinish-animated-dragons-2026",
+      "file": "packs/vinish-animated-dragons-2026/models/dragon-hatchling.glb",
+      "kind": "3D龙类模型（骨骼动画+PBR）"
+    },
+    {
+      "asset_id": "3963",
+      "name": "东方龙",
+      "pack": "Vinish.dev · 12款骨骼动画龙类（CC BY 4.0）",
+      "pack_dir": "vinish-animated-dragons-2026",
+      "file": "packs/vinish-animated-dragons-2026/models/eastern-dragon.glb",
+      "kind": "3D龙类模型（骨骼动画+PBR）"
+    },
+    {
+      "asset_id": "3964",
+      "name": "火龙",
+      "pack": "Vinish.dev · 12款骨骼动画龙类（CC BY 4.0）",
+      "pack_dir": "vinish-animated-dragons-2026",
+      "file": "packs/vinish-animated-dragons-2026/models/fire-dragon.glb",
+      "kind": "3D龙类模型（骨骼动画+PBR）"
+    },
+    {
+      "asset_id": "3965",
+      "name": "森林龙",
+      "pack": "Vinish.dev · 12款骨骼动画龙类（CC BY 4.0）",
+      "pack_dir": "vinish-animated-dragons-2026",
+      "file": "packs/vinish-animated-dragons-2026/models/forest-dragon.glb",
+      "kind": "3D龙类模型（骨骼动画+PBR）"
+    },
+    {
+      "asset_id": "3966",
+      "name": "冰龙",
+      "pack": "Vinish.dev · 12款骨骼动画龙类（CC BY 4.0）",
+      "pack_dir": "vinish-animated-dragons-2026",
+      "file": "packs/vinish-animated-dragons-2026/models/ice-dragon.glb",
+      "kind": "3D龙类模型（骨骼动画+PBR）"
+    },
+    {
+      "asset_id": "3967",
+      "name": "鞍乘飞龙",
+      "pack": "Vinish.dev · 12款骨骼动画龙类（CC BY 4.0）",
+      "pack_dir": "vinish-animated-dragons-2026",
+      "file": "packs/vinish-animated-dragons-2026/models/saddled-drake.glb",
+      "kind": "3D龙类模型（骨骼动画+PBR）"
+    },
+    {
+      "asset_id": "3968",
+      "name": "海龙",
+      "pack": "Vinish.dev · 12款骨骼动画龙类（CC BY 4.0）",
+      "pack_dir": "vinish-animated-dragons-2026",
+      "file": "packs/vinish-animated-dragons-2026/models/sea-dragon.glb",
+      "kind": "3D龙类模型（骨骼动画+PBR）"
+    },
+    {
+      "asset_id": "3969",
+      "name": "暗影龙",
+      "pack": "Vinish.dev · 12款骨骼动画龙类（CC BY 4.0）",
+      "pack_dir": "vinish-animated-dragons-2026",
+      "file": "packs/vinish-animated-dragons-2026/models/shadow-dragon.glb",
+      "kind": "3D龙类模型（骨骼动画+PBR）"
+    },
+    {
+      "asset_id": "3970",
+      "name": "沉睡巨龙",
+      "pack": "Vinish.dev · 12款骨骼动画龙类（CC BY 4.0）",
+      "pack_dir": "vinish-animated-dragons-2026",
+      "file": "packs/vinish-animated-dragons-2026/models/sleeping-dragon.glb",
+      "kind": "3D龙类模型（骨骼动画+PBR）"
+    },
+    {
+      "asset_id": "3971",
+      "name": "三头海德拉",
+      "pack": "Vinish.dev · 12款骨骼动画龙类（CC BY 4.0）",
+      "pack_dir": "vinish-animated-dragons-2026",
+      "file": "packs/vinish-animated-dragons-2026/models/three-headed-hydra.glb",
+      "kind": "3D龙类模型（骨骼动画+PBR）"
+    },
+    {
+      "asset_id": "3972",
+      "name": "双足飞龙",
+      "pack": "Vinish.dev · 12款骨骼动画龙类（CC BY 4.0）",
+      "pack_dir": "vinish-animated-dragons-2026",
+      "file": "packs/vinish-animated-dragons-2026/models/wyvern.glb",
+      "kind": "3D龙类模型（骨骼动画+PBR）"
     }
   ]
 }
