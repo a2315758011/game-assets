@@ -129,7 +129,7 @@ textures/                散装贴图
 
 
 ## 高品质二次元角色候选
-- [高品质二次元角色候选与 Cocos 渲染技术路线（10 项外部候选/技术参考；未购买或下载）](packs/recommendations/anime-character-quality-picks-2026-12.json)
+- [高品质二次元角色候选与 Cocos 渲染技术路线（13 项外部候选/技术参考；未购买或下载）](packs/recommendations/anime-character-quality-picks-2026-12.json)
 
 ## 素材博物馆
 3D 展馆入口在大厅：`games/asset-museum`（jmqxgp.5yu.fun），展品数据取自本仓库；支持本仓库 GLB 与经过许可核验的外部 CC0 GLB 直链。
