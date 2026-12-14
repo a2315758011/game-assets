@@ -1,0 +1,103 @@
+{
+  "schema": "game-assets-animation-qa/v1",
+  "createdAt": "2026-12-14",
+  "scope": "Central warehouse animation imports and local-only Rokoko evaluation",
+  "runtime": {
+    "engine": "Three.js r160",
+    "loader": "Repository asset-museum GLTFLoader",
+    "playback": "THREE.AnimationMixer",
+    "assertions": [
+      "GLB parses successfully",
+      "expected skeleton bone count",
+      "all animation tracks bind to scene nodes",
+      "pose changes after advancing the mixer"
+    ]
+  },
+  "publicWarehouse": {
+    "totalUniqueClipTests": 127,
+    "passed": 127,
+    "failed": 0,
+    "packs": [
+      {
+        "id": "kinemiq-free-game-animations-35",
+        "clipTests": 35,
+        "passed": 35,
+        "failed": 0,
+        "skeletonBones": 66,
+        "tracksPerClip": 67,
+        "playbackTarget": "KinemIQ_Mannequin.glb",
+        "deduplication": "35 clips are format mirrors of existing Quaternius UAL1/UAL2 content; add zero new unique action names."
+      },
+      {
+        "id": "polyyai-3d-zombies-animations",
+        "clipTests": 80,
+        "passed": 80,
+        "failed": 0,
+        "characters": 16,
+        "skeletonBones": 52,
+        "clipsPerCharacter": 5,
+        "uniqueActionTypes": 5,
+        "looping": [
+          "Zombie Idle",
+          "Zombie Shamble",
+          "Zombie Drag",
+          "Zombie Reach"
+        ],
+        "oneShot": [
+          "Zombie Attack"
+        ]
+      },
+      {
+        "id": "evonx-free-3d-animations-12",
+        "clipTests": 12,
+        "passed": 12,
+        "failed": 0,
+        "skeletonBones": 24,
+        "clips": 12,
+        "type": "procedural keyframed animation, not motion capture"
+      }
+    ],
+    "evonxBundle": {
+      "clipTests": 12,
+      "passed": 12,
+      "failed": 0,
+      "skeletonBones": 24
+    }
+  },
+  "localOnlyEvaluation": {
+    "id": "rokoko-motion-library-35-local",
+    "status": "downloaded_retargeted_runtime_verified_local_only",
+    "sourceFbx": 35,
+    "previewGlbBundles": 5,
+    "clipTests": 35,
+    "passed": 35,
+    "failed": 0,
+    "sourceSkeletonBones": 23,
+    "targetSkeletonBones": 23,
+    "mappedBones": 19,
+    "sourceImportFps": 120,
+    "exportFps": 30,
+    "trackBindingsPerClip": "69/69",
+    "publicRepositoryUpload": "withheld",
+    "reason": "Rokoko commercial-use permission is stated, but explicit permission to redistribute standalone motion files through this public repository has not been confirmed."
+  },
+  "aggregate": {
+    "publicWarehouseClipTests": 127,
+    "localOnlyClipTests": 35,
+    "uniqueRuntimeClipTests": 162,
+    "passed": 162,
+    "failed": 0,
+    "additionalEvonxBundlePlaybackTests": 12
+  },
+  "notVerified": [
+    "Browser WebGL visual/screenshot acceptance in the live asset museum",
+    "Cocos engine import and runtime acceptance",
+    "Rokoko public redistribution rights"
+  ],
+  "localEvidence": {
+    "kinemiqAndPolyyScript": "C:/Users/ide0007/Desktop/deliverable/_assistant-temp/museum-node-qa/full-clip-audit.mjs",
+    "evonxScript": "C:/Users/ide0007/Desktop/deliverable/_assistant-temp/museum-node-qa/evonx-qa.mjs",
+    "rokokoScript": "C:/Users/ide0007/Desktop/deliverable/_assistant-temp/museum-node-qa/rokoko-all-clips.mjs",
+    "rokokoPrivateManifest": "C:/Users/ide0007/Desktop/deliverable/_private-assets/rokoko-motion-library-35/manifest.local.json"
+  }
+}
