@@ -83,6 +83,10 @@ textures/                散装贴图
 | packs/gobkit-insect002-pack | 30 只昆虫怪物，每只至少 19 段动作；GolofaBeetle 实际解析到 27 段，24 骨骼 | CC0 1.0 | Gobkit Free Insect Pack Vol.2 |
 | packs/gobkit-human006-pack | 8 名兽人角色，每只 7 段动作（攻击/死亡/受击/待机/特殊/跑/走），13 骨骼 | CC0 1.0 | Gobkit Free Character Pack Vol.6 |
 
+| packs/gobkit-human003-pack | 8 名奇幻军队角色（弓箭手、步兵、重装战士、国王、骑士队长、民兵、女祭司、斥候），每只 7 段战斗动画，13 骨骼 | CC0 1.0 | Gobkit Free Character Pack Vol.3 |
+| packs/gobkit-human010-pack | 8 名血铁军团敌人（重装巨兵、戟兵、盾卫、兽人蛮兵、火焰术士等），每只 7 段战斗动画，13 骨骼 | CC0 1.0 | Gobkit Free Character Pack Vol.10 |
+| packs/gobkit-human011-pack | 8 名恐怖怪物（夜巫、幽灵、缝合巨怪、木乃伊、吸血鬼女伯爵、狼人队长等），每只 7 段战斗动画，13 骨骼 | CC0 1.0 | Gobkit Free Character Pack Vol.11 |
+
 ## 3D VFX 特效
 | 目录 | 内容 | 许可 | 来源 |
 |------|------|------|------|

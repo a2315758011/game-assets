@@ -1,6 +1,6 @@
 {
   "说明": "素材编号总表：编号一旦分配永不复用、永不改号，新素材追加最大号；游戏侧按编号或 asset_id 取件。",
-  "count": 3925,
+  "count": 3949,
   "items": [
     {
       "asset_id": "001",
@@ -26794,6 +26794,246 @@
       "pack_dir": "gobkit-human006-pack",
       "file": "packs/gobkit-human006-pack/models/OrcWarShaman.glb",
       "kind": "3D兽人角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3926",
+      "name": "弓箭手",
+      "pack": "Gobkit 奇幻军队",
+      "pack_dir": "gobkit-human003-pack",
+      "file": "packs/gobkit-human003-pack/models/Archer.glb",
+      "kind": "3D奇幻战斗角色（含骨骼动画）",
+      "category": "人物",
+      "subcategory": "奇幻军队"
+    },
+    {
+      "asset_id": "3927",
+      "name": "步兵",
+      "pack": "Gobkit 奇幻军队",
+      "pack_dir": "gobkit-human003-pack",
+      "file": "packs/gobkit-human003-pack/models/Footman.glb",
+      "kind": "3D奇幻战斗角色（含骨骼动画）",
+      "category": "人物",
+      "subcategory": "奇幻军队"
+    },
+    {
+      "asset_id": "3928",
+      "name": "重装战士",
+      "pack": "Gobkit 奇幻军队",
+      "pack_dir": "gobkit-human003-pack",
+      "file": "packs/gobkit-human003-pack/models/HeavyWarrior.glb",
+      "kind": "3D奇幻战斗角色（含骨骼动画）",
+      "category": "人物",
+      "subcategory": "奇幻军队"
+    },
+    {
+      "asset_id": "3929",
+      "name": "国王",
+      "pack": "Gobkit 奇幻军队",
+      "pack_dir": "gobkit-human003-pack",
+      "file": "packs/gobkit-human003-pack/models/King.glb",
+      "kind": "3D奇幻战斗角色（含骨骼动画）",
+      "category": "人物",
+      "subcategory": "奇幻军队"
+    },
+    {
+      "asset_id": "3930",
+      "name": "骑士队长",
+      "pack": "Gobkit 奇幻军队",
+      "pack_dir": "gobkit-human003-pack",
+      "file": "packs/gobkit-human003-pack/models/KnightCaptain.glb",
+      "kind": "3D奇幻战斗角色（含骨骼动画）",
+      "category": "人物",
+      "subcategory": "奇幻军队"
+    },
+    {
+      "asset_id": "3931",
+      "name": "民兵",
+      "pack": "Gobkit 奇幻军队",
+      "pack_dir": "gobkit-human003-pack",
+      "file": "packs/gobkit-human003-pack/models/PeasantMilitia.glb",
+      "kind": "3D奇幻战斗角色（含骨骼动画）",
+      "category": "人物",
+      "subcategory": "奇幻军队"
+    },
+    {
+      "asset_id": "3932",
+      "name": "女祭司",
+      "pack": "Gobkit 奇幻军队",
+      "pack_dir": "gobkit-human003-pack",
+      "file": "packs/gobkit-human003-pack/models/Priestess.glb",
+      "kind": "3D奇幻战斗角色（含骨骼动画）",
+      "category": "人物",
+      "subcategory": "奇幻军队"
+    },
+    {
+      "asset_id": "3933",
+      "name": "斥候",
+      "pack": "Gobkit 奇幻军队",
+      "pack_dir": "gobkit-human003-pack",
+      "file": "packs/gobkit-human003-pack/models/Scout.glb",
+      "kind": "3D奇幻战斗角色（含骨骼动画）",
+      "category": "人物",
+      "subcategory": "奇幻军队"
+    },
+    {
+      "asset_id": "3934",
+      "name": "血铁步兵",
+      "pack": "Gobkit 血铁军团",
+      "pack_dir": "gobkit-human010-pack",
+      "file": "packs/gobkit-human010-pack/models/BloodironGrunt.glb",
+      "kind": "3D魔化敌军角色（含骨骼动画）",
+      "category": "动物·生物",
+      "subcategory": "魔化军团"
+    },
+    {
+      "asset_id": "3935",
+      "name": "血铁戟兵",
+      "pack": "Gobkit 血铁军团",
+      "pack_dir": "gobkit-human010-pack",
+      "file": "packs/gobkit-human010-pack/models/BloodironHalberdier.glb",
+      "kind": "3D魔化敌军角色（含骨骼动画）",
+      "category": "动物·生物",
+      "subcategory": "魔化军团"
+    },
+    {
+      "asset_id": "3936",
+      "name": "血铁重装巨兵",
+      "pack": "Gobkit 血铁军团",
+      "pack_dir": "gobkit-human010-pack",
+      "file": "packs/gobkit-human010-pack/models/BloodironJuggernaut.glb",
+      "kind": "3D魔化敌军角色（含骨骼动画）",
+      "category": "动物·生物",
+      "subcategory": "魔化军团"
+    },
+    {
+      "asset_id": "3937",
+      "name": "血铁骑士",
+      "pack": "Gobkit 血铁军团",
+      "pack_dir": "gobkit-human010-pack",
+      "file": "packs/gobkit-human010-pack/models/BloodironKnight.glb",
+      "kind": "3D魔化敌军角色（含骨骼动画）",
+      "category": "动物·生物",
+      "subcategory": "魔化军团"
+    },
+    {
+      "asset_id": "3938",
+      "name": "血铁盾墙卫士",
+      "pack": "Gobkit 血铁军团",
+      "pack_dir": "gobkit-human010-pack",
+      "file": "packs/gobkit-human010-pack/models/BloodironShieldwall.glb",
+      "kind": "3D魔化敌军角色（含骨骼动画）",
+      "category": "动物·生物",
+      "subcategory": "魔化军团"
+    },
+    {
+      "asset_id": "3939",
+      "name": "血铁铁匠",
+      "pack": "Gobkit 血铁军团",
+      "pack_dir": "gobkit-human010-pack",
+      "file": "packs/gobkit-human010-pack/models/BloodironSmith.glb",
+      "kind": "3D魔化敌军角色（含骨骼动画）",
+      "category": "动物·生物",
+      "subcategory": "魔化军团"
+    },
+    {
+      "asset_id": "3940",
+      "name": "锁链兽人蛮兵",
+      "pack": "Gobkit 血铁军团",
+      "pack_dir": "gobkit-human010-pack",
+      "file": "packs/gobkit-human010-pack/models/OrcChainBrute.glb",
+      "kind": "3D魔化敌军角色（含骨骼动画）",
+      "category": "动物·生物",
+      "subcategory": "魔化军团"
+    },
+    {
+      "asset_id": "3941",
+      "name": "兽人火焰术士",
+      "pack": "Gobkit 血铁军团",
+      "pack_dir": "gobkit-human010-pack",
+      "file": "packs/gobkit-human010-pack/models/OrcPyromancer.glb",
+      "kind": "3D魔化敌军角色（含骨骼动画）",
+      "category": "动物·生物",
+      "subcategory": "魔化军团"
+    },
+    {
+      "asset_id": "3942",
+      "name": "屠夫",
+      "pack": "Gobkit 恐怖怪物",
+      "pack_dir": "gobkit-human011-pack",
+      "file": "packs/gobkit-human011-pack/models/CleaverButcher.glb",
+      "kind": "3D恐怖怪物角色（含骨骼动画）",
+      "category": "动物·生物",
+      "subcategory": "恐怖怪物"
+    },
+    {
+      "asset_id": "3943",
+      "name": "夜巫",
+      "pack": "Gobkit 恐怖怪物",
+      "pack_dir": "gobkit-human011-pack",
+      "file": "packs/gobkit-human011-pack/models/NightWitch.glb",
+      "kind": "3D恐怖怪物角色（含骨骼动画）",
+      "category": "动物·生物",
+      "subcategory": "恐怖怪物"
+    },
+    {
+      "asset_id": "3944",
+      "name": "南瓜稻草人",
+      "pack": "Gobkit 恐怖怪物",
+      "pack_dir": "gobkit-human011-pack",
+      "file": "packs/gobkit-human011-pack/models/PumpkinScarecrow.glb",
+      "kind": "3D恐怖怪物角色（含骨骼动画）",
+      "category": "动物·生物",
+      "subcategory": "恐怖怪物"
+    },
+    {
+      "asset_id": "3945",
+      "name": "白布幽灵",
+      "pack": "Gobkit 恐怖怪物",
+      "pack_dir": "gobkit-human011-pack",
+      "file": "packs/gobkit-human011-pack/models/SheetGhost.glb",
+      "kind": "3D恐怖怪物角色（含骨骼动画）",
+      "category": "动物·生物",
+      "subcategory": "恐怖怪物"
+    },
+    {
+      "asset_id": "3946",
+      "name": "缝合巨怪",
+      "pack": "Gobkit 恐怖怪物",
+      "pack_dir": "gobkit-human011-pack",
+      "file": "packs/gobkit-human011-pack/models/StitchedBrute.glb",
+      "kind": "3D恐怖怪物角色（含骨骼动画）",
+      "category": "动物·生物",
+      "subcategory": "恐怖怪物"
+    },
+    {
+      "asset_id": "3947",
+      "name": "古墓木乃伊",
+      "pack": "Gobkit 恐怖怪物",
+      "pack_dir": "gobkit-human011-pack",
+      "file": "packs/gobkit-human011-pack/models/TombMummy.glb",
+      "kind": "3D恐怖怪物角色（含骨骼动画）",
+      "category": "动物·生物",
+      "subcategory": "恐怖怪物"
+    },
+    {
+      "asset_id": "3948",
+      "name": "吸血鬼女伯爵",
+      "pack": "Gobkit 恐怖怪物",
+      "pack_dir": "gobkit-human011-pack",
+      "file": "packs/gobkit-human011-pack/models/VampireCountess.glb",
+      "kind": "3D恐怖怪物角色（含骨骼动画）",
+      "category": "动物·生物",
+      "subcategory": "恐怖怪物"
+    },
+    {
+      "asset_id": "3949",
+      "name": "狼人队长",
+      "pack": "Gobkit 恐怖怪物",
+      "pack_dir": "gobkit-human011-pack",
+      "file": "packs/gobkit-human011-pack/models/WerewolfCaptain.glb",
+      "kind": "3D恐怖怪物角色（含骨骼动画）",
+      "category": "动物·生物",
+      "subcategory": "恐怖怪物"
     }
   ]
 }

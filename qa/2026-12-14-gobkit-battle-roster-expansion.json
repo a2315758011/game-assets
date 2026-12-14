@@ -1,0 +1,126 @@
+{
+  "task": "GOBKIT-BATTLE-ROSTER-EXPANSION-002",
+  "date": "2026-12-14",
+  "source": {
+    "name": "Gobkit",
+    "api": "https://gobkit.com/api/free",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "status": "threejs_verified_pending_repository_import",
+  "summary": {
+    "packCount": 3,
+    "modelCount": 24,
+    "animationInstances": 168,
+    "uniqueGlbSha256": 24,
+    "totalGlbBytes": 10147380,
+    "registryIdRange": "3926-3949",
+    "registryCountAfterImport": 3949,
+    "packCountAfterImport": 52,
+    "boneCounts": {
+      "13": 24
+    },
+    "meshCounts": {
+      "1": 24
+    },
+    "embeddedTextures": 24
+  },
+  "packs": [
+    {
+      "id": "gobkit-human003-pack",
+      "name": "Gobkit 奇幻军队",
+      "models": 8,
+      "animationInstances": 56,
+      "uniqueAnimationTypes": 7,
+      "category": "人物",
+      "subcategory": "奇幻军队",
+      "glbBytes": 3427780,
+      "bones": [
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "zip": {
+        "file": "gobkit-human003-pack.zip",
+        "size": 935714,
+        "sha256": "fa754b83eb34b9f9d8ba844e8b8cd9e235530d98909bb3906a6958c9eb346ea2"
+      }
+    },
+    {
+      "id": "gobkit-human010-pack",
+      "name": "Gobkit 血铁军团",
+      "models": 8,
+      "animationInstances": 56,
+      "uniqueAnimationTypes": 7,
+      "category": "动物·生物",
+      "subcategory": "魔化军团",
+      "glbBytes": 3146460,
+      "bones": [
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "zip": {
+        "file": "gobkit-human010-pack.zip",
+        "size": 961891,
+        "sha256": "860dfff518746e1ea7f2bcbd451b865d839910af7e9faaeca1e861aee9684b0b"
+      }
+    },
+    {
+      "id": "gobkit-human011-pack",
+      "name": "Gobkit 恐怖怪物",
+      "models": 8,
+      "animationInstances": 56,
+      "uniqueAnimationTypes": 7,
+      "category": "动物·生物",
+      "subcategory": "恐怖怪物",
+      "glbBytes": 3573140,
+      "bones": [
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "zip": {
+        "file": "gobkit-human011-pack.zip",
+        "size": 1015781,
+        "sha256": "bde5256d3c7875ebac4909dad0e938bc0f5bf4f594541291be5ca46ad63a1fac"
+      }
+    }
+  ],
+  "verification": {
+    "zipDownloaded": 3,
+    "glbFilesParsed": 24,
+    "glbFilesExpected": 24,
+    "allGlbFilesHaveMeshAndSkin": true,
+    "uniqueHashes": 24,
+    "animationClipsParsed": 168,
+    "threeJsMixerPlayback": {
+      "models": 24,
+      "clips": 168,
+      "passed": 168,
+      "failed": 0
+    },
+    "repositoryUpload": "pending",
+    "remoteHeadRequests": "pending",
+    "museumClassification": "pending",
+    "cocosCreatorImport": {
+      "status": "not_tested",
+      "reason": "待本批次正式入库后统一进行编辑器导入验收。"
+    }
+  }
+}
