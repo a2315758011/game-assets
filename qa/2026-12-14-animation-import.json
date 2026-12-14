@@ -140,5 +140,17 @@
         "35 FBX entries extracted from original ZIP archives match per-item byte size and SHA-256"
       ]
     }
+  },
+  "museumIntegration": {
+    "source": "a2315758011/game-worlds/games/asset-museum/index.html",
+    "inlineModuleSyntax": "passed (Node --check, 27,273 bytes)",
+    "pinnedAssetCommit": "5cce6f3f129c9719ec06c742ecf54f10c8e79c39",
+    "pinnedPackIndexEntries": 45,
+    "requiredPacksPresent": [
+      "kinemiq-free-game-animations-35",
+      "polyyai-3d-zombies-pack",
+      "evonx-free-3d-animations-12"
+    ],
+    "liveBrowserWebGLVisualAcceptance": "not completed; local browser bridge unavailable"
   }
 }
