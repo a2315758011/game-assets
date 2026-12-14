@@ -167,6 +167,19 @@
           "packCount": 49
         }
       ]
+    },
+    "museumClassification": {
+      "status": "verified_from_live_manifests",
+      "category": "动物·生物",
+      "subcategories": {
+        "gobkit-dino-pack": "恐龙",
+        "gobkit-insect001-pack": "昆虫",
+        "gobkit-insect002-pack": "昆虫",
+        "gobkit-human006-pack": "兽人"
+      },
+      "models": 78,
+      "allItemsClassified": true,
+      "allManifestRequestsHttp200": true
     }
   }
 }
