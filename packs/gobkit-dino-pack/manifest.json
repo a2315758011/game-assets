@@ -1,0 +1,425 @@
+{
+  "name": "Gobkit 恐龙怪物（10角色·40动作实例）",
+  "id": "gobkit-dino-pack",
+  "source": "Gobkit",
+  "officialPage": "https://gobkit.com/freebies",
+  "downloadPage": "https://gobkit.com/freebies/dino/gobkit-dino-pack.zip",
+  "sourceArchive": {
+    "file": "gobkit-dino-pack.zip",
+    "size": 815031,
+    "sha256": "b950716a36d27b10f0b1b1bb2c79251b4e406e1d230d7e73bda39a8c64156253"
+  },
+  "license": "CC0 1.0 Universal",
+  "licenseDetails": "CC0 1.0 (public domain) — free for any use, commercial or personal, no attribution required.",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fps": 24,
+  "skeleton": "16-bone rig",
+  "characterCount": 10,
+  "animationTypes": [
+    "idle",
+    "attack",
+    "dead",
+    "walk"
+  ],
+  "animationInstances": 40,
+  "uniqueAnimationTypes": 4,
+  "loopingAnimations": [
+    "idle",
+    "attack",
+    "walk"
+  ],
+  "oneShotAnimations": [
+    "dead"
+  ],
+  "unclassifiedAnimations": [],
+  "playback": "Each GLB contains separately named glTF animation clips; museum playback uses the embedded clips directly. Loop classification follows the source API; unclassified clips default to one-shot.",
+  "tags": [
+    "怪物",
+    "恐龙",
+    "CC0",
+    "GLB",
+    "骨骼动画"
+  ],
+  "items": [
+    {
+      "asset_id": "3848",
+      "name": "甲龙",
+      "english_name": "Ankylosaurus",
+      "kind": "3D恐龙怪物角色（含骨骼动画）",
+      "category": "恐龙怪物",
+      "sourceUrl": "https://gobkit.com/freebies",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 159888,
+      "anims": [
+        "idle",
+        "attack",
+        "dead",
+        "walk"
+      ],
+      "sourcePack": "Gobkit Free Dinosaur Pack",
+      "sourcePlatform": "gobkit.com",
+      "attributionRequired": false,
+      "file": "models/Ankylosaurus.glb",
+      "sha256": "79ef29e543eee712b516b6b1d78af5f706f95b1a2e21e5d00d7903f2d7443504",
+      "fps": 24,
+      "skeleton": "16-bone rig",
+      "boneCount": 16,
+      "meshCount": 1,
+      "triangleCount": 624,
+      "animationInstances": 4,
+      "uniqueAnimationTypes": 4,
+      "loopingAnims": [
+        "idle",
+        "attack",
+        "walk"
+      ],
+      "oneShotAnims": [
+        "dead"
+      ],
+      "unclassifiedAnims": []
+    },
+    {
+      "asset_id": "3849",
+      "name": "食肉牛龙",
+      "english_name": "Carnotaurus",
+      "kind": "3D恐龙怪物角色（含骨骼动画）",
+      "category": "恐龙怪物",
+      "sourceUrl": "https://gobkit.com/freebies",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 161492,
+      "anims": [
+        "idle",
+        "attack",
+        "dead",
+        "walk"
+      ],
+      "sourcePack": "Gobkit Free Dinosaur Pack",
+      "sourcePlatform": "gobkit.com",
+      "attributionRequired": false,
+      "file": "models/Carnotaurus.glb",
+      "sha256": "df1473fa765e50b13f862a705abba98112b6afb2b25531eb117b7bd4dccc210c",
+      "fps": 24,
+      "skeleton": "16-bone rig",
+      "boneCount": 16,
+      "meshCount": 1,
+      "triangleCount": 656,
+      "animationInstances": 4,
+      "uniqueAnimationTypes": 4,
+      "loopingAnims": [
+        "idle",
+        "attack",
+        "walk"
+      ],
+      "oneShotAnims": [
+        "dead"
+      ],
+      "unclassifiedAnims": []
+    },
+    {
+      "asset_id": "3850",
+      "name": "偷蛋龙",
+      "english_name": "Oviraptor",
+      "kind": "3D恐龙怪物角色（含骨骼动画）",
+      "category": "恐龙怪物",
+      "sourceUrl": "https://gobkit.com/freebies",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 187240,
+      "anims": [
+        "idle",
+        "attack",
+        "dead",
+        "walk"
+      ],
+      "sourcePack": "Gobkit Free Dinosaur Pack",
+      "sourcePlatform": "gobkit.com",
+      "attributionRequired": false,
+      "file": "models/Oviraptor.glb",
+      "sha256": "cd7ee0415ea1d67a71b08a5e289842210a71708dae17e55341ac34e1ef27ea42",
+      "fps": 24,
+      "skeleton": "16-bone rig",
+      "boneCount": 16,
+      "meshCount": 1,
+      "triangleCount": 1058,
+      "animationInstances": 4,
+      "uniqueAnimationTypes": 4,
+      "loopingAnims": [
+        "idle",
+        "attack",
+        "walk"
+      ],
+      "oneShotAnims": [
+        "dead"
+      ],
+      "unclassifiedAnims": []
+    },
+    {
+      "asset_id": "3851",
+      "name": "厚头龙",
+      "english_name": "Pachycephalosaurus",
+      "kind": "3D恐龙怪物角色（含骨骼动画）",
+      "category": "恐龙怪物",
+      "sourceUrl": "https://gobkit.com/freebies",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 159124,
+      "anims": [
+        "idle",
+        "attack",
+        "dead",
+        "walk"
+      ],
+      "sourcePack": "Gobkit Free Dinosaur Pack",
+      "sourcePlatform": "gobkit.com",
+      "attributionRequired": false,
+      "file": "models/Pachycephalosaurus.glb",
+      "sha256": "b8b048f6d2eb644b2f4c454475e8f75742299dff79f88482e1e88b7981f07bd5",
+      "fps": 24,
+      "skeleton": "16-bone rig",
+      "boneCount": 16,
+      "meshCount": 1,
+      "triangleCount": 600,
+      "animationInstances": 4,
+      "uniqueAnimationTypes": 4,
+      "loopingAnims": [
+        "idle",
+        "attack",
+        "walk"
+      ],
+      "oneShotAnims": [
+        "dead"
+      ],
+      "unclassifiedAnims": []
+    },
+    {
+      "asset_id": "3852",
+      "name": "蛇颈龙",
+      "english_name": "Plesiosaurus",
+      "kind": "3D恐龙怪物角色（含骨骼动画）",
+      "category": "恐龙怪物",
+      "sourceUrl": "https://gobkit.com/freebies",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 157448,
+      "anims": [
+        "idle",
+        "attack",
+        "dead",
+        "walk"
+      ],
+      "sourcePack": "Gobkit Free Dinosaur Pack",
+      "sourcePlatform": "gobkit.com",
+      "attributionRequired": false,
+      "file": "models/Plesiosaurus.glb",
+      "sha256": "a1b44ffeff4aab004b274a2e270199a1eacf0e386ef6b3163a5e16dba1eb9c97",
+      "fps": 24,
+      "skeleton": "16-bone rig",
+      "boneCount": 16,
+      "meshCount": 1,
+      "triangleCount": 644,
+      "animationInstances": 4,
+      "uniqueAnimationTypes": 4,
+      "loopingAnims": [
+        "idle",
+        "attack",
+        "walk"
+      ],
+      "oneShotAnims": [
+        "dead"
+      ],
+      "unclassifiedAnims": []
+    },
+    {
+      "asset_id": "3853",
+      "name": "翼手龙",
+      "english_name": "Pterodactylus",
+      "kind": "3D恐龙怪物角色（含骨骼动画）",
+      "category": "恐龙怪物",
+      "sourceUrl": "https://gobkit.com/freebies",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 190892,
+      "anims": [
+        "idle",
+        "attack",
+        "dead",
+        "walk"
+      ],
+      "sourcePack": "Gobkit Free Dinosaur Pack",
+      "sourcePlatform": "gobkit.com",
+      "attributionRequired": false,
+      "file": "models/Pterodactylus.glb",
+      "sha256": "7a03b8cd382b79a31190ef9069c885db6393d6618abfc9240adb3bd1e1dd6e34",
+      "fps": 24,
+      "skeleton": "16-bone rig",
+      "boneCount": 16,
+      "meshCount": 1,
+      "triangleCount": 758,
+      "animationInstances": 4,
+      "uniqueAnimationTypes": 4,
+      "loopingAnims": [
+        "idle",
+        "attack",
+        "walk"
+      ],
+      "oneShotAnims": [
+        "dead"
+      ],
+      "unclassifiedAnims": []
+    },
+    {
+      "asset_id": "3854",
+      "name": "棘龙",
+      "english_name": "Spinosaurus",
+      "kind": "3D恐龙怪物角色（含骨骼动画）",
+      "category": "恐龙怪物",
+      "sourceUrl": "https://gobkit.com/freebies",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 158764,
+      "anims": [
+        "idle",
+        "attack",
+        "dead",
+        "walk"
+      ],
+      "sourcePack": "Gobkit Free Dinosaur Pack",
+      "sourcePlatform": "gobkit.com",
+      "attributionRequired": false,
+      "file": "models/Spinosaurus.glb",
+      "sha256": "b6ee3c2bd082bd7e71534230f7afb352eb1e3656c8360a2cd5d36d6456f06a1e",
+      "fps": 24,
+      "skeleton": "16-bone rig",
+      "boneCount": 16,
+      "meshCount": 1,
+      "triangleCount": 612,
+      "animationInstances": 4,
+      "uniqueAnimationTypes": 4,
+      "loopingAnims": [
+        "idle",
+        "attack",
+        "walk"
+      ],
+      "oneShotAnims": [
+        "dead"
+      ],
+      "unclassifiedAnims": []
+    },
+    {
+      "asset_id": "3855",
+      "name": "剑龙",
+      "english_name": "Stegosaurus",
+      "kind": "3D恐龙怪物角色（含骨骼动画）",
+      "category": "恐龙怪物",
+      "sourceUrl": "https://gobkit.com/freebies",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 170836,
+      "anims": [
+        "idle",
+        "attack",
+        "dead",
+        "walk"
+      ],
+      "sourcePack": "Gobkit Free Dinosaur Pack",
+      "sourcePlatform": "gobkit.com",
+      "attributionRequired": false,
+      "file": "models/Stegosaurus.glb",
+      "sha256": "d63f73fa9805cb3a43dbb855b5e01703e4c141b3571816f4f03fc2c24cebe48c",
+      "fps": 24,
+      "skeleton": "16-bone rig",
+      "boneCount": 16,
+      "meshCount": 1,
+      "triangleCount": 982,
+      "animationInstances": 4,
+      "uniqueAnimationTypes": 4,
+      "loopingAnims": [
+        "idle",
+        "attack",
+        "walk"
+      ],
+      "oneShotAnims": [
+        "dead"
+      ],
+      "unclassifiedAnims": []
+    },
+    {
+      "asset_id": "3856",
+      "name": "霸王龙",
+      "english_name": "Trex",
+      "kind": "3D恐龙怪物角色（含骨骼动画）",
+      "category": "恐龙怪物",
+      "sourceUrl": "https://gobkit.com/freebies",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 155092,
+      "anims": [
+        "idle",
+        "attack",
+        "dead",
+        "walk"
+      ],
+      "sourcePack": "Gobkit Free Dinosaur Pack",
+      "sourcePlatform": "gobkit.com",
+      "attributionRequired": false,
+      "file": "models/Trex.glb",
+      "sha256": "a00b797d39c5371d72f477c5017648c801748243c5952ee49470b55294efc0e8",
+      "fps": 24,
+      "skeleton": "16-bone rig",
+      "boneCount": 16,
+      "meshCount": 1,
+      "triangleCount": 520,
+      "animationInstances": 4,
+      "uniqueAnimationTypes": 4,
+      "loopingAnims": [
+        "idle",
+        "attack",
+        "walk"
+      ],
+      "oneShotAnims": [
+        "dead"
+      ],
+      "unclassifiedAnims": []
+    },
+    {
+      "asset_id": "3857",
+      "name": "三角龙",
+      "english_name": "Triceratops",
+      "kind": "3D恐龙怪物角色（含骨骼动画）",
+      "category": "恐龙怪物",
+      "sourceUrl": "https://gobkit.com/freebies",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "fileSize": 165084,
+      "anims": [
+        "idle",
+        "attack",
+        "dead",
+        "walk"
+      ],
+      "sourcePack": "Gobkit Free Dinosaur Pack",
+      "sourcePlatform": "gobkit.com",
+      "attributionRequired": false,
+      "file": "models/Triceratops.glb",
+      "sha256": "4b2c2460f7d563ed4204d7801a64ce75a0475405257410df6fb3fbc4ac329d42",
+      "fps": 24,
+      "skeleton": "16-bone rig",
+      "boneCount": 16,
+      "meshCount": 1,
+      "triangleCount": 741,
+      "animationInstances": 4,
+      "uniqueAnimationTypes": 4,
+      "loopingAnims": [
+        "idle",
+        "attack",
+        "walk"
+      ],
+      "oneShotAnims": [
+        "dead"
+      ],
+      "unclassifiedAnims": []
+    }
+  ]
+}

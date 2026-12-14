@@ -78,6 +78,11 @@ textures/                散装贴图
 | audio/kenney-music-jingles | 85 段胜利/失败/提示 jingle OGG（8-bit/打击乐/拨弦/萨克斯/钢弦） | CC0 1.0 | Kenney Music Jingles（ETdoFresh/kenney.nl 镜像） |
 | audio/war-combat-sounds | 152 条战争战斗音效 OGG（射击 84/爆炸 40/载具 28，枪械/炮击/爆炸/坦克引擎等） | CC0 1.0 | free-sfx-library（GitHub 公开镜像） |
 
+| packs/gobkit-dino-pack | 10 只恐龙（甲龙/食肉牛龙/偷蛋龙/厚头龙/蛇颈龙/翼龙/棘龙/剑龙/霸王龙/三角龙），每只 4 段独立动画，16 骨骼 | CC0 1.0 | Gobkit Free Dinosaur Pack |
+| packs/gobkit-insect001-pack | 30 只昆虫怪物，每只 23 段动作（待机/攻击/死亡/爬行/飞行/蜇刺/觅食等），16 骨骼 | CC0 1.0 | Gobkit Free Insect Pack Vol.1 |
+| packs/gobkit-insect002-pack | 30 只昆虫怪物，每只至少 19 段动作；GolofaBeetle 实际解析到 27 段，24 骨骼 | CC0 1.0 | Gobkit Free Insect Pack Vol.2 |
+| packs/gobkit-human006-pack | 8 名兽人角色，每只 7 段动作（攻击/死亡/受击/待机/特殊/跑/走），13 骨骼 | CC0 1.0 | Gobkit Free Character Pack Vol.6 |
+
 ## 3D VFX 特效
 | 目录 | 内容 | 许可 | 来源 |
 |------|------|------|------|

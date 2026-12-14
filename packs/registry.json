@@ -1,6 +1,6 @@
 {
   "说明": "素材编号总表：编号一旦分配永不复用、永不改号，新素材追加最大号；游戏侧按编号或 asset_id 取件。",
-  "count": 3847,
+  "count": 3925,
   "items": [
     {
       "asset_id": "001",
@@ -26170,6 +26170,630 @@
       "pack_dir": "evonx-free-3d-animations-12",
       "file": "packs/evonx-free-3d-animations-12/models/EvonX_Blank_Character.glb",
       "kind": "3D骨架参考模型"
+    },
+    {
+      "asset_id": "3848",
+      "name": "甲龙",
+      "pack": "Gobkit 恐龙怪物",
+      "pack_dir": "gobkit-dino-pack",
+      "file": "packs/gobkit-dino-pack/models/Ankylosaurus.glb",
+      "kind": "3D恐龙怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3849",
+      "name": "食肉牛龙",
+      "pack": "Gobkit 恐龙怪物",
+      "pack_dir": "gobkit-dino-pack",
+      "file": "packs/gobkit-dino-pack/models/Carnotaurus.glb",
+      "kind": "3D恐龙怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3850",
+      "name": "偷蛋龙",
+      "pack": "Gobkit 恐龙怪物",
+      "pack_dir": "gobkit-dino-pack",
+      "file": "packs/gobkit-dino-pack/models/Oviraptor.glb",
+      "kind": "3D恐龙怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3851",
+      "name": "厚头龙",
+      "pack": "Gobkit 恐龙怪物",
+      "pack_dir": "gobkit-dino-pack",
+      "file": "packs/gobkit-dino-pack/models/Pachycephalosaurus.glb",
+      "kind": "3D恐龙怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3852",
+      "name": "蛇颈龙",
+      "pack": "Gobkit 恐龙怪物",
+      "pack_dir": "gobkit-dino-pack",
+      "file": "packs/gobkit-dino-pack/models/Plesiosaurus.glb",
+      "kind": "3D恐龙怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3853",
+      "name": "翼手龙",
+      "pack": "Gobkit 恐龙怪物",
+      "pack_dir": "gobkit-dino-pack",
+      "file": "packs/gobkit-dino-pack/models/Pterodactylus.glb",
+      "kind": "3D恐龙怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3854",
+      "name": "棘龙",
+      "pack": "Gobkit 恐龙怪物",
+      "pack_dir": "gobkit-dino-pack",
+      "file": "packs/gobkit-dino-pack/models/Spinosaurus.glb",
+      "kind": "3D恐龙怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3855",
+      "name": "剑龙",
+      "pack": "Gobkit 恐龙怪物",
+      "pack_dir": "gobkit-dino-pack",
+      "file": "packs/gobkit-dino-pack/models/Stegosaurus.glb",
+      "kind": "3D恐龙怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3856",
+      "name": "霸王龙",
+      "pack": "Gobkit 恐龙怪物",
+      "pack_dir": "gobkit-dino-pack",
+      "file": "packs/gobkit-dino-pack/models/Trex.glb",
+      "kind": "3D恐龙怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3857",
+      "name": "三角龙",
+      "pack": "Gobkit 恐龙怪物",
+      "pack_dir": "gobkit-dino-pack",
+      "file": "packs/gobkit-dino-pack/models/Triceratops.glb",
+      "kind": "3D恐龙怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3858",
+      "name": "蚁狮幼虫",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/AntlionLarva.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3859",
+      "name": "蚜虫",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/Aphid.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3860",
+      "name": "甲虫幼虫",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/BeetleGrub.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3861",
+      "name": "叩头虫",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/ClickBeetle.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3862",
+      "name": "蟑螂",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/Cockroach.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3863",
+      "name": "大蚊",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/CraneFly.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3864",
+      "name": "龙虱",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/DivingBeetle.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3865",
+      "name": "蜣螂",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/DungBeetle.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3866",
+      "name": "蠼螋",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/Earwig.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3867",
+      "name": "跳蚤",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/Flea.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3868",
+      "name": "巨型水蝽",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/GiantWaterBug.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3869",
+      "name": "长颈象鼻虫",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/GiraffeWeevil.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3870",
+      "name": "天蛾",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/HawkMoth.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3871",
+      "name": "大力神甲虫",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/HerculesBeetle.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3872",
+      "name": "食蚜蝇",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/Hoverfly.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3873",
+      "name": "螽斯",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/Katydid.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3874",
+      "name": "草蛉",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/Lacewing.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3875",
+      "name": "切叶蚁",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/LeafcutterAnt.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3876",
+      "name": "叶䗛",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/LeafInsect.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3877",
+      "name": "蜉蝣",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/Mayfly.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3878",
+      "name": "蝼蛄",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/MoleCricket.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3879",
+      "name": "兰花螳螂",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/OrchidMantis.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3880",
+      "name": "衣鱼",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/Silverfish.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3881",
+      "name": "白蚁兵蚁",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/SoldierTermite.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3882",
+      "name": "竹节虫",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/StickInsect.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3883",
+      "name": "凤蝶",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/Swallowtail.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3884",
+      "name": "虎甲",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/TigerBeetle.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3885",
+      "name": "龟甲虫",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/TortoiseBeetle.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3886",
+      "name": "角蝉",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/Treehopper.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3887",
+      "name": "水黾",
+      "pack": "Gobkit 昆虫怪物 Vol.1",
+      "pack_dir": "gobkit-insect001-pack",
+      "file": "packs/gobkit-insect001-pack/models/WaterStrider.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3888",
+      "name": "橡实象鼻虫",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/Acornweevil.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3889",
+      "name": "亚洲瓢虫",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/Asianladybeetle.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3890",
+      "name": "亚洲长角甲虫",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/AsianLongHornedBeetle.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3891",
+      "name": "阿特拉斯甲虫",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/AtlasBeetle.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3892",
+      "name": "红萤甲虫",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/CardinalBeetle.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3893",
+      "name": "高加索甲虫",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/CaucasusBeetle.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3894",
+      "name": "鹿角花金龟",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/DeerHornedFlowerBeetle.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3895",
+      "name": "大象甲虫",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/ElephantBeetle.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3896",
+      "name": "眼斑叩头虫",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/EyedClickBeetle.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3897",
+      "name": "五角犀金龟",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/FiveHornedRhinocerosBeetle.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3898",
+      "name": "花金龟",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/FlowerChafer.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3899",
+      "name": "长颈鹿锹甲",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/GiraffeStagBeetle.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3900",
+      "name": "金色锹甲",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/GoldenStagBeetle.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3901",
+      "name": "戈洛法甲虫",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/GolofaBeetle.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3902",
+      "name": "彩虹天牛",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/HarlequinBeetle.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3903",
+      "name": "吉丁虫",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/Jewelbeetle.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3904",
+      "name": "叶甲",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/Leafbeetle.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3905",
+      "name": "卷叶象鼻虫",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/LeafRollingWeevil.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3906",
+      "name": "小锹甲",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/LesserStagBeetle.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3907",
+      "name": "猛蚁甲",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/Manticora.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3908",
+      "name": "米诺陶甲虫",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/Minotaurbeetle.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3909",
+      "name": "月角蜣螂",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/MoonHornedDungBeetle.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3910",
+      "name": "海神甲虫",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/NeptuneBeetle.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3911",
+      "name": "彩虹金龟",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/RainbowScarab.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3912",
+      "name": "天牛",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/RosaliaLonghorn.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3913",
+      "name": "玫瑰金龟",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/RoseChafer.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3914",
+      "name": "圣甲虫",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/SacredScarab.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3915",
+      "name": "斑点黄瓜甲虫",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/SpottedCucumberBeetle.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3916",
+      "name": "泰坦甲虫",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/TitanBeetle.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3917",
+      "name": "二十八星瓢虫",
+      "pack": "Gobkit 昆虫怪物 Vol.2",
+      "pack_dir": "gobkit-insect002-pack",
+      "file": "packs/gobkit-insect002-pack/models/Twentyeightspotladybird.glb",
+      "kind": "3D昆虫怪物角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3918",
+      "name": "兽人铁卫",
+      "pack": "Gobkit 兽人敌军",
+      "pack_dir": "gobkit-human006-pack",
+      "file": "packs/gobkit-human006-pack/models/OrcIronGuard.glb",
+      "kind": "3D兽人角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3919",
+      "name": "兽人军团弓箭手",
+      "pack": "Gobkit 兽人敌军",
+      "pack_dir": "gobkit-human006-pack",
+      "file": "packs/gobkit-human006-pack/models/OrcLegionArcher.glb",
+      "kind": "3D兽人角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3920",
+      "name": "兽人士兵",
+      "pack": "Gobkit 兽人敌军",
+      "pack_dir": "gobkit-human006-pack",
+      "file": "packs/gobkit-human006-pack/models/OrcLegionary.glb",
+      "kind": "3D兽人角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3921",
+      "name": "兽人军团指挥官",
+      "pack": "Gobkit 兽人敌军",
+      "pack_dir": "gobkit-human006-pack",
+      "file": "packs/gobkit-human006-pack/models/OrcLegionCommander.glb",
+      "kind": "3D兽人角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3922",
+      "name": "兽人盾兵",
+      "pack": "Gobkit 兽人敌军",
+      "pack_dir": "gobkit-human006-pack",
+      "file": "packs/gobkit-human006-pack/models/OrcShieldBearer.glb",
+      "kind": "3D兽人角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3923",
+      "name": "兽人部落勇士",
+      "pack": "Gobkit 兽人敌军",
+      "pack_dir": "gobkit-human006-pack",
+      "file": "packs/gobkit-human006-pack/models/OrcWarbandChampion.glb",
+      "kind": "3D兽人角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3924",
+      "name": "兽人战鼓手",
+      "pack": "Gobkit 兽人敌军",
+      "pack_dir": "gobkit-human006-pack",
+      "file": "packs/gobkit-human006-pack/models/OrcWarDrummer.glb",
+      "kind": "3D兽人角色（含骨骼动画）"
+    },
+    {
+      "asset_id": "3925",
+      "name": "兽人战巫",
+      "pack": "Gobkit 兽人敌军",
+      "pack_dir": "gobkit-human006-pack",
+      "file": "packs/gobkit-human006-pack/models/OrcWarShaman.glb",
+      "kind": "3D兽人角色（含骨骼动画）"
     }
   ]
 }

@@ -1,0 +1,137 @@
+{
+  "task": "GOBKIT-MONSTER-EXPANSION-001",
+  "date": "2026-12-14",
+  "source": {
+    "name": "Gobkit",
+    "api": "https://gobkit.com/api/free",
+    "apiVersion": "2026-07-23",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "status": "binary_and_threejs_verified",
+  "summary": {
+    "packCount": 4,
+    "modelCount": 78,
+    "animationInstances": 1364,
+    "uniqueGlbSha256": 78,
+    "totalGlbBytes": 29298156,
+    "registryIdRange": "3848-3925",
+    "registryCountAfterImport": 3925,
+    "packCountAfterImport": 49,
+    "boneCounts": {
+      "13": 8,
+      "16": 40,
+      "24": 30
+    },
+    "meshCounts": {
+      "1": 78
+    },
+    "embeddedTextures": 78
+  },
+  "packs": [
+    {
+      "id": "gobkit-dino-pack",
+      "name": "Gobkit 恐龙怪物",
+      "models": 10,
+      "animationInstances": 40,
+      "uniqueAnimationTypes": 4,
+      "boneCount": 16,
+      "glbBytes": 1665860,
+      "unclassifiedAnimations": [],
+      "sourceArchive": {
+        "file": "gobkit-dino-pack.zip",
+        "size": 815031,
+        "sha256": "b950716a36d27b10f0b1b1bb2c79251b4e406e1d230d7e73bda39a8c64156253"
+      }
+    },
+    {
+      "id": "gobkit-insect001-pack",
+      "name": "Gobkit 昆虫怪物 Vol.1",
+      "models": 30,
+      "animationInstances": 690,
+      "uniqueAnimationTypes": 23,
+      "boneCount": 16,
+      "glbBytes": 10771732,
+      "unclassifiedAnimations": [],
+      "sourceArchive": {
+        "file": "gobkit-insect001-pack.zip",
+        "size": 2755680,
+        "sha256": "d18665b32752401d202c647dede6df7a269be75040c0c30090f9d687a34708c6"
+      }
+    },
+    {
+      "id": "gobkit-insect002-pack",
+      "name": "Gobkit 昆虫怪物 Vol.2",
+      "models": 30,
+      "animationInstances": 578,
+      "uniqueAnimationTypes": 27,
+      "boneCount": 24,
+      "glbBytes": 12440396,
+      "unclassifiedAnimations": [
+        "fly",
+        "dart",
+        "buzz",
+        "perch",
+        "takeoff",
+        "land",
+        "glide",
+        "fall"
+      ],
+      "sourceArchive": {
+        "file": "gobkit-insect002-pack.zip",
+        "size": 4521023,
+        "sha256": "0c96a6653a55264a773ac27d0f23a1d8f3b165e2e248bda669c98127e63f4acc"
+      }
+    },
+    {
+      "id": "gobkit-human006-pack",
+      "name": "Gobkit 兽人敌军",
+      "models": 8,
+      "animationInstances": 56,
+      "uniqueAnimationTypes": 7,
+      "boneCount": 13,
+      "glbBytes": 4420168,
+      "unclassifiedAnimations": [],
+      "sourceArchive": {
+        "file": "gobkit-human006-pack.zip",
+        "size": 1153654,
+        "sha256": "dbdb99b66cddeb654e8a1457dd200139f0812b189094ef6be3b6050ea364e9a7"
+      }
+    }
+  ],
+  "verification": {
+    "zipDownloaded": 4,
+    "glbFilesParsed": 78,
+    "glbFilesExpected": 78,
+    "allGlbFilesHaveMeshAndSkin": true,
+    "uniqueHashes": 78,
+    "animationClipsParsed": 1364,
+    "metadataClipNameDiscrepancy": {
+      "model": "GolofaBeetle",
+      "extraClips": [
+        "fly",
+        "dart",
+        "buzz",
+        "perch",
+        "takeoff",
+        "land",
+        "glide",
+        "fall"
+      ],
+      "handling": "Included in anims and unclassifiedAnims; museum defaults these to one-shot."
+    },
+    "threeJsMixerPlayback": {
+      "models": 78,
+      "clips": 1364,
+      "passed": 1364,
+      "failed": 0,
+      "modelFailures": []
+    },
+    "museumWebGLPlayback": "pending_after_repository_pin_update",
+    "cocosCreatorImport": {
+      "status": "blocked",
+      "reason": "Cocos Creator 3.8.6 editor opened to Cocos Developer Login gate; no account credentials were requested or entered.",
+      "officialDocs": "https://docs.cocos.com/creator/3.8/manual/zh/asset/model/glTF.html"
+    }
+  }
+}
