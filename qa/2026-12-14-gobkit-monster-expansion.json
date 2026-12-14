@@ -129,7 +129,7 @@
     },
     "museumWebGLPlayback": {
       "status": "not_verified",
-      "reason": "线上页面与素材源均可访问，且 Three.js AnimationMixer 已通过全部动画；本轮 Windows Edge 浏览器桥未连接，无法取得真实浏览器 WebGL 画面及页面运行日志。"
+      "reason": "线上页面、清单和模型文件均可访问，Three.js AnimationMixer 已通过全部 1,364 段动画；Windows Edge 浏览器桥离线，隔离 Headless Edge 加载超时并已结束测试进程，因此没有取得可核验的真实 WebGL 展示证据。"
     },
     "cocosCreatorImport": {
       "status": "blocked",
@@ -180,6 +180,14 @@
       "models": 78,
       "allItemsClassified": true,
       "allManifestRequestsHttp200": true
+    },
+    "browserAutomation": {
+      "edgeBridge": "unavailable",
+      "isolatedHeadlessEdge": {
+        "status": "timed_out",
+        "processStopped": true,
+        "userBrowserProfileTouched": false
+      }
     }
   }
 }
