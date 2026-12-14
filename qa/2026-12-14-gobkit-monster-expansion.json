@@ -8,7 +8,7 @@
     "license": "CC0 1.0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
-  "status": "binary_and_threejs_verified",
+  "status": "remote_assets_and_threejs_verified",
   "summary": {
     "packCount": 4,
     "modelCount": 78,
@@ -127,11 +127,46 @@
       "failed": 0,
       "modelFailures": []
     },
-    "museumWebGLPlayback": "pending_after_repository_pin_update",
+    "museumWebGLPlayback": {
+      "status": "not_verified",
+      "reason": "线上页面与素材源均可访问，且 Three.js AnimationMixer 已通过全部动画；本轮 Windows Edge 浏览器桥未连接，无法取得真实浏览器 WebGL 画面及页面运行日志。"
+    },
     "cocosCreatorImport": {
       "status": "blocked",
       "reason": "Cocos Creator 3.8.6 editor opened to Cocos Developer Login gate; no account credentials were requested or entered.",
       "officialDocs": "https://docs.cocos.com/creator/3.8/manual/zh/asset/model/glTF.html"
+    },
+    "remoteAssetDelivery": {
+      "commit": "1c79448e499cc9317f0cc54812090abaab9702c2",
+      "glbHeadRequests": {
+        "total": 78,
+        "passed": 78,
+        "failed": 0,
+        "contentLengthMatched": true
+      },
+      "repositoryTree": {
+        "glbFiles": 78,
+        "metadataFiles": 12,
+        "allExpectedModelsPresent": true
+      },
+      "museumPage": {
+        "url": "https://a2315758011.github.io/game-worlds/games/asset-museum/",
+        "httpStatus": 200,
+        "htmlBytes": 31921,
+        "pinnedCommit": "1c79448e499cc9317f0cc54812090abaab9702c2"
+      },
+      "manifestSources": [
+        {
+          "name": "GitHub Raw",
+          "httpStatus": 200,
+          "packCount": 49
+        },
+        {
+          "name": "jsDelivr fallback",
+          "httpStatus": 200,
+          "packCount": 49
+        }
+      ]
     }
   }
 }
