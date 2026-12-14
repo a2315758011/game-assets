@@ -280,5 +280,27 @@
     "Light Map/Material Mask 分区控制皮肤、头发、布料、金属和透明部件",
     "移动端材质合批、贴图压缩、LOD 与骨骼/BlendShape 性能预算"
   ],
-  "productionGate": "候选购买后必须实际取得文件、检查模型和贴图、导入 Cocos Creator 项目、验证角色转身/面部表情/至少一组完整动作，并在目标移动设备或等效性能配置上测试；通过后才能从候选清单迁入真实二进制库存与 registry。"
+  "productionGate": "候选购买后必须实际取得文件、检查模型和贴图、导入 Cocos Creator 项目、验证角色转身/面部表情/至少一组完整动作，并在目标移动设备或等效性能配置上测试；通过后才能从候选清单迁入真实二进制库存与 registry。",
+  "acquisitionLog": [
+    {
+      "date": "2026-12-14",
+      "source": "Dawn to Dusk Games",
+      "status": "downloaded-converted-mirrored",
+      "pack_dir": "dawn-to-dusk-anime-rpg-2026",
+      "asset_ids": [
+        "3950",
+        "3951",
+        "3952",
+        "3953",
+        "3954",
+        "3955",
+        "3956",
+        "3957",
+        "3958",
+        "3959",
+        "3960"
+      ],
+      "notes": "Mage and Adventurer are hero candidates; 8 creatures are secondary mobs; CC0; 2K textures; Blender and GLB QA passed."
+    }
+  ]
 }

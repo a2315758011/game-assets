@@ -123,3 +123,10 @@ textures/                散装贴图
 ## 素材博物馆
 3D 展馆入口在大厅：`games/asset-museum`（jmqxgp.5yu.fun），展品数据取自本仓库；支持本仓库 GLB 与经过许可核验的外部 CC0 GLB 直链。
 - [怪物、龙族与机甲 · 3D 游戏资产精选（8 项，含授权与下载状态）](packs/recommendations/dragon-monster-mech-picks-2026-12.json)
+
+## 2026-12-14 · 二次元 RPG 角色与龙类补充
+
+- [Dawn to Dusk Games · 二次元 RPG 角色与奇幻生物（11件）](packs/dawn-to-dusk-anime-rpg-2026/manifest.json)：CC0；1名法师、2套冒险者服装、8个奇幻生物；2K贴图；主角候选与普通怪物分级。
+- [Vinish.dev · 12款骨骼动画龙类](packs/vinish-animated-dragons-2026/manifest.json)：CC BY 4.0；12个龙类GLB；64k–159k三角面、512px贴图；保留作者署名，定位中远景/副本变体。
+
+本次新增 23 个 GLB，编号 3950–3972；均已做 Meshopt + WebP 优化，单文件不超过 5MB。浏览器实机加载尚未验收，详见各包 manifest。
