@@ -419,11 +419,11 @@
       "name": "Rokoko Motion Library · 10 Fight & Weapon Motions",
       "creator": "Rokoko Motion Library",
       "status": "downloaded_local_only",
-      "license": "Rokoko 免费资源条款；Rokoko 263 免费动捕资源总页声明可用于商业项目，非 CC0；导入前复核单项条款",
+      "license": "Rokoko 免费资源；官方页面说明可用于商业项目，但非 CC0。Rokoko Terms of Service 第 2 节限制未经明确书面许可复制、再分发或利用服务内容。",
       "clip_count": 11,
       "official_page": "https://www.rokoko.com/resources/motion-library-10-free-fight-and-weapon-animations",
       "download_page": "https://media.rokoko.com/MotionLibrary_Weapons.zip",
-      "notes": "已下载并解压核验；ZIP 内实际 FBX 数量为 11。已生成 GLB 预览并通过 Three.js GLTFLoader 动画播放测试。原始与转换二进制保存在本机私有缓存，不上传公开 game-assets：Rokoko 官方说明商业项目可用，但公开再分发权限未获明确确认。取得书面再分发许可前保持 local-only。",
+      "notes": "已下载并解压核验；ZIP 内实际 FBX 数量为 11。已生成 GLB 预览并通过 Three.js GLTFLoader 动画播放测试。原始与转换二进制保存在本机私有缓存，不上传公开 game-assets：Rokoko 官方说明商业项目可用，但官方 Terms of Service 第 2 节还要求复制、再分发或利用服务内容前取得明确书面许可。取得书面再分发许可前保持 local-only。",
       "page_claimed_clip_count": 10,
       "archive_fbx_count": 11,
       "local_asset_ids": [
@@ -452,18 +452,20 @@
       "preview_skeleton": "Quaternius BlueSoldier Female, 23-bone rig; 19 bones retargeted",
       "fps": 30,
       "source_fps_imported": 120,
-      "license_status": "non-CC0; commercial use stated by Rokoko; public redistribution not confirmed"
+      "license_status": "non-CC0; commercial use stated; public redistribution requires explicit written permission or clarification under Rokoko Terms of Service section 2",
+      "terms_url": "https://www.rokoko.com/terms-of-service",
+      "license_reviewed_at": "2026-12-14"
     },
     {
       "id": "rokoko-motion-library-walkcycles-10",
       "name": "Rokoko Motion Library · 10 Walk Cycle Motions",
       "creator": "Rokoko Motion Library",
       "status": "downloaded_local_only",
-      "license": "Rokoko 免费资源条款；Rokoko 263 免费动捕资源总页声明可用于商业项目，非 CC0；导入前复核单项条款",
+      "license": "Rokoko 免费资源；官方页面说明可用于商业项目，但非 CC0。Rokoko Terms of Service 第 2 节限制未经明确书面许可复制、再分发或利用服务内容。",
       "clip_count": 12,
       "official_page": "https://www.rokoko.com/resources/motion-library-10-free-walk-cycle-motion-assets",
       "download_page": "https://media.rokoko.com/MotionLibrary_WalkCycles.zip",
-      "notes": "已下载并解压核验；ZIP 内实际 FBX 数量为 12。已生成 GLB 预览并通过 Three.js GLTFLoader 动画播放测试。原始与转换二进制保存在本机私有缓存，不上传公开 game-assets：Rokoko 官方说明商业项目可用，但公开再分发权限未获明确确认。取得书面再分发许可前保持 local-only。",
+      "notes": "已下载并解压核验；ZIP 内实际 FBX 数量为 12。已生成 GLB 预览并通过 Three.js GLTFLoader 动画播放测试。原始与转换二进制保存在本机私有缓存，不上传公开 game-assets：Rokoko 官方说明商业项目可用，但官方 Terms of Service 第 2 节还要求复制、再分发或利用服务内容前取得明确书面许可。取得书面再分发许可前保持 local-only。",
       "page_claimed_clip_count": 10,
       "archive_fbx_count": 12,
       "local_asset_ids": [
@@ -492,18 +494,20 @@
       "preview_skeleton": "Quaternius BlueSoldier Female, 23-bone rig; 19 bones retargeted",
       "fps": 30,
       "source_fps_imported": 120,
-      "license_status": "non-CC0; commercial use stated by Rokoko; public redistribution not confirmed"
+      "license_status": "non-CC0; commercial use stated; public redistribution requires explicit written permission or clarification under Rokoko Terms of Service section 2",
+      "terms_url": "https://www.rokoko.com/terms-of-service",
+      "license_reviewed_at": "2026-12-14"
     },
     {
       "id": "rokoko-motion-library-eric-jacobus-10",
       "name": "Rokoko Motion Library · Eric Jacobus 10 Motion Assets",
       "creator": "Rokoko / Eric Jacobus",
       "status": "downloaded_local_only",
-      "license": "Rokoko 免费资源条款；Rokoko 263 免费动捕资源总页声明可用于商业项目，非 CC0；导入前复核单项条款",
+      "license": "Rokoko 免费资源；官方页面说明可用于商业项目，但非 CC0。Rokoko Terms of Service 第 2 节限制未经明确书面许可复制、再分发或利用服务内容。",
       "clip_count": 12,
       "official_page": "https://www.rokoko.com/resources/motion-library-10-free-motion-assets-from-eric-jacobus-god-of-war",
       "download_page": "https://media.rokoko.com/MotionLibrary_EricJacobus.zip",
-      "notes": "已下载并解压核验；ZIP 内实际 FBX 数量为 12。已生成 GLB 预览并通过 Three.js GLTFLoader 动画播放测试。原始与转换二进制保存在本机私有缓存，不上传公开 game-assets：Rokoko 官方说明商业项目可用，但公开再分发权限未获明确确认。取得书面再分发许可前保持 local-only。",
+      "notes": "已下载并解压核验；ZIP 内实际 FBX 数量为 12。已生成 GLB 预览并通过 Three.js GLTFLoader 动画播放测试。原始与转换二进制保存在本机私有缓存，不上传公开 game-assets：Rokoko 官方说明商业项目可用，但官方 Terms of Service 第 2 节还要求复制、再分发或利用服务内容前取得明确书面许可。取得书面再分发许可前保持 local-only。",
       "page_claimed_clip_count": 10,
       "archive_fbx_count": 12,
       "local_asset_ids": [
@@ -544,7 +548,9 @@
       "preview_skeleton": "Quaternius BlueSoldier Female, 23-bone rig; 19 bones retargeted",
       "fps": 30,
       "source_fps_imported": 120,
-      "license_status": "non-CC0; commercial use stated by Rokoko; public redistribution not confirmed"
+      "license_status": "non-CC0; commercial use stated; public redistribution requires explicit written permission or clarification under Rokoko Terms of Service section 2",
+      "terms_url": "https://www.rokoko.com/terms-of-service",
+      "license_reviewed_at": "2026-12-14"
     },
     {
       "id": "rokoko-tv-themed",
