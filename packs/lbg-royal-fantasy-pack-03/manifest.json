@@ -1,0 +1,399 @@
+{
+  "packId": "lbg-royal-fantasy-pack-03",
+  "title": "Royal Fantasy Pack 03",
+  "creator": "LBG Studios (itch.io publisher: sdesharches)",
+  "sourceUrl": "https://sdesharches.itch.io/cyber-fantasy-avatar-pack-1",
+  "license": {
+    "name": "CC0 1.0 Public Domain",
+    "commercialUse": true,
+    "attributionRequired": false
+  },
+  "sourceClaims": {
+    "format": "VRM 1.0 + Godot 4 GLB",
+    "noGenerativeAI": true,
+    "characters": 4,
+    "facialExpressions": 15,
+    "springBones": true
+  },
+  "download": {
+    "date": "2026-12-14",
+    "archive": "cyber-fantasy-avatar-pack-1-pack-03.zip",
+    "bytes": 58246090,
+    "sha256": "4d1f01fe5d280ac9a840782841814fecf4a38e54a3fada7e5a1bb0505c19f4ac",
+    "zipCrc": null
+  },
+  "preservation": {
+    "originalArchiveRetained": true,
+    "originalVrmRetained": true,
+    "thumbnailsRetained": true,
+    "perCharacterLicenseAndSpecSheetsRetained": true,
+    "conversionPerformed": false
+  },
+  "audit": {
+    "actualVrmExtension": "legacy VRM extension (specVersion 0.0) despite page claiming VRM 1.0",
+    "providedGlbFiles": "All four are 132-byte empty-scene placeholders; no usable meshes or nodes.",
+    "animationClips": "No embedded gameplay animations.",
+    "important": "Keep original VRM as authoritative source; do not replace it with provided GLB placeholders."
+  },
+  "qualityAssessment": {
+    "tier": "B anime-avatar candidate",
+    "scope": "Stylized anime NPC/secondary character candidates; not Genshin/AAA hero quality."
+  },
+  "storage": {
+    "centralBinarySync": "pending",
+    "originalsRetainedLocally": true
+  },
+  "assets": [
+    {
+      "id": "RoyalFantasy_Pack03_Aurelia_Queen",
+      "name": "Aurelia Queen",
+      "vrmOriginal": {
+        "file": "RoyalFantasy_Pack03_Aurelia_Queen.vrm",
+        "bytes": 15551000,
+        "sha256": "1753ec9dee5ec628f70eed7bf5ae4d0b3b629dba5e24b15e466fb06eaecd98f5",
+        "specVersion": "0.0",
+        "extension": "VRM"
+      },
+      "geometry": {
+        "triangles": 30840
+      },
+      "rig": {
+        "skinJoints": 162,
+        "humanoidMappings": 54
+      },
+      "facialExpressions": {
+        "count": 15,
+        "names": [
+          "Neutral",
+          "A",
+          "I",
+          "U",
+          "E",
+          "O",
+          "Blink",
+          "Blink_L",
+          "Blink_R",
+          "Angry",
+          "Fun",
+          "Joy",
+          "Sorrow",
+          "Surprised",
+          "Extra"
+        ]
+      },
+      "springBone": {
+        "groups": 16,
+        "colliderGroups": 12
+      },
+      "materials": {
+        "count": 21,
+        "textures": 27,
+        "images": 27
+      },
+      "animations": {
+        "count": 0
+      },
+      "providedGlb": {
+        "file": "RoyalFantasy_Pack03_Aurelia_Queen_godot.glb",
+        "bytes": 132,
+        "sha256": "af8f8d6a99962f5f14e7e64ead01ea483b582cef6a9eeffaf47e6c4cf2d0c669",
+        "usable": false
+      },
+      "thumbnail": "thumbnail.png",
+      "specSheet": "FICHE_BOUTIQUE.md",
+      "licenseFile": "LICENCE.txt"
+    },
+    {
+      "id": "RoyalFantasy_Pack03_Kitsune_Blade",
+      "name": "Kitsune Blade",
+      "vrmOriginal": {
+        "file": "RoyalFantasy_Pack03_Kitsune_Blade.vrm",
+        "bytes": 17132100,
+        "sha256": "791706d2655fbe13180e739691c6d05f6ac28b8ede4c4f22ee207e7c6781c51e",
+        "specVersion": "0.0",
+        "extension": "VRM"
+      },
+      "geometry": {
+        "triangles": 36227
+      },
+      "rig": {
+        "skinJoints": 129,
+        "humanoidMappings": 54
+      },
+      "facialExpressions": {
+        "count": 15,
+        "names": [
+          "Neutral",
+          "A",
+          "I",
+          "U",
+          "E",
+          "O",
+          "Blink",
+          "Blink_L",
+          "Blink_R",
+          "Angry",
+          "Fun",
+          "Joy",
+          "Sorrow",
+          "Surprised",
+          "Extra"
+        ]
+      },
+      "springBone": {
+        "groups": 16,
+        "colliderGroups": 12
+      },
+      "materials": {
+        "count": 25,
+        "textures": 29,
+        "images": 29
+      },
+      "animations": {
+        "count": 0
+      },
+      "providedGlb": {
+        "file": "RoyalFantasy_Pack03_Kitsune_Blade_godot.glb",
+        "bytes": 132,
+        "sha256": "af8f8d6a99962f5f14e7e64ead01ea483b582cef6a9eeffaf47e6c4cf2d0c669",
+        "usable": false
+      },
+      "thumbnail": "thumbnail.png",
+      "specSheet": "FICHE_BOUTIQUE.md",
+      "licenseFile": "LICENCE.txt"
+    },
+    {
+      "id": "RoyalFantasy_Pack03_Malakor_Lord",
+      "name": "Malakor Lord",
+      "vrmOriginal": {
+        "file": "RoyalFantasy_Pack03_Malakor_Lord.vrm",
+        "bytes": 20544244,
+        "sha256": "18f07ca18aaaab6108e37889b7d99f5d1fa5f1f857c4a8bc90bdbb5906a6c8f4",
+        "specVersion": "0.0",
+        "extension": "VRM"
+      },
+      "geometry": {
+        "triangles": 36554
+      },
+      "rig": {
+        "skinJoints": 149,
+        "humanoidMappings": 54
+      },
+      "facialExpressions": {
+        "count": 15,
+        "names": [
+          "Neutral",
+          "A",
+          "I",
+          "U",
+          "E",
+          "O",
+          "Blink",
+          "Blink_L",
+          "Blink_R",
+          "Angry",
+          "Fun",
+          "Joy",
+          "Sorrow",
+          "Surprised",
+          "Extra"
+        ]
+      },
+      "springBone": {
+        "groups": 17,
+        "colliderGroups": 12
+      },
+      "materials": {
+        "count": 22,
+        "textures": 26,
+        "images": 26
+      },
+      "animations": {
+        "count": 0
+      },
+      "providedGlb": {
+        "file": "RoyalFantasy_Pack03_Malakor_Lord_godot.glb",
+        "bytes": 132,
+        "sha256": "af8f8d6a99962f5f14e7e64ead01ea483b582cef6a9eeffaf47e6c4cf2d0c669",
+        "usable": false
+      },
+      "thumbnail": "thumbnail.png",
+      "specSheet": "FICHE_BOUTIQUE.md",
+      "licenseFile": "LICENCE.txt"
+    },
+    {
+      "id": "RoyalFantasy_Pack03_Seraph_Angel",
+      "name": "Seraph Angel",
+      "vrmOriginal": {
+        "file": "RoyalFantasy_Pack03_Seraph_Angel.vrm",
+        "bytes": 14426760,
+        "sha256": "bd2bcda3adeab6382dd8925d50427c00962a8bd546e2b5e1313b819ed650ed59",
+        "specVersion": "0.0",
+        "extension": "VRM"
+      },
+      "geometry": {
+        "triangles": 27970
+      },
+      "rig": {
+        "skinJoints": 155,
+        "humanoidMappings": 54
+      },
+      "facialExpressions": {
+        "count": 15,
+        "names": [
+          "Neutral",
+          "A",
+          "I",
+          "U",
+          "E",
+          "O",
+          "Blink",
+          "Blink_L",
+          "Blink_R",
+          "Angry",
+          "Fun",
+          "Joy",
+          "Sorrow",
+          "Surprised",
+          "Extra"
+        ]
+      },
+      "springBone": {
+        "groups": 18,
+        "colliderGroups": 12
+      },
+      "materials": {
+        "count": 21,
+        "textures": 27,
+        "images": 27
+      },
+      "animations": {
+        "count": 0
+      },
+      "providedGlb": {
+        "file": "RoyalFantasy_Pack03_Seraph_Angel_godot.glb",
+        "bytes": 132,
+        "sha256": "af8f8d6a99962f5f14e7e64ead01ea483b582cef6a9eeffaf47e6c4cf2d0c669",
+        "usable": false
+      },
+      "thumbnail": "thumbnail.png",
+      "specSheet": "FICHE_BOUTIQUE.md",
+      "licenseFile": "LICENCE.txt"
+    }
+  ],
+  "items": [
+    {
+      "asset_id": "pending-royalfantasy_pack03_aurelia_queen",
+      "name": "Aurelia Queen",
+      "english_name": "RoyalFantasy_Pack03_Aurelia_Queen",
+      "kind": "3D二次元角色模型（VRM原始）",
+      "category": "人物",
+      "sourceUrl": "https://sdesharches.itch.io/cyber-fantasy-avatar-pack-1",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "file": null,
+      "sourceFile": "RoyalFantasy_Pack03_Aurelia_Queen.vrm",
+      "fileSize": 15551000,
+      "sha256": "1753ec9dee5ec628f70eed7bf5ae4d0b3b629dba5e24b15e466fb06eaecd98f5",
+      "storedInRepo": false,
+      "originalPreservedLocally": true,
+      "triangleCount": 30840,
+      "boneCount": 162,
+      "humanoidBoneMappings": 54,
+      "blendShapeCount": 15,
+      "springBoneGroups": 16,
+      "springBoneColliderGroups": 12,
+      "materialCount": 21,
+      "textureCount": 27,
+      "animationCount": 0,
+      "qualityTier": "B二次元角色候选",
+      "notes": "原始 VRM 保留；官方 Godot GLB 为 132 字节空场景占位文件；VRM specVersion=0.0；无内置动画。"
+    },
+    {
+      "asset_id": "pending-royalfantasy_pack03_kitsune_blade",
+      "name": "Kitsune Blade",
+      "english_name": "RoyalFantasy_Pack03_Kitsune_Blade",
+      "kind": "3D二次元角色模型（VRM原始）",
+      "category": "人物",
+      "sourceUrl": "https://sdesharches.itch.io/cyber-fantasy-avatar-pack-1",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "file": null,
+      "sourceFile": "RoyalFantasy_Pack03_Kitsune_Blade.vrm",
+      "fileSize": 17132100,
+      "sha256": "791706d2655fbe13180e739691c6d05f6ac28b8ede4c4f22ee207e7c6781c51e",
+      "storedInRepo": false,
+      "originalPreservedLocally": true,
+      "triangleCount": 36227,
+      "boneCount": 129,
+      "humanoidBoneMappings": 54,
+      "blendShapeCount": 15,
+      "springBoneGroups": 16,
+      "springBoneColliderGroups": 12,
+      "materialCount": 25,
+      "textureCount": 29,
+      "animationCount": 0,
+      "qualityTier": "B二次元角色候选",
+      "notes": "原始 VRM 保留；官方 Godot GLB 为 132 字节空场景占位文件；VRM specVersion=0.0；无内置动画。"
+    },
+    {
+      "asset_id": "pending-royalfantasy_pack03_malakor_lord",
+      "name": "Malakor Lord",
+      "english_name": "RoyalFantasy_Pack03_Malakor_Lord",
+      "kind": "3D二次元角色模型（VRM原始）",
+      "category": "人物",
+      "sourceUrl": "https://sdesharches.itch.io/cyber-fantasy-avatar-pack-1",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "file": null,
+      "sourceFile": "RoyalFantasy_Pack03_Malakor_Lord.vrm",
+      "fileSize": 20544244,
+      "sha256": "18f07ca18aaaab6108e37889b7d99f5d1fa5f1f857c4a8bc90bdbb5906a6c8f4",
+      "storedInRepo": false,
+      "originalPreservedLocally": true,
+      "triangleCount": 36554,
+      "boneCount": 149,
+      "humanoidBoneMappings": 54,
+      "blendShapeCount": 15,
+      "springBoneGroups": 17,
+      "springBoneColliderGroups": 12,
+      "materialCount": 22,
+      "textureCount": 26,
+      "animationCount": 0,
+      "qualityTier": "B二次元角色候选",
+      "notes": "原始 VRM 保留；官方 Godot GLB 为 132 字节空场景占位文件；VRM specVersion=0.0；无内置动画。"
+    },
+    {
+      "asset_id": "pending-royalfantasy_pack03_seraph_angel",
+      "name": "Seraph Angel",
+      "english_name": "RoyalFantasy_Pack03_Seraph_Angel",
+      "kind": "3D二次元角色模型（VRM原始）",
+      "category": "人物",
+      "sourceUrl": "https://sdesharches.itch.io/cyber-fantasy-avatar-pack-1",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "file": null,
+      "sourceFile": "RoyalFantasy_Pack03_Seraph_Angel.vrm",
+      "fileSize": 14426760,
+      "sha256": "bd2bcda3adeab6382dd8925d50427c00962a8bd546e2b5e1313b819ed650ed59",
+      "storedInRepo": false,
+      "originalPreservedLocally": true,
+      "triangleCount": 27970,
+      "boneCount": 155,
+      "humanoidBoneMappings": 54,
+      "blendShapeCount": 15,
+      "springBoneGroups": 18,
+      "springBoneColliderGroups": 12,
+      "materialCount": 21,
+      "textureCount": 27,
+      "animationCount": 0,
+      "qualityTier": "B二次元角色候选",
+      "notes": "原始 VRM 保留；官方 Godot GLB 为 132 字节空场景占位文件；VRM specVersion=0.0；无内置动画。"
+    }
+  ],
+  "localStorage": {
+    "originalArchiveAndVRMRetained": true,
+    "centralBinarySync": "pending",
+    "note": "Metadata only; original VRM binaries are preserved in private workstation archive."
+  }
+}

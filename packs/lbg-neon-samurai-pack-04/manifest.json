@@ -1,0 +1,399 @@
+{
+  "packId": "lbg-neon-samurai-pack-04",
+  "title": "Neon Samurai Pack 04",
+  "creator": "LBG Studios (itch.io publisher: sdesharches)",
+  "sourceUrl": "https://sdesharches.itch.io/cyber-fantasy-avatar-pack-1",
+  "license": {
+    "name": "CC0 1.0 Public Domain",
+    "commercialUse": true,
+    "attributionRequired": false
+  },
+  "sourceClaims": {
+    "format": "VRM 1.0 + Godot 4 GLB",
+    "noGenerativeAI": true,
+    "characters": 4,
+    "facialExpressions": 15,
+    "springBones": true
+  },
+  "download": {
+    "date": "2026-12-14",
+    "archive": "cyber-fantasy-avatar-pack-1-pack-04.zip",
+    "bytes": 58296185,
+    "sha256": "073b2c6d9e54de9e517b51d42bc68b7203a465e2c930a5965731fb601ede9a3f",
+    "zipCrc": null
+  },
+  "preservation": {
+    "originalArchiveRetained": true,
+    "originalVrmRetained": true,
+    "thumbnailsRetained": true,
+    "perCharacterLicenseAndSpecSheetsRetained": true,
+    "conversionPerformed": false
+  },
+  "audit": {
+    "actualVrmExtension": "legacy VRM extension (specVersion 0.0) despite page claiming VRM 1.0",
+    "providedGlbFiles": "All four are 132-byte empty-scene placeholders; no usable meshes or nodes.",
+    "animationClips": "No embedded gameplay animations.",
+    "important": "Keep original VRM as authoritative source; do not replace it with provided GLB placeholders."
+  },
+  "qualityAssessment": {
+    "tier": "B anime-avatar candidate",
+    "scope": "Stylized anime NPC/secondary character candidates; not Genshin/AAA hero quality."
+  },
+  "storage": {
+    "centralBinarySync": "pending",
+    "originalsRetainedLocally": true
+  },
+  "assets": [
+    {
+      "id": "NeonSamurai_Pack04_Kitsune_Shinobi",
+      "name": "Kitsune Shinobi",
+      "vrmOriginal": {
+        "file": "NeonSamurai_Pack04_Kitsune_Shinobi.vrm",
+        "bytes": 15549504,
+        "sha256": "231b19b4a272725d79e3ad03086635bda227b64170fb30328905548ddc48ef80",
+        "specVersion": "0.0",
+        "extension": "VRM"
+      },
+      "geometry": {
+        "triangles": 30760
+      },
+      "rig": {
+        "skinJoints": 162,
+        "humanoidMappings": 54
+      },
+      "facialExpressions": {
+        "count": 15,
+        "names": [
+          "Neutral",
+          "A",
+          "I",
+          "U",
+          "E",
+          "O",
+          "Blink",
+          "Blink_L",
+          "Blink_R",
+          "Angry",
+          "Fun",
+          "Joy",
+          "Sorrow",
+          "Surprised",
+          "Extra"
+        ]
+      },
+      "springBone": {
+        "groups": 16,
+        "colliderGroups": 12
+      },
+      "materials": {
+        "count": 24,
+        "textures": 27,
+        "images": 27
+      },
+      "animations": {
+        "count": 0
+      },
+      "providedGlb": {
+        "file": "NeonSamurai_Pack04_Kitsune_Shinobi_godot.glb",
+        "bytes": 132,
+        "sha256": "af8f8d6a99962f5f14e7e64ead01ea483b582cef6a9eeffaf47e6c4cf2d0c669",
+        "usable": false
+      },
+      "thumbnail": "thumbnail.png",
+      "specSheet": "FICHE_BOUTIQUE.md",
+      "licenseFile": "LICENCE.txt"
+    },
+    {
+      "id": "NeonSamurai_Pack04_Kuro_Blade",
+      "name": "Kuro Blade",
+      "vrmOriginal": {
+        "file": "NeonSamurai_Pack04_Kuro_Blade.vrm",
+        "bytes": 17197284,
+        "sha256": "c18bb7b0bbd0baed0c93cbf058a446078c1ec19be57ef92114c8ba753cf1f19f",
+        "specVersion": "0.0",
+        "extension": "VRM"
+      },
+      "geometry": {
+        "triangles": 37567
+      },
+      "rig": {
+        "skinJoints": 129,
+        "humanoidMappings": 54
+      },
+      "facialExpressions": {
+        "count": 15,
+        "names": [
+          "Neutral",
+          "A",
+          "I",
+          "U",
+          "E",
+          "O",
+          "Blink",
+          "Blink_L",
+          "Blink_R",
+          "Angry",
+          "Fun",
+          "Joy",
+          "Sorrow",
+          "Surprised",
+          "Extra"
+        ]
+      },
+      "springBone": {
+        "groups": 16,
+        "colliderGroups": 12
+      },
+      "materials": {
+        "count": 25,
+        "textures": 29,
+        "images": 29
+      },
+      "animations": {
+        "count": 0
+      },
+      "providedGlb": {
+        "file": "NeonSamurai_Pack04_Kuro_Blade_godot.glb",
+        "bytes": 132,
+        "sha256": "af8f8d6a99962f5f14e7e64ead01ea483b582cef6a9eeffaf47e6c4cf2d0c669",
+        "usable": false
+      },
+      "thumbnail": "thumbnail.png",
+      "specSheet": "FICHE_BOUTIQUE.md",
+      "licenseFile": "LICENCE.txt"
+    },
+    {
+      "id": "NeonSamurai_Pack04_Oni_Shogun",
+      "name": "Oni Shogun",
+      "vrmOriginal": {
+        "file": "NeonSamurai_Pack04_Oni_Shogun.vrm",
+        "bytes": 20544236,
+        "sha256": "2d1bf85c588f75ed2457d981988728be49546a3e3cd0b8a3594d9c0e32f156ca",
+        "specVersion": "0.0",
+        "extension": "VRM"
+      },
+      "geometry": {
+        "triangles": 36554
+      },
+      "rig": {
+        "skinJoints": 149,
+        "humanoidMappings": 54
+      },
+      "facialExpressions": {
+        "count": 15,
+        "names": [
+          "Neutral",
+          "A",
+          "I",
+          "U",
+          "E",
+          "O",
+          "Blink",
+          "Blink_L",
+          "Blink_R",
+          "Angry",
+          "Fun",
+          "Joy",
+          "Sorrow",
+          "Surprised",
+          "Extra"
+        ]
+      },
+      "springBone": {
+        "groups": 17,
+        "colliderGroups": 12
+      },
+      "materials": {
+        "count": 22,
+        "textures": 26,
+        "images": 26
+      },
+      "animations": {
+        "count": 0
+      },
+      "providedGlb": {
+        "file": "NeonSamurai_Pack04_Oni_Shogun_godot.glb",
+        "bytes": 132,
+        "sha256": "af8f8d6a99962f5f14e7e64ead01ea483b582cef6a9eeffaf47e6c4cf2d0c669",
+        "usable": false
+      },
+      "thumbnail": "thumbnail.png",
+      "specSheet": "FICHE_BOUTIQUE.md",
+      "licenseFile": "LICENCE.txt"
+    },
+    {
+      "id": "NeonSamurai_Pack04_Sakura_Ronin",
+      "name": "Sakura Ronin",
+      "vrmOriginal": {
+        "file": "NeonSamurai_Pack04_Sakura_Ronin.vrm",
+        "bytes": 14389824,
+        "sha256": "37cde569b0800536401ac9e87973e6dd49e2c1c986c1782bee5575489e2460d4",
+        "specVersion": "0.0",
+        "extension": "VRM"
+      },
+      "geometry": {
+        "triangles": 27318
+      },
+      "rig": {
+        "skinJoints": 155,
+        "humanoidMappings": 54
+      },
+      "facialExpressions": {
+        "count": 15,
+        "names": [
+          "Neutral",
+          "A",
+          "I",
+          "U",
+          "E",
+          "O",
+          "Blink",
+          "Blink_L",
+          "Blink_R",
+          "Angry",
+          "Fun",
+          "Joy",
+          "Sorrow",
+          "Surprised",
+          "Extra"
+        ]
+      },
+      "springBone": {
+        "groups": 18,
+        "colliderGroups": 12
+      },
+      "materials": {
+        "count": 21,
+        "textures": 27,
+        "images": 27
+      },
+      "animations": {
+        "count": 0
+      },
+      "providedGlb": {
+        "file": "NeonSamurai_Pack04_Sakura_Ronin_godot.glb",
+        "bytes": 132,
+        "sha256": "af8f8d6a99962f5f14e7e64ead01ea483b582cef6a9eeffaf47e6c4cf2d0c669",
+        "usable": false
+      },
+      "thumbnail": "thumbnail.png",
+      "specSheet": "FICHE_BOUTIQUE.md",
+      "licenseFile": "LICENCE.txt"
+    }
+  ],
+  "items": [
+    {
+      "asset_id": "pending-neonsamurai_pack04_kitsune_shinobi",
+      "name": "Kitsune Shinobi",
+      "english_name": "NeonSamurai_Pack04_Kitsune_Shinobi",
+      "kind": "3D二次元角色模型（VRM原始）",
+      "category": "人物",
+      "sourceUrl": "https://sdesharches.itch.io/cyber-fantasy-avatar-pack-1",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "file": null,
+      "sourceFile": "NeonSamurai_Pack04_Kitsune_Shinobi.vrm",
+      "fileSize": 15549504,
+      "sha256": "231b19b4a272725d79e3ad03086635bda227b64170fb30328905548ddc48ef80",
+      "storedInRepo": false,
+      "originalPreservedLocally": true,
+      "triangleCount": 30760,
+      "boneCount": 162,
+      "humanoidBoneMappings": 54,
+      "blendShapeCount": 15,
+      "springBoneGroups": 16,
+      "springBoneColliderGroups": 12,
+      "materialCount": 24,
+      "textureCount": 27,
+      "animationCount": 0,
+      "qualityTier": "B二次元角色候选",
+      "notes": "原始 VRM 保留；官方 Godot GLB 为 132 字节空场景占位文件；VRM specVersion=0.0；无内置动画。"
+    },
+    {
+      "asset_id": "pending-neonsamurai_pack04_kuro_blade",
+      "name": "Kuro Blade",
+      "english_name": "NeonSamurai_Pack04_Kuro_Blade",
+      "kind": "3D二次元角色模型（VRM原始）",
+      "category": "人物",
+      "sourceUrl": "https://sdesharches.itch.io/cyber-fantasy-avatar-pack-1",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "file": null,
+      "sourceFile": "NeonSamurai_Pack04_Kuro_Blade.vrm",
+      "fileSize": 17197284,
+      "sha256": "c18bb7b0bbd0baed0c93cbf058a446078c1ec19be57ef92114c8ba753cf1f19f",
+      "storedInRepo": false,
+      "originalPreservedLocally": true,
+      "triangleCount": 37567,
+      "boneCount": 129,
+      "humanoidBoneMappings": 54,
+      "blendShapeCount": 15,
+      "springBoneGroups": 16,
+      "springBoneColliderGroups": 12,
+      "materialCount": 25,
+      "textureCount": 29,
+      "animationCount": 0,
+      "qualityTier": "B二次元角色候选",
+      "notes": "原始 VRM 保留；官方 Godot GLB 为 132 字节空场景占位文件；VRM specVersion=0.0；无内置动画。"
+    },
+    {
+      "asset_id": "pending-neonsamurai_pack04_oni_shogun",
+      "name": "Oni Shogun",
+      "english_name": "NeonSamurai_Pack04_Oni_Shogun",
+      "kind": "3D二次元角色模型（VRM原始）",
+      "category": "人物",
+      "sourceUrl": "https://sdesharches.itch.io/cyber-fantasy-avatar-pack-1",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "file": null,
+      "sourceFile": "NeonSamurai_Pack04_Oni_Shogun.vrm",
+      "fileSize": 20544236,
+      "sha256": "2d1bf85c588f75ed2457d981988728be49546a3e3cd0b8a3594d9c0e32f156ca",
+      "storedInRepo": false,
+      "originalPreservedLocally": true,
+      "triangleCount": 36554,
+      "boneCount": 149,
+      "humanoidBoneMappings": 54,
+      "blendShapeCount": 15,
+      "springBoneGroups": 17,
+      "springBoneColliderGroups": 12,
+      "materialCount": 22,
+      "textureCount": 26,
+      "animationCount": 0,
+      "qualityTier": "B二次元角色候选",
+      "notes": "原始 VRM 保留；官方 Godot GLB 为 132 字节空场景占位文件；VRM specVersion=0.0；无内置动画。"
+    },
+    {
+      "asset_id": "pending-neonsamurai_pack04_sakura_ronin",
+      "name": "Sakura Ronin",
+      "english_name": "NeonSamurai_Pack04_Sakura_Ronin",
+      "kind": "3D二次元角色模型（VRM原始）",
+      "category": "人物",
+      "sourceUrl": "https://sdesharches.itch.io/cyber-fantasy-avatar-pack-1",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "file": null,
+      "sourceFile": "NeonSamurai_Pack04_Sakura_Ronin.vrm",
+      "fileSize": 14389824,
+      "sha256": "37cde569b0800536401ac9e87973e6dd49e2c1c986c1782bee5575489e2460d4",
+      "storedInRepo": false,
+      "originalPreservedLocally": true,
+      "triangleCount": 27318,
+      "boneCount": 155,
+      "humanoidBoneMappings": 54,
+      "blendShapeCount": 15,
+      "springBoneGroups": 18,
+      "springBoneColliderGroups": 12,
+      "materialCount": 21,
+      "textureCount": 27,
+      "animationCount": 0,
+      "qualityTier": "B二次元角色候选",
+      "notes": "原始 VRM 保留；官方 Godot GLB 为 132 字节空场景占位文件；VRM specVersion=0.0；无内置动画。"
+    }
+  ],
+  "localStorage": {
+    "originalArchiveAndVRMRetained": true,
+    "centralBinarySync": "pending",
+    "note": "Metadata only; original VRM binaries are preserved in private workstation archive."
+  }
+}
