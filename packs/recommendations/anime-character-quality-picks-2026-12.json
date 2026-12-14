@@ -171,6 +171,76 @@
         "检查贴图通道、材质槽与 2K/4K 贴图压缩预算",
         "核对 Fab 与 Unity 两种渠道许可，确认目标游戏商业发行范围"
       ]
+    },
+    {
+      "id": "chio-soma-kayia-genshin-style-character",
+      "name": "Kayia – Stylized Festival Fantasy Character",
+      "source": "chio soma / Fab",
+      "url": "https://www.fab.com/listings/fafcde0f-840a-4f8e-bba4-61683f9a3219",
+      "acquisitionStatus": "付费外部候选；Fab 搜索页近期显示促销价约 USD 29.99、原价约 USD 59.99；未购买、未下载、未导入",
+      "license": "Fab 商品许可档位及具体商业范围需在购买时确认；当前页面未直接展示完整许可条款。",
+      "formats": [
+        "FBX",
+        "PBR 贴图"
+      ],
+      "technicalNotes": "完整服装组合约 135,675 vertices / 184,800 triangles；服装单独约 52,447 vertices / 55,184 triangles；裸身含头发约 83,228 vertices / 129,616 triangles。Epic Skeleton/UE5 Humanoid 加额外骨骼；Apple ARKit BlendShape；身体部件拆分、PBR Metallic/Roughness、BaseColor/Normal/ORM/Opacity/MatID/Emissive 等贴图。",
+      "visualStatus": "已找到商品页和作者展示视频，但本轮尚未完成商品画廊逐张检查及视频逐帧审查；不能认定达到原神级。",
+      "evaluation": "东方节庆/奇幻服装方向与目标动作 RPG 的美术路线相关，完整服装结构和 ARKit 面部系统值得重点审查。明显缺口：商品页明确无 LOD、无 Physics、无 Animations；Cocos 需要自建动画、LOD、头发衣物动态和角色 Shader。",
+      "price": "Fab 搜索结果近期显示 USD 29.99 促销价 / USD 59.99 原价，结账价格可能变化。",
+      "nextChecks": [
+        "审查商品页 13 张图和 Turntable 视频，检查脸部、发丝、服装层级和饰品细节",
+        "检查 FBX 内 BlendShape 名称与数量及额外骨骼权重",
+        "确认拆分部件的材质槽数量和贴图尺寸",
+        "向作者确认许可范围、LOD/动画是否有额外版本",
+        "在 Cocos 中测试 UE5 骨架 FBX 的导入和重定向"
+      ]
+    },
+    {
+      "id": "chio-soma-xi-yue-chinese-fantasy-character",
+      "name": "Xi Yue – Chinese Fantasy Game Character",
+      "source": "chio soma / Fab",
+      "url": "https://www.fab.com/listings/1f96129a-a600-462a-94fa-4ebaceb4775d",
+      "acquisitionStatus": "付费外部候选；Fab 搜索结果近期显示促销价约 USD 29.99、原价约 USD 59.99；未购买、未下载、未导入",
+      "license": "Fab 商品许可档位及具体商业范围需在购买时确认；当前页面未直接展示完整许可条款。",
+      "formats": [
+        "FBX",
+        "PBR 贴图"
+      ],
+      "technicalNotes": "完整组合约 96,383 vertices / 149,892 triangles；服装约 48,956 vertices / 77,192 triangles；裸身含头发约 59,651 vertices / 38,994 triangles（页面原始统计口径）。Apple ARKit BlendShape；Epic Skeleton/UE5 Humanoid 加额外骨骼；BaseColor、Normal、ORM、Roughness、Metallic、Opacity/Alpha、MatID、Emissive 等 PBR 贴图。",
+      "visualStatus": "已找到 Fab 商品页和作者展示视频；尚未完成逐图/逐帧视觉检查，不能认定达到原神级。",
+      "evaluation": "中国风动作 RPG 角色方向匹配度较高，角色拆件、ARKit 和额外骨骼结构值得审查。商品页明确无 LOD、无 Physics、无 Animations；须将这些缺口计入接入成本。",
+      "price": "Fab 搜索结果近期显示 USD 29.99 促销价 / USD 59.99 原价，结账价格可能变化。",
+      "nextChecks": [
+        "审查 13 张商品图及 Turntable 视频的正侧背面、脸部和服装近景",
+        "核验 BlendShape、额外骨骼和服装 Morph 是否正常",
+        "确认贴图分辨率、材质槽及源文件",
+        "核对商业许可和是否允许转换为 GLB",
+        "测试 Cocos 角色 Shader、骨骼动画和移动端资源预算"
+      ]
+    },
+    {
+      "id": "oleksandr-stylized-witch-arkit",
+      "name": "Stylized Witch Character with Broom – ARKit Face Rig",
+      "source": "Oleksandr1987 / Fab",
+      "url": "https://www.fab.com/listings/448c7f17-b2b0-4ceb-8afc-62d97c020e49",
+      "acquisitionStatus": "付费外部候选；页面未提取到价格；未购买、未下载、未导入",
+      "license": "Fab 商品许可档位和商业使用范围尚未核实，购买前必须确认。",
+      "formats": [
+        "Maya .ma",
+        "FBX",
+        "PNG PBR 贴图"
+      ],
+      "technicalNotes": "约 60,000 triangles（角色 57,000 + 扫帚 3,000）；约 31,000 vertices；Maya Advanced Skeleton 身体 Rig；Apple ARKit BlendShape/关节面部绑定；PBR 布料、皮革、金属装饰和头发贴图；UV 非重叠。商品页提供 Maya 源文件与 FBX。",
+      "visualStatus": "尚未完成商品图逐张审查；有官方 Demo 视频入口，未逐帧验证；不能认定达到原神级。",
+      "evaluation": "适合作为奇幻法师角色的身体/面部绑定候选；相比普通低模有更完整的面部技术结构，但没有已确认的动作库，且 Maya Advanced Skeleton 控制 Rig 不等于 FBX 中完整保留引擎可用控制器。",
+      "price": "页面当前未提取到可核验价格。",
+      "nextChecks": [
+        "观看官方 Demo 并检查角色正侧背视图、脸部、帽子、头发和服装细节",
+        "确认 FBX 是否包含面部 BlendShape、身体 Deform Rig 和可用权重",
+        "确认 Maya Advanced Skeleton 插件依赖与导出限制",
+        "核对贴图具体分辨率、材质槽数量及授权",
+        "测试 FBX 导入 Cocos 后的面部与身体动画"
+      ]
     }
   ],
   "renderingReferences": [
