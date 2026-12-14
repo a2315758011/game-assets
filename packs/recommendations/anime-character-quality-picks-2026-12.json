@@ -336,6 +336,27 @@
         "确认是否附带攻击/受击/死亡动画或仅绑定",
         "制作 Cocos Toon 材质并评估移动端性能"
       ]
+    },
+    {
+      "id": "azar3d-ari-anime-character",
+      "name": "Ari – Anime Stylized Female Character",
+      "source": "Azar 3D Studio / Blendkit",
+      "url": "https://www.blendkit.com/asset-gallery-detail/909ed72f-f0d7-413b-95ef-272f49fc8cc8/",
+      "acquisitionStatus": "外部候选；页面标注 Full Plan 访问，当前未下载、未导入；需确认订阅访问条件与商业授权正文",
+      "license": "页面标签为 Royalty free，但完整许可条款与商业使用/修改/再分发限制尚未逐条核验；不得仅凭标签批准商业入库",
+      "formats": [
+        "Blender 模型（具体下载格式需获取后核验）"
+      ],
+      "technicalNotes": "官方 Blendkit 页面列出 57,198 polygons、约 102.8 MiB；全身与武器 Rig、面部 Shape Keys（眨眼、眼球移动、眉毛、张嘴、微笑）、4K PBR 贴图；角色带两把可动腿挂手枪。页面未披露骨骼数、BlendShape 精确数量、动画片段清单和导出格式。",
+      "visualStatus": "商品页描述为战术风格动漫女性角色（护目镜、短上衣、短裤、长靴、腿挂武器）；本轮核对了页面信息，但未取得可供高清逐图检查的原始模型或完整转台。视觉风格偏现代战术动漫，不是原神奇幻主角方向，未通过原神级审批。",
+      "evaluation": "中等面数、4K PBR、面部变形和角色/武器绑定使其适合作为 Cocos 角色面部与装备挂点技术候选；Full Plan 访问限制和授权细节未明，不能标记为免费可下载或 production-ready。",
+      "nextChecks": [
+        "确认 Full Plan 的具体获取门槛及实际文件格式",
+        "取得模型后检查正侧背视图、面部近景、头发与服装拓扑",
+        "核验骨骼层级、蒙皮权重、Shape Keys 命名及武器挂点",
+        "核对许可全文与 Cocos 商业发行适用范围",
+        "导入 Cocos Creator 检查材质、面部变形和移动端性能"
+      ]
     }
   ],
   "renderingReferences": [
