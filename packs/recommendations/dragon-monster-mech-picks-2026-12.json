@@ -255,6 +255,103 @@
         "在 Blender 检查面部控制板是否只存在于 .blend、FBX 是否保留必要面部控制",
         "测试 GLB/FBX 在 Cocos 的骨骼与动画兼容性"
       ]
+    },
+    {
+      "id": "literock-ashwing-drake-lite-2026",
+      "name": "Ashwing Drake Lite · 免费动画飞龙",
+      "source": "Literock Studios / itch.io",
+      "url": "https://literock-studios.itch.io/ashwing-drake-lite",
+      "license": "作者页面明确允许任意数量商业/个人游戏使用，无版税；可修改，不得重新上传或转售素材本体；完整许可随 ZIP 提供，入库前仍需保存并核对 LICENSE 文件。",
+      "formats": [
+        "FBX",
+        "GLB",
+        "ZIP（页面列出 21 MB）"
+      ],
+      "tags": [
+        "免费",
+        "CC非开放许可",
+        "飞龙",
+        "61骨骼",
+        "6段动画",
+        "2K PBR",
+        "折翼修正形态键"
+      ],
+      "acquisitionStatus": "免费候选；官方页面提供 $0 下载入口，但本轮未完成二进制下载；未入库、未导入",
+      "technicalNotes": "官方页面：11,992 triangles；61 bones；6 段 30fps 动画（Idle、Walk、Roar、Bite、Takeoff、Fly）；4 influences/vertex；2K BaseColor、Normal、Metallic/Roughness，嵌入 FBX/GLB；包含 folded-wing corrective blend shapes；12m 翼展。完整付费版另含 33 动画、4 LOD、4K 贴图与 16 色变体，不应把付费版内容算入 Lite。",
+      "visualStatus": "已核对官方商品页文字与规格，页面提供模型预览图入口；未完成高清多视角/材质近景审查。风格为西方翼手龙/飞龙，不认定原神级 Boss 视觉。",
+      "evaluation": "这是当前值得优先获取的零成本 Cocos 龙类技术样本：文件小、骨骼清晰、GLB/FBX 双格式、具备基础战斗动作与折翼修正形态键。适合先验证飞行骨骼、动作导入和移动端预算；6 段动作不足以支撑完整 Boss 战斗。",
+      "nextChecks": [
+        "获取 $0 ZIP 并保留原始压缩包与 LICENSE",
+        "解包核对 FBX/GLB 文件哈希、贴图与 Shape Keys",
+        "用 gltf-validator 检查 GLB，再用 Blender 检查 61 骨骼和 6 段动作",
+        "导入 Cocos Creator 验证骨骼动画、折翼形态键和材质",
+        "测量手机端 GPU/CPU/内存及实际帧率"
+      ]
+    },
+    {
+      "id": "adamdevnoob-ryujin-dragon-boss",
+      "name": "Ryūjin · Legendary Dragon Boss",
+      "source": "Adamdevnoob / itch.io",
+      "url": "https://adamdevnoob.itch.io/ryjin-legendary-dragon-3d-boss-asset",
+      "license": "页面声明 Royalty-Free Commercial License，允许不限数量商业/个人项目使用，但禁止转售或再分发原始素材；本轮商品页面显示下载当前不可用，无法取得随包 LICENSE 复核。",
+      "formats": [
+        "GLB",
+        "FBX",
+        "OBJ",
+        "Godot 4 Demo"
+      ],
+      "tags": [
+        "Boss龙",
+        "92骨骼",
+        "17段动画",
+        "4套2K PBR皮肤",
+        "单材质",
+        "Godot演示"
+      ],
+      "acquisitionStatus": "监控候选；页面列出下载当前不可用；未下载、未入库、未导入",
+      "technicalNotes": "官方页面声明 46,312 triangles / 23,548 vertices；单一 PBR 材质；92 骨骼，包含下颌、舌头、眼睑、眉毛、鬃毛、四肢趾爪与四指翼；17 段命名动画；4 套 2K PBR 皮肤（Albedo、Normal、Roughness、Metallic、AO、Emission）；作者称已在 Godot 4 实测并提供可玩演示场景。",
+      "visualStatus": "本轮读取官方完整规格页面；未能取得实际模型文件或完整高清画廊，不能判断细节完成度，更不能认定原神级。",
+      "evaluation": "技术结构非常有价值：单材质、92 骨骼、17 段动作、4 皮肤和 Godot 演示，值得持续监控。但页面明确显示当前不可下载，暂时不能进入实际采购/集成队列。",
+      "nextChecks": [
+        "定期确认下载恢复状态",
+        "下载恢复后保存完整原始 ZIP 与 LICENSE",
+        "在 Blender 检查翼膜、尾部、头部与蒙皮变形",
+        "检查 Godot 演示场景和 17 段动作，再迁移 Cocos",
+        "用实机测试单材质与 2K 贴图的 Boss 表现"
+      ]
+    },
+    {
+      "id": "rasingan-dark-dragon-15anim-2026",
+      "name": "Dark Dragon · 15段动画暗黑龙",
+      "source": "rasingan9955-alt / itch.io",
+      "url": "https://rasingan9955-alt.itch.io/dark-dragon-rigged-animated-game-creature-15-animations",
+      "license": "页面提供 Name Your Own Price 下载，但当前页面未明确列出商业使用许可全文；在获取 ZIP 并核对 LICENSE 前，不得用于商业发行或镜像分发。",
+      "formats": [
+        "FBX",
+        "GLB",
+        "BLEND",
+        "OBJ",
+        "PNG贴图包"
+      ],
+      "tags": [
+        "可自定价",
+        "暗黑龙",
+        "45骨骼",
+        "15段动画",
+        "4色皮肤",
+        "2K贴图"
+      ],
+      "acquisitionStatus": "免费/自定价候选；页面列出各格式下载包，本轮未下载；授权待核验",
+      "technicalNotes": "官方页面列出 16,764 triangles、单网格、单 PBR 材质；45 骨骼；15 段 30fps 动画（Idle、Walk、Run、Fly、Glide、TakeOff、Land、Bite、ClawAttack、TailSwipe、FireBreath、FlyFireBreath、Roar、Hit、Death）；2K BaseColor、Normal、Emission；Shadow/Ember/Forest/Frost 四色；FireSocket 口部挂点。",
+      "visualStatus": "已核对官方商品页的造型描述与规格，未取得模型/高清预览进行独立审美验收；暗黑西方龙方向，未认定原神级。",
+      "evaluation": "规格/体积适合做移动端 Boss 性能基线，动作覆盖比 Ashwing Lite 完整；但授权不透明、单材质和单网格的真实材质质量未核验，先作为待授权核验的技术候选。",
+      "nextChecks": [
+        "下载前确认 ZIP 内 LICENSE 与商业用途条款",
+        "保存原始各格式压缩包及 SHA-256",
+        "检查 15 段动作、45 骨骼、FireSocket 和四套皮肤",
+        "在 Cocos 验证 GLB 骨骼动画与 PBR 通道",
+        "若授权允许，再评估镜像入库"
+      ]
     }
   ],
   "acquisitionLog": [
