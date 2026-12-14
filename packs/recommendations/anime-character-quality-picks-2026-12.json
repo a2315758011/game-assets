@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "高品质二次元角色候选与 Cocos 渲染技术路线",
-  "reviewedAt": "2026-12-13",
+  "reviewedAt": "2026-12-14",
   "purpose": "面向接近商业级二次元动作 RPG 的角色资产筛选。此文件是外部候选与技术参考清单，不代表已购买、下载或进入二进制库存。",
   "acceptancePolicy": [
     "必须检查正侧背视图、脸部/眼睛/发型/服装近景与实际光照下的画面；商品标题、面数或卖家 AAA 宣称不能单独作为通过依据。",
@@ -141,6 +141,35 @@
         "检查实际 BlendShape、Rig 和动作内容",
         "确认贴图分辨率、材质数量与源文件",
         "评估 160 MB 下载包是否包含可编辑源文件和许可说明"
+      ]
+    },
+    {
+      "id": "inori-roloart-165-blendshapes",
+      "name": "Inori – Anime Style Character",
+      "source": "RoloArt / Fab；同款 Unity Asset Store 商品",
+      "url": "https://www.fab.com/listings/91f28920-245c-403b-ad1b-c7d0b161262c",
+      "relatedUrls": [
+        "https://assetstore.unity.com/packages/3d/characters/humanoids/inori-3d-anime-style-character-306373"
+      ],
+      "acquisitionStatus": "付费外部候选；Fab 当前价格/许可档位需购买前核对；Unity Asset Store 同款页面标价 USD 20；未购买、未下载、未导入",
+      "license": "Fab 商品页当前未展示可核验许可条款；Unity 同款页面标注 Standard Unity Asset Store EULA / Single Entity。需确认实际购买渠道的许可及商业项目范围。",
+      "formats": [
+        "FBX",
+        "GLB",
+        "glTF",
+        "USDZ（Fab 页面列出）",
+        "Unity Package（Unity Asset Store 同款）"
+      ],
+      "technicalNotes": "Humanoid 骨架；165 个面部 BlendShape（含 52 ARKit、MMD、VRChat Visemes、Eye Look）；支持 Mixamo/通用 Humanoid 动画；Unity 同款页面声明 166.3K polygons、87.2K vertices、2K–4K 贴图、11 材质、6 Prefab，并有 Magica Cloth 2 头发/衣物动态方案与基础约束替代方案。",
+      "visualStatus": "已查看商品预览图：角色为粉发、浅色服装的精致日系动漫头像/全身风格；视觉方向更接近高品质动漫 Avatar，而非已证实的原神级动作 RPG 主角。只完成初步预览检查，未完成全部九张图与实际模型转台检查。",
+      "evaluation": "高价值面部系统与角色技术候选，适合作为表情、眼球控制、头发/衣物动态和 Toon 材质研究对象。视觉风格与原神仍有差距，暂不列为最终主角资产；需要重点检查服装层次、面部阴影、眼睛材质和动画变形。",
+      "price": "Unity Asset Store 同款页面标价 USD 20；Fab 当前价格未从页面提取确认。",
+      "nextChecks": [
+        "检查完整正/侧/背视图和脸部近景，重点看眼睛、头发分束、服装层次",
+        "核对 FBX/GLB 导出后 165 个 BlendShape 是否完整保留",
+        "确认 Magica Cloth 2 依赖是否可脱离 Unity 转换为 Cocos 可用动态方案",
+        "检查贴图通道、材质槽与 2K/4K 贴图压缩预算",
+        "核对 Fab 与 Unity 两种渠道许可，确认目标游戏商业发行范围"
       ]
     }
   ],
