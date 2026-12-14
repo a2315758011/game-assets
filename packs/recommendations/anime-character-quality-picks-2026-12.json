@@ -13,7 +13,7 @@
   "candidates": [
     {
       "id": "neon-nova-enhanced-anime-character",
-      "name": "Neon Nova Enhanced – Expressive Animated Anime Character",
+      "name": "Neon Nova v3.0 – Animated Female NPC",
       "source": "Fab",
       "url": "https://www.fab.com/listings/2dfc68fe-458c-41b0-bb3a-79b6dab16c91",
       "acquisitionStatus": "重点外部候选；未购买、未下载、未导入",
@@ -23,17 +23,17 @@
         "GLB",
         "BLEND（页面描述称包含 Blender 动作库，需核对实际交付）"
       ],
-      "technicalNotes": "商品页面搜索摘要声明：103 骨骼角色骨架、32 根专用面部骨骼、52 个 ARKit 命名 BlendShape、15 个口型 Viseme、28 组面部表情预设、117 个 FBX/GLB 动画（Blender 动作库 118 个）、4 档 LOD、头发后束与服装带子次级动态烘焙、2K PBR 贴图，并包含 Root Motion 与原地移动两种动作版本。",
-      "visualStatus": "商品预览尚未完成逐图验收；不能认定达到原神级。",
-      "evaluation": "目前发现的技术规格最完整候选之一，特别适合检查动作库、面部系统和 LOD 是否真实可用。需警惕动作数量不等于动作质量，且烘焙的头发/服装动态未必能满足 Cocos 实时物理需求。",
+      "technicalNotes": "已核对 2026-12-14 官方 Fab 页面：v3.0 为 131 种独立动画、166 个总动作条目；106 骨骼（32 面部骨骼）；67 个 facial morph targets（52 ARKit 命名、15 visemes），9 个经批准表情预设；4 档 LOD：39,718 / 23,013 / 9,988 / 4,997 triangles；2 个 PBR 材质，身体贴图 2K、细节贴图 1K；Blender、FBX、GLB。官方称四档 GLB 均通过 Khronos glTF Validator，零错误；导出有重新导入验证，但尚未在 Unity/Unreal/Godot 引擎独立测试。",
+      "visualStatus": "本轮核对了新版官方商品页和 14 张商品媒体入口；页面说明宣传图和动作演示由真实角色渲染，但尚未完成逐图审美打分。视觉方向为赛博朋克动漫 NPC，不等于原神奇幻主角级；仍需检查脸部、头发分束、服装复杂度和材质表现。",
+      "evaluation": "目前清单中技术规格最完整的动画/NPC 候选之一，适合用于 Cocos 骨骼、LOD、表情和动作库导入压力测试；不是已通过原神级美术审查的主角资产。限制：定制骨架需要重定向；肩部极端抬臂有变形风险；部分表情形变较弱；LOD1/2 不适合面部特写，LOD3 无面部 Morph；基础资产使用 Meshy 生成，后续有 AI 辅助制作披露。",
       "nextChecks": [
-        "取得完整预览并检查脸部、发束、服装层级和整体造型",
-        "购买前核对 117 个动画是否为独立可重定向 Clip，是否有 Root Motion 元数据",
-        "核对 4 档 LOD 的面数与材质槽变化",
-        "确认 BlendShape 在 GLB/FBX 导出后完整保留",
-        "验证头发/服装动态是否为骨骼动画还是烘焙效果",
-        "核对商品许可与最终交付格式"
-      ]
+        "取得许可后下载 Blender、FBX、GLB 原始文件并保留全部版本",
+        "用 gltf-validator 再验收 GLB，逐一检查四档 LOD 与面部 Morph 保留情况",
+        "在 Blender 检查肩部、手指、头发和服装动画变形",
+        "在 Cocos Creator 3.8 验证自定义骨架重定向、动画数量、LOD 和材质",
+        "与原神级角色基准图进行脸部/头发/服装/材质四维盲评"
+      ],
+      "price": "Fab 当前需选择许可后显示价格；本轮未核实结账价。"
     },
     {
       "id": "amara-stylized-female-625-blendshapes",
@@ -47,15 +47,15 @@
         "BLEND（页面描述提及）",
         "PNG 贴图"
       ],
-      "technicalNotes": "页面声明 101,474 triangles / 79,087 vertices；101 骨骼人形骨架；8 个网格共 625 个 BlendShape/Morph 通道，含眨眼、口型与情绪；72 张 2K/1K/512 PBR PNG 贴图。页面标注非 AI 生成，但允许 AI 使用。无评分，页面未公开可读价格。",
-      "visualStatus": "未完成多视图与细节图视觉验收；不能认定达到原神级。",
-      "evaluation": "当前最值得优先索取/购买评估的技术候选：面部系统完整、拓扑与骨骼规格明确。主要风险是页面规格较强但缺少独立评价，且默认 PBR 资产不等于 Cocos 二次元角色渲染成品。",
+      "technicalNotes": "官方页面确认 101,474 triangles / 79,087 vertices；101 骨骼 humanoid skeleton，单顶点最多 4 个权重；625 个 BlendShape/Morph 通道分布在 8 个网格（Body、Brows、Eyes、EyeOcclusion、TearLine、Tongue、Bangs、Ponytail）；72 张 Power-of-Two PBR PNG，尺寸 2K/1K/512；FBX 7.4 Binary 含骨骼、嵌入贴图及 625 个 intact blendshapes；另含 Blender 5.2 源文件和 SPECS_REPORT。官方页未列出随包动作库数量。",
+      "visualStatus": "已读取 Fab 官方商品页及 4 个商品媒体入口。页面技术规格完整，但当前可见媒体仅能确认角色全身/多角度造型，未完成高清脸部、头发、服装细节逐图审美打分；不认定达到原神级。",
+      "evaluation": "面部系统技术含量很高，尤其眼睛、泪线、舌头、刘海和马尾分网格；但它不是因为 625 个 BlendShape 就自动达到原神视觉。需要验证 FBX 到 Cocos 后 625 通道是否保留、材质/贴图是否适配，并补充动作库和动态头发/服装。",
       "nextChecks": [
-        "检查脸部比例、眼睛结构、发束层次、服装细节和材质质感",
-        "检查 FBX 是否完整保留 625 通道及骨骼权重",
-        "确认 FBX 外的 Blender 源文件是否实际包含在下载包",
-        "确认授权与贴图/源文件使用限制",
-        "转换 GLB/FBX 到 Cocos 后验证 BlendShape 和性能"
+        "检查完整画廊及脸部高清特写，重点评估面部比例、发束、服装轮廓与材质",
+        "验证 FBX 中 625 Morph Target 实际命名、权重和网格归属",
+        "检查 72 张贴图的内容、通道、尺寸与重复项",
+        "在 Cocos 测试多网格 BlendShape 驱动性能",
+        "确认购买许可及商业发行范围"
       ]
     },
     {
@@ -183,16 +183,16 @@
         "FBX",
         "PBR 贴图"
       ],
-      "technicalNotes": "完整服装组合约 135,675 vertices / 184,800 triangles；服装单独约 52,447 vertices / 55,184 triangles；裸身含头发约 83,228 vertices / 129,616 triangles。Epic Skeleton/UE5 Humanoid 加额外骨骼；Apple ARKit BlendShape；身体部件拆分、PBR Metallic/Roughness、BaseColor/Normal/ORM/Opacity/MatID/Emissive 等贴图。",
-      "visualStatus": "已找到商品页和作者展示视频，但本轮尚未完成商品画廊逐张检查及视频逐帧审查；不能认定达到原神级。",
-      "evaluation": "东方节庆/奇幻服装方向与目标动作 RPG 的美术路线相关，完整服装结构和 ARKit 面部系统值得重点审查。明显缺口：商品页明确无 LOD、无 Physics、无 Animations；Cocos 需要自建动画、LOD、头发衣物动态和角色 Shader。",
+      "technicalNotes": "完整服装组合约 135,675 vertices / 184,800 triangles；服装单独约 52,447 vertices / 55,184 triangles；裸身含头发约 83,228 vertices / 129,616 triangles。Epic Skeleton/UE5 Humanoid 加额外骨骼；Apple ARKit BlendShape；身体部件拆分、PBR Metallic/Roughness、BaseColor/Normal/ORM/Opacity/MatID/Emissive 等贴图。 官方 Fab 页面本轮复核确认：UE5 Epic Skeleton/Humanoid 加额外骨骼；全套 184,800 triangles；服装 55,184 triangles；身体+头发 129,616 triangles；PBR Metallic/Roughness 贴图含 BaseColor、Normal、ORM、Roughness、Metallic、Opacity/Alpha、MatID、Emissive。 商品页明确没有 LOD、Physics、Blueprints、Animations。",
+      "visualStatus": "已复核 Fab 官方页面的 13 张画廊入口及作者视频说明；本轮仍无法逐张下载媒体进行高清检查。官方定位为中国新年/节庆风格奇幻动漫角色，具备较完整的服装拆件和 ARKit 脸部，但没有动画/LOD/物理。视觉未通过原神级审批。",
+      "evaluation": "风格方向与东方奇幻角色相关，角色造型有潜力；但 184.8K triangles 且无 LOD、无动画、无物理，Cocos 移动端接入成本较高。必须先补齐动作、LOD、头发/衣物动态，不应仅凭 ARKit 和面数判断为高品质。",
       "price": "Fab 搜索结果近期显示 USD 29.99 促销价 / USD 59.99 原价，结账价格可能变化。",
       "nextChecks": [
-        "审查商品页 13 张图和 Turntable 视频，检查脸部、发丝、服装层级和饰品细节",
-        "检查 FBX 内 BlendShape 名称与数量及额外骨骼权重",
-        "确认拆分部件的材质槽数量和贴图尺寸",
-        "向作者确认许可范围、LOD/动画是否有额外版本",
-        "在 Cocos 中测试 UE5 骨架 FBX 的导入和重定向"
+        "获取 FBX 后检查服装各部件和 ARKit BlendShape",
+        "建立 LOD0/1/2/3 并验证轮廓与面部",
+        "为 Cocos 制作 Toon 材质和头发/衣物动态",
+        "为攻击、受击、闪避、移动补充动作",
+        "做中端 Android 实机性能测试"
       ]
     },
     {
@@ -206,16 +206,16 @@
         "FBX",
         "PBR 贴图"
       ],
-      "technicalNotes": "完整组合约 96,383 vertices / 149,892 triangles；服装约 48,956 vertices / 77,192 triangles；裸身含头发约 59,651 vertices / 38,994 triangles（页面原始统计口径）。Apple ARKit BlendShape；Epic Skeleton/UE5 Humanoid 加额外骨骼；BaseColor、Normal、ORM、Roughness、Metallic、Opacity/Alpha、MatID、Emissive 等 PBR 贴图。",
-      "visualStatus": "已找到 Fab 商品页和作者展示视频；尚未完成逐图/逐帧视觉检查，不能认定达到原神级。",
-      "evaluation": "中国风动作 RPG 角色方向匹配度较高，角色拆件、ARKit 和额外骨骼结构值得审查。商品页明确无 LOD、无 Physics、无 Animations；须将这些缺口计入接入成本。",
+      "technicalNotes": "完整组合约 96,383 vertices / 149,892 triangles；服装约 48,956 vertices / 77,192 triangles；裸身含头发约 59,651 vertices / 38,994 triangles（页面原始统计口径）。Apple ARKit BlendShape；Epic Skeleton/UE5 Humanoid 加额外骨骼；BaseColor、Normal、ORM、Roughness、Metallic、Opacity/Alpha、MatID、Emissive 等 PBR 贴图。 官方 Fab 页面本轮复核确认：UE5 Epic Skeleton/Humanoid 加额外骨骼；全套 149,892 triangles；服装 77,192 triangles；裸身+头发 38,994 triangles；PBR Metallic/Roughness 贴图含 BaseColor、Normal、ORM、Roughness、Metallic、Opacity/Alpha、MatID、Emissive。 商品页明确没有 LOD、Physics、Blueprints、Animations。",
+      "visualStatus": "已复核 Fab 官方商品页的 12 张画廊入口及作者视频说明；尚未完成高清逐图检查。官方定位为中国风幻想角色；外观方向值得继续审查，但不认定达到原神级。",
+      "evaluation": "与东方奇幻 RPG 题材匹配；面部 ARKit、拆件服装和 PBR 材质具备可用基础。没有 LOD、物理、动画，且近 150K triangles 的全套模型需要移动端优化。应先作为候选，不是可直接使用的最终主角。",
       "price": "Fab 搜索结果近期显示 USD 29.99 促销价 / USD 59.99 原价，结账价格可能变化。",
       "nextChecks": [
-        "审查 13 张商品图及 Turntable 视频的正侧背面、脸部和服装近景",
-        "核验 BlendShape、额外骨骼和服装 Morph 是否正常",
-        "确认贴图分辨率、材质槽及源文件",
-        "核对商业许可和是否允许转换为 GLB",
-        "测试 Cocos 角色 Shader、骨骼动画和移动端资源预算"
+        "审查高清正侧背视图与脸部近景",
+        "检查服装细节和饰品轮廓是否达到商业角色标准",
+        "核验 ARKit Morph 和额外骨骼权重",
+        "建立 LOD 与 Cocos 动画方案",
+        "核对商业许可后再考虑采购"
       ]
     },
     {
@@ -240,6 +240,78 @@
         "确认 Maya Advanced Skeleton 插件依赖与导出限制",
         "核对贴图具体分辨率、材质槽数量及授权",
         "测试 FBX 导入 Cocos 后的面部与身体动画"
+      ]
+    },
+    {
+      "id": "antro-rona-163-blendshapes",
+      "name": "Rona – 3D Anime Style Character",
+      "source": "Antro / Unity Asset Store",
+      "url": "https://assetstore.unity.com/packages/3d/characters/humanoids/humans/rona-3d-anime-style-character-247220",
+      "acquisitionStatus": "付费外部候选；当前价格需打开 Unity 商店确认；未购买、未下载、未导入",
+      "license": "Unity Asset Store Standard EULA，最终商业用途范围以购买时适用的 EULA 与商品页为准；Magica Cloth 2 为额外依赖，不应默认已包含。",
+      "formats": [
+        "Unity Package",
+        "FBX（页面注明可用于其他引擎）"
+      ],
+      "technicalNotes": "官方 Unity 页面：131K polygons / 69.2K vertices；2K–4K 贴图；6 个材质；Humanoid Rig；163 个 BlendShape，含 52 ARKit、MMD、VRChat Visemes、Eye Look 和其他面部表情；另含身体/服装调整 BlendShape；支持 Mixamo/其他 Humanoid 动画。含 lilToon Shader；Magica Cloth 2 需单独购买，另提供基础 constraints 版本。",
+      "visualStatus": "本轮确认官方 Unity 商品页和技术说明；尚未完成全部商品图高清检查。更偏精致动漫 Avatar/VTuber 路线，不能直接认定原神级动作 RPG 主角。",
+      "evaluation": "面部 BlendShape、眼球/口型和身体服装调整技术值得作为 Cocos 角色系统参考；限制是依赖 Unity Package、LilToon 和 Magica Cloth 2，迁移 Cocos 需重建材质和头发/衣物动态。",
+      "nextChecks": [
+        "查看商品画廊与脸部特写，评估是否符合目标美术",
+        "购买后核验 FBX 是否保留 163 个 BlendShape",
+        "确认 Magica Cloth 2 非必需基础版本的实际功能",
+        "提取贴图并制作 Cocos Toon 材质适配",
+        "测量移动端面部 BlendShape 成本"
+      ]
+    },
+    {
+      "id": "antro-erin-128-blendshapes",
+      "name": "Erin – 3D Anime Character",
+      "source": "Antro / Fab；Unity Asset Store 同款",
+      "url": "https://www.fab.com/listings/279074fd-7006-4225-be17-ecb93f9c90af",
+      "relatedUrls": [
+        "https://assetstore.unity.com/packages/3d/characters/humanoids/erin-3d-anime-character-351602"
+      ],
+      "acquisitionStatus": "付费外部候选；第三方价格跟踪曾显示 USD 10，但不是当前官方报价；未购买、未下载、未导入",
+      "license": "Unity Asset Store Standard EULA 或 Fab 购买渠道适用许可；必须在实际购买渠道确认商业发行范围。Magica Cloth 2 需单独购买。",
+      "formats": [
+        "Unity Package",
+        "FBX（Fab 商品页列出）"
+      ],
+      "technicalNotes": "官方页面：186.3K polygons / 97K vertices；2K–4K 贴图；11 个材质；Humanoid Rig，兼容 Unity Humanoid 与 UE5 Epic Skeleton；128 BlendShape，含 52 ARKit、MMD、VRChat Visemes、Eye Look 和其他表情；Lil Toon Shader；Magica Cloth 2 头发/衣物动态另购，基础 constraints 版本可用。",
+      "visualStatus": "已核对官方商品技术页面与画廊媒体入口；尚未完成高清逐图审查。定位为动漫 Avatar，不能凭高面数判定为原神级。",
+      "evaluation": "适合研究高面数动漫角色的头发、服装和面部表情；186K polygons 对移动端压力较大，且无明确专属动作库。列为技术对照，不列为主角优先采购。",
+      "nextChecks": [
+        "审查脸部近景和头发分束质量",
+        "检查 11 个材质是否可合批及贴图尺寸",
+        "核验 128 BlendShape 导出保留情况",
+        "建立移动端 LOD 和贴图预算",
+        "确认当前价格和购买渠道许可"
+      ]
+    },
+    {
+      "id": "antro-aven-128-blendshapes",
+      "name": "Aven – Anime Style 3D Character Model",
+      "source": "Antro / Fab；Unity Asset Store 同款",
+      "url": "https://www.fab.com/listings/d59e6f04-36b4-4293-b96d-ba5bb004676f",
+      "relatedUrls": [
+        "https://assetstore.unity.com/packages/3d/characters/humanoids/aven-3d-character-325427"
+      ],
+      "acquisitionStatus": "付费外部候选；当前价格需打开官方商店确认；未购买、未下载、未导入",
+      "license": "Unity Asset Store Standard EULA 或 Fab 购买渠道适用许可；需核对商业发行范围。Magica Cloth 2 为额外依赖。",
+      "formats": [
+        "Unity Package",
+        "FBX（Fab 商品页列出）"
+      ],
+      "technicalNotes": "官方页面：103.9K polygons / 53.4K vertices；2K–4K 贴图；7 个材质；Humanoid Rig；128 BlendShape，含 52 ARKit、MMD、VRChat Visemes、Eye Look；支持 Mixamo/其他 Humanoid 动画；LilToon Shader；Magica Cloth 2 需单独购买，另有基础 constraints 版本。",
+      "visualStatus": "已核对官方商品规格与画廊入口；尚未完成高清逐图检查。定位为男性动漫 Avatar 技术候选，不认定原神级。",
+      "evaluation": "可补充男性角色与面部表情样本，技术规格较完整；更偏 Avatar/VTuber，不足以证明其服装、材质和动作达到原神级。",
+      "nextChecks": [
+        "检查正侧背面和脸部近景",
+        "核验 128 BlendShape 和眼球控制",
+        "检查 FBX 骨架及动作重定向",
+        "评估 LilToon 到 Cocos 的材质重写成本",
+        "确认购买价格与商业许可"
       ]
     }
   ],
